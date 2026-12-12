@@ -1,0 +1,2843 @@
+{
+  "checked_at": "2026-10-16T10:01:19.205642+00:00",
+  "products": {
+    "CASE-MIK-LV07-BK": {
+      "source_name": "HACOM",
+      "product_url": "https://hacom.vn/vo-case-mik-lv07-black-mid-tower-den",
+      "product_name": "Vỏ Case MIK LV07 – BLACK (Mid Tower/ Màu Đen)",
+      "source_sku": "CSMK0001",
+      "images": [
+        {
+          "source_url": "https://hanoicomputercdn.com/media/product/57552_mik_lv07_____black__6_.jpg",
+          "local_url": "/media/products/0fa71cbb98edd837d685e83eade8ef7c.webp",
+          "sha256": "0fa71cbb98edd837d685e83eade8ef7cc989ff7295d092f89d43348b4f1c98c9",
+          "width": 850,
+          "height": 850
+        },
+        {
+          "source_url": "https://hanoicomputercdn.com/media/product/57552_mik_lv07_____black__5_.jpg",
+          "local_url": "/media/products/475492b9ab18fa83e7ebd6b6b608963c.webp",
+          "sha256": "475492b9ab18fa83e7ebd6b6b608963c799b6a4ea933182f48ab1dbfa9faf12f",
+          "width": 850,
+          "height": 850
+        }
+      ]
+    },
+    "CASE-XIG-GAMING-X": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/case-may-tinh-xigmatek-gaming-x-3fx-en46188",
+      "product_name": "Case máy tính XIGMATEK Gaming X 3FX EN46188",
+      "source_sku": "EN46188",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/case-may-tinh-xigmatek-gaming-x-3fx-en46188.jpg?v=1743637943823",
+          "local_url": "/media/products/483a1473ad445ae72789b86d0e613c9d.webp",
+          "sha256": "483a1473ad445ae72789b86d0e613c9d6c3457dcb45cb9c7ec97d6bdb2d14473",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/case-may-tinh-xigmatek-gaming-x-3fx-en46188-4.jpg?v=1743637943977",
+          "local_url": "/media/products/77f0c0e9d503a7333b90f32dce185c7b.webp",
+          "sha256": "77f0c0e9d503a7333b90f32dce185c7bd676ca9e4f2b10d8fc37ce92c7b97569",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "COOL-TR-AQUA-240": {
+      "source_name": "HACOM",
+      "product_url": "https://hacom.vn/tan-nhiet-aio-thermalright-aqua-elite-240-argb-v3-black",
+      "product_name": "Tản nhiệt AIO Thermalright Aqua Elite 240 ARGB V3 Black",
+      "source_sku": "FAND0395",
+      "images": [
+        {
+          "source_url": "https://hanoicomputercdn.com/media/product/79253_t___n_nhi___t_aio_thermalright_aqua_elite_240_argb_v3_black.jpg",
+          "local_url": "/media/products/cb4d0e48ad2ad118f9dc0079c733542f.webp",
+          "sha256": "cb4d0e48ad2ad118f9dc0079c733542fd37fc93a74eacf1cad49dcf6b69e2206",
+          "width": 850,
+          "height": 850
+        },
+        {
+          "source_url": "https://hanoicomputercdn.com/media/product/79253_t___n_nhi___t_aio_thermalright_aqua_elite_240_argb_v3_black_1.jpg",
+          "local_url": "/media/products/30e9d814a3b1408ab4c5562e3f9726e1.webp",
+          "sha256": "30e9d814a3b1408ab4c5562e3f9726e1ff744edbff2db9fc19bf07c5dae66427",
+          "width": 850,
+          "height": 850
+        }
+      ]
+    },
+    "COOL-TR-AX120-SE": {
+      "source_name": "HACOM",
+      "product_url": "https://hacom.vn/tan-nhiet-khi-thermalright-assassin-x-120-refined-se-argb",
+      "product_name": "Tản nhiệt khí Thermalright Assassin X 120 REFINED SE ARGB",
+      "source_sku": "FAND0392",
+      "images": [
+        {
+          "source_url": "https://hanoicomputercdn.com/media/product/78773_t___n_nhi___t_kh___thermalright_assassin_x_120_refined_se_argb.jpg",
+          "local_url": "/media/products/a21c4a5cccc0b65ba60ee6807b79eb6e.webp",
+          "sha256": "a21c4a5cccc0b65ba60ee6807b79eb6ee97dc8d86093d26b415499f33da5e9c0",
+          "width": 850,
+          "height": 850
+        },
+        {
+          "source_url": "https://hanoicomputercdn.com/media/product/78773_t___n_nhi___t_kh___thermalright_assassin_x_120_refined_se_argb_1.jpg",
+          "local_url": "/media/products/f8a2e69b090452dbc238f708b4821904.webp",
+          "sha256": "f8a2e69b090452dbc238f708b48219043eb7e6d45741e1ed5e66d07d103e4eeb",
+          "width": 850,
+          "height": 850
+        }
+      ]
+    },
+    "CPU-AMD-5600": {
+      "source_name": "GEARVN",
+      "product_url": "https://gearvn.com/products/amd-ryzen-5-5600",
+      "product_name": "Bộ vi xử lý AMD Ryzen 5 5600 / 3.5GHz Boost 4.4GHz / 6 nhân 12 luồng / 32MB / AM4",
+      "source_sku": "CPU-AMD-RYZ-5-5600",
+      "images": [
+        {
+          "source_url": "https://product.hstatic.net/200000722513/product/gearvn-amd-ryzen-5-5600-1_cc489afe754e4bee9479a0f465c19ad8_2d93e97db43746a3a0985ec1fe0ed249.png",
+          "local_url": "/media/products/51c3ca25840aa963ef46f7b534542d42.webp",
+          "sha256": "51c3ca25840aa963ef46f7b534542d424caf636795d0e132e19447eb0af0b78d",
+          "width": 480,
+          "height": 480
+        },
+        {
+          "source_url": "https://product.hstatic.net/200000722513/product/gearvn-amd-ryzen-5-5600-2_7437042f90ac4859b1d269d62a3394fe_564ae5f60dd24b96b9df90b32aaacc29.png",
+          "local_url": "/media/products/1ce3b62e800f8e5e6cdadfd832c67109.webp",
+          "sha256": "1ce3b62e800f8e5e6cdadfd832c67109026178b55e72d609c9f744ff757d573c",
+          "width": 480,
+          "height": 480
+        }
+      ]
+    },
+    "CPU-AMD-5600X": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/cpu-amd-ryzen-5-5600x-3-7ghz-6-cores-12-threads-32mb-100-100000065box",
+      "product_name": "CPU AMD Ryzen 5 5600X 3.7GHz 6 cores 12 threads 32MB 100-100000065BOX",
+      "source_sku": "100-100000065BOX",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/cpu-amd-ryzen-5-5600x-3-7ghz-6-cores-12-threads-32mb-100-100000065box-e92aaaae-95c2-4480-9618-868d81bd2d61-f7d65e6b-a448-4257-b750-945cf85bdf25.png?v=1754585263653",
+          "local_url": "/media/products/00035f40de53c27c18ce250aa100cbd4.webp",
+          "sha256": "00035f40de53c27c18ce250aa100cbd40c9d81becfa0faa1038e81ecac5d6a40",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/cpu-amd-ryzen-5-5600x-3-7ghz-6-cores-12-threads-32mb-100-100000065box-1.png?v=1754585263657",
+          "local_url": "/media/products/2362163c238a613bc6c113fb82dc437e.webp",
+          "sha256": "2362163c238a613bc6c113fb82dc437eecd19ead1c8a3e7be284079dec8a5604",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "CPU-AMD-7600": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/cpu-amd-ryzen-5-7600-3-8ghz-6-cores-12-threads-38mb-100-100001015box",
+      "product_name": "CPU AMD Ryzen 5 7600 3.8GHz 6 cores 12 threads 38MB 100-100001015BOX",
+      "source_sku": "100-100001015BOX",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/cpu-amd-ryzen-5-7600-3-8ghz-6-cores-12-threads-38mb-100-000001015box.jpg?v=1704297733820",
+          "local_url": "/media/products/e089198a10e57afebe88ed29faab8b67.webp",
+          "sha256": "e089198a10e57afebe88ed29faab8b674219bfb1356d6a5df2cfd7d629cdffab",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/cpu-amd-ryzen-5-7600-3-8ghz-6-cores-12-threads-38mb-100-000001015box-1.jpg?v=1704297733977",
+          "local_url": "/media/products/ffb2cd11229ff236cbca4198dae0d064.webp",
+          "sha256": "ffb2cd11229ff236cbca4198dae0d064ca569853e8ef7c701200ddf2da2b9909",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "CPU-AMD-7800X3D": {
+      "source_name": "HACOM",
+      "product_url": "https://hacom.vn/cpu-amd-ryzen-7-7800x3d",
+      "product_name": "CPU AMD Ryzen 7 7800X3D (4.2Ghz up to 5.0Ghz/105MB/8 cores 16 threads/120W/Socket AM5)",
+      "source_sku": "CPUA0273",
+      "images": [
+        {
+          "source_url": "https://hanoicomputercdn.com/media/product/71574_cpu_amd_ryzen_7_7800x3d_4_2ghz_up_to_5_0ghz_105mb_8_cores_16_threads_120w_socket_am5.jpg",
+          "local_url": "/media/products/5d8b109993785b1b2f214ac97f13f2e8.webp",
+          "sha256": "5d8b109993785b1b2f214ac97f13f2e841c2bb4c85bc6b70df8d1cf36800e35a",
+          "width": 850,
+          "height": 850
+        },
+        {
+          "source_url": "https://hanoicomputercdn.com/media/product/71574_cpu_amd_ryzen_7_7800x3d_hacom__3_.jpg",
+          "local_url": "/media/products/b64ae84b4d6bf4de202ac9020eaa1315.webp",
+          "sha256": "b64ae84b4d6bf4de202ac9020eaa131522b0603d81dabad0e8966c0da36fc882",
+          "width": 1200,
+          "height": 900
+        }
+      ]
+    },
+    "CPU-INTEL-12100F": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/cpu-intel-core-i3-12100f-up-to-4-3ghz-4-cores-8-threads-12mb",
+      "product_name": "CPU Intel Core i3-12100F Up to 4.3GHz 4 cores 8 threads 12MB",
+      "source_sku": "i3-12100F",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/cpu-intel-core-i3-12100f-up-to-4-3ghz-4-cores-8-threads-12mb-2.png?v=1681810760450",
+          "local_url": "/media/products/67ee40c0291cd25ef0f3bf10cf63ca44.webp",
+          "sha256": "67ee40c0291cd25ef0f3bf10cf63ca44b5cfe53eecb4f9c9ab051008c0cecc7f",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/cpu-intel-core-i3-12100f-up-to-4-3ghz-4-cores-8-threads-12mb.png?v=1681810760450",
+          "local_url": "/media/products/8eb517b75bdef620f522de2b66890175.webp",
+          "sha256": "8eb517b75bdef620f522de2b66890175661c5095c2e850d64045be13fdffbe3d",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "CPU-INTEL-12400F": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/cpu-intel-core-i5-12400f-up-to-4-4ghz-6-cores-12-threads-18mb",
+      "product_name": "CPU Intel Core i5-12400F Up to 4.4GHz 6 cores 12 threads 18MB",
+      "source_sku": "i5-12400F",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/cpu-intel-core-i5-12400f-up-to-4-4ghz-6-cores-12-threads-18mb-2.png?v=1681810904447",
+          "local_url": "/media/products/21f7847172ddba8950107d2a7100d256.webp",
+          "sha256": "21f7847172ddba8950107d2a7100d25694880dd5bd302a5c674ef79f0a5e4cd7",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/cpu-intel-core-i5-12400f-up-to-4-4ghz-6-cores-12-threads-18mb.png?v=1681810904447",
+          "local_url": "/media/products/82d30cd26e05f3940648f5c9d1c040bf.webp",
+          "sha256": "82d30cd26e05f3940648f5c9d1c040bf149ffdb6b72daea4833ebc335c6b0e54",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "CPU-INTEL-13400F": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/cpu-intel-core-i5-13400f-up-to-4-6ghz-10-cores-16-threads-20mb",
+      "product_name": "CPU Intel Core i5-13400F Up to 4.6GHz 10 cores 16 threads 20MB",
+      "source_sku": "i5-13400F",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/cpu-intel-core-i5-13400f-up-to-4-6ghz-10-cores-16-threads-20mb.jpg?v=1681810974680",
+          "local_url": "/media/products/8d30fadd7ad2f8af50b8cedd53b86243.webp",
+          "sha256": "8d30fadd7ad2f8af50b8cedd53b86243902b7ffa48c2bf600fa01327b5d4e15a",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/cpu-intel-core-i5-13400f-up-to-4-6ghz-10-cores-16-threads-20mb-1.jpg?v=1681810974680",
+          "local_url": "/media/products/967c1fc8ead72d34588f091327226476.webp",
+          "sha256": "967c1fc8ead72d34588f091327226476b22863176bee9b6c226a6ddf603d5c90",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "CPU-INTEL-14700K": {
+      "source_name": "GEARVN",
+      "product_url": "https://gearvn.com/products/intel-core-i7-14700k",
+      "product_name": "Bộ vi xử lý Intel Core i7 14700K / Turbo up to 5.6GHz / 20 Nhân 28 Luồng / 33MB / LGA 1700",
+      "source_sku": "CPU-INT-I7-14700K",
+      "images": [
+        {
+          "source_url": "https://product.hstatic.net/200000722513/product/i7k_a1416a616a0a45358557b5348014b46b.png",
+          "local_url": "/media/products/86687e6dd773f4d3704ed95f219a42d0.webp",
+          "sha256": "86687e6dd773f4d3704ed95f219a42d05f0e5926a54c88bb169cc8801f8e11ca",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "source_url": "https://product.hstatic.net/200000722513/product/n22417_png_918003a24b06431e848c39ffe676341c.png",
+          "local_url": "/media/products/177afcadd9475dbe4b31ee3f488ae1e8.webp",
+          "sha256": "177afcadd9475dbe4b31ee3f488ae1e83795738c837adaca569d504cde393bf1",
+          "width": 800,
+          "height": 800
+        }
+      ]
+    },
+    "MB-ASR-B760M-PRO-RS-D5": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/mainboard-pc-asrock-b760m-pro-rs",
+      "product_name": "Mainboard PC ASRock B760M Pro RS",
+      "source_sku": "B760M-PRO-RS",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/mainboard-pc-asrock-b760m-pro-rs.jpg?v=1743638545743",
+          "local_url": "/media/products/74a444c92fd2934cc99c9c435ab700fa.webp",
+          "sha256": "74a444c92fd2934cc99c9c435ab700fa5b5f930f406dbfa43470332870b82a69",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/mainboard-pc-asrock-b760m-pro-rs-1.jpg?v=1743638545923",
+          "local_url": "/media/products/d2d818a86d5f1b4dbf93fdd946051bc8.webp",
+          "sha256": "d2d818a86d5f1b4dbf93fdd946051bc8283ad0e1218cc7efc8a24cab03e13a32",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "MB-GIGA-B550M-AORUS-ELITE": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/mainboard-pc-gigabyte-b550m-aorus-elite",
+      "product_name": "Mainboard Gigabyte B550M AORUS ELITE DDR4",
+      "source_sku": "B550M-AORUS-ELITE",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/mainboard-pc-gigabyte-b550m-aorus-elite.jpg?v=1743638703050",
+          "local_url": "/media/products/436e8ed10186652086b3155fa026d420.webp",
+          "sha256": "436e8ed10186652086b3155fa026d4201e6e801eed58b8807379aeb71d57b40a",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/mainboard-pc-gigabyte-b550m-aorus-elite-2.jpg?v=1743638703203",
+          "local_url": "/media/products/f4c1d7008fabaaae3b321121b7edf614.webp",
+          "sha256": "f4c1d7008fabaaae3b321121b7edf6140680b7d10295163962cbf770885ab02e",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "MB-MSI-B650M-GAMING-PLUS": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/mainboard-pc-msi-b650m-gaming-plus-wifi-ddr5",
+      "product_name": "Mainboard MSI B650M GAMING PLUS WIFI DDR5",
+      "source_sku": "B650M-GAMING-PLUS-WIFI",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/mainboard-pc-msi-b650m-gaming-plus-wifi-00-1ed5aaff-8f80-4d1e-ac70-3ea70cfbc84a-5017cf9c-ae37-4b81-bb84-6ef0a46022f1.jpg?v=1743639621730",
+          "local_url": "/media/products/fa2318ab08a86d83bdf364b49b41d4c3.webp",
+          "sha256": "fa2318ab08a86d83bdf364b49b41d4c343680eda3de601964aec5b3a628a7dbd",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/mainboard-pc-msi-b650m-gaming-plus-wifi-01.jpg?v=1743639621877",
+          "local_url": "/media/products/896e274cb524018e860509d2c3d50d3c.webp",
+          "sha256": "896e274cb524018e860509d2c3d50d3cbc75ddba2268e7e1a9f75fe9baf67815",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "MB-MSI-B760M-E-D4": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/mainboard-pc-msi-pro-b760m-e-ddr4",
+      "product_name": "Mainboard MSI PRO B760M-E DDR4",
+      "source_sku": "PRO-B760M-E-DDR4",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/mainboard-pc-msi-pro-b760m-e-ddr4-01.jpg?v=1749009095037",
+          "local_url": "/media/products/8bbfd86b1b0231808824798c0df0339d.webp",
+          "sha256": "8bbfd86b1b0231808824798c0df0339d92819b42f3ef52658f41d96998c25db9",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/mainboard-pc-msi-pro-b760m-e-ddr4-02-2159a61e-0fd0-4988-977c-7366a5704599.jpg?v=1749010218097",
+          "local_url": "/media/products/a1991aa1f369939f9f10bd8a2e62deaa.webp",
+          "sha256": "a1991aa1f369939f9f10bd8a2e62deaa5a3f5fc0fb62bcb00569753f75c43cf5",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "MB-MSI-H610M-E-D4": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/mainboard-pc-msi-pro-h610m-e-ddr4",
+      "product_name": "Mainboard MSI PRO H610M-E DDR4",
+      "source_sku": "PRO-H610M-E-DDR4",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/mainboard-pc-msi-pro-h610m-e-ddr4.jpg?v=1743637392983",
+          "local_url": "/media/products/5336f6d7202cbc380ede821175dd966a.webp",
+          "sha256": "5336f6d7202cbc380ede821175dd966a17194736375feb89298c26a4246e3b7f",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/mainboard-pc-msi-pro-h610m-e-ddr4-4.jpg?v=1743637393137",
+          "local_url": "/media/products/2e7f48a6a50de8734af4bad9d09d177e.webp",
+          "sha256": "2e7f48a6a50de8734af4bad9d09d177e6e01443ab06f308a8a470e11486f17c0",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "PSU-COR-RM750E": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/nguon-may-tinh-corsair-rm750e-pcie5-750w-80-plus-gold-cp-9020262-na",
+      "product_name": "Nguồn máy tính Corsair RM750e PCIE5 750W 80 Plus Gold CP-9020262-NA",
+      "source_sku": "CP-9020262-NA",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/nguon-may-tinh-corsair-rm750e-pcie5-750w-80-plus-gold-cp-9020262-na-3.jpg?v=1743638463617",
+          "local_url": "/media/products/c1ca9e8892cda66b4649fe80f052d5f6.webp",
+          "sha256": "c1ca9e8892cda66b4649fe80f052d5f6b01b97034dbc8a9bf50bbb136e9caacc",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/nguon-may-tinh-corsair-rm750e-pcie5-750w-80-plus-gold-cp-9020262-na-4.jpg?v=1743638463780",
+          "local_url": "/media/products/b0f6892cdb8354444825d69d4e518bf9.webp",
+          "sha256": "b0f6892cdb8354444825d69d4e518bf9a01a69e9dba341ecea3fb264ee8e90b1",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "PSU-MSI-A650BN": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/nguon-may-tinh-msi-mag-a650bn-650w-80-plus-bronze-mag-a650bn",
+      "product_name": "Nguồn máy tính MSI MAG A650BN 650W 80 Plus Bronze MAG-A650BN",
+      "source_sku": "MAG-A650BN",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/nguon-may-tinh-msi-mag-a650bn-650w-80-plus-bronze-mag-a650bn.jpg?v=1743637629027",
+          "local_url": "/media/products/b84c48c2f664eb987a0eab64c903012b.webp",
+          "sha256": "b84c48c2f664eb987a0eab64c903012b246ee0a52a12974712d969039a6715eb",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/nguon-may-tinh-msi-mag-a650bn-650w-80-plus-bronze-mag-a650bn-4.jpg?v=1743637629157",
+          "local_url": "/media/products/60112d9efc895805be66d13d5a8f6908.webp",
+          "sha256": "60112d9efc895805be66d13d5a8f6908e8f584c7357d94cac996d2904b78ab74",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "PSU-XIG-500W": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/nguon-may-tinh-xigmatek-x-power-iii-x-550-500w-85-efficiency-en45983",
+      "product_name": "Nguồn máy tính XIGMATEK X-POWER III X-550 500W 85% Efficiency EN45983",
+      "source_sku": "EN45983",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/nguon-may-tinh-xigmatek-x-power-iii-x-550-500w-85-percentage-efficiency-en45983.jpg?v=1743638918260",
+          "local_url": "/media/products/aa232a151f7a7767ab1f231f4045fb0c.webp",
+          "sha256": "aa232a151f7a7767ab1f231f4045fb0c7adba1d6a65c811abd82d33ccd926440",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/nguon-may-tinh-xigmatek-x-power-iii-x-550-500w-85-percentage-efficiency-en45983-1.jpg?v=1743638918420",
+          "local_url": "/media/products/9d6ca1f324cf7017962ba6ab9fbd790f.webp",
+          "sha256": "9d6ca1f324cf7017962ba6ab9fbd790f21fb5a1ce4db91f09f8a3405ca402db6",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "RAM-COR-32G-D4-3200": {
+      "source_name": "CORSAIR",
+      "product_url": "https://www.corsair.com/us/en/p/memory/cmk32gx4m2e3200c16/vengeance-lpx-32gb-2-x-16gb-ddr4-dram-3200mhz-c16-memory-kit-black-cmk32gx4m2e3200c16",
+      "product_name": "VENGEANCE® LPX 32GB (2 x 16GB) DDR4 DRAM Up To 3200MHz C16 Memory Kit - Black",
+      "source_sku": "CMK32GX4M2E3200C16",
+      "images": [
+        {
+          "source_url": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK32GX4M2E3200C16/Gallery/VENG_LPX_BLK_01.webp",
+          "local_url": "/media/products/49a4021268516e9e7c9d7600575b9964.webp",
+          "sha256": "49a4021268516e9e7c9d7600575b9964199b631aff99509f45ebfa2dc24038d6",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "source_url": "https://assets.corsair.com/image/upload/c_pad,q_auto,h_1024,w_1024,f_auto/products/Memory/CMK32GX4M2E3200C16/Gallery/VENG_LPX_BLK_02.webp",
+          "local_url": "/media/products/7f26bde1558d629ff7d704d379ebbf71.webp",
+          "sha256": "7f26bde1558d629ff7d704d379ebbf7189129d0655a6c1eff36524da736731e7",
+          "width": 1024,
+          "height": 1024
+        }
+      ]
+    },
+    "RAM-KNG-16G-D4-3200": {
+      "source_name": "HACOM",
+      "product_url": "https://hacom.vn/ram-kingston-fury-beast-16gb-ddr4-3200mhz-kf432c16bbk2-16",
+      "product_name": "RAM Desktop Kingston Fury Beast (KF432C16BBK2/16) 16GB (2x8GB) DDR4 3200Mhz",
+      "source_sku": "RAKT0295",
+      "images": [
+        {
+          "source_url": "https://hanoicomputercdn.com/media/product/60335_ram_desktop_kingston_fury_kf432c16bbk2_16_16gb_2x8gb_ddr4_3200mhz.jpg",
+          "local_url": "/media/products/8afa67ba1f962a0ad96fb4a1774377ee.webp",
+          "sha256": "8afa67ba1f962a0ad96fb4a1774377ee3c1f4cf05abb98520119f5687b8c0c74",
+          "width": 850,
+          "height": 850
+        },
+        {
+          "source_url": "https://hanoicomputercdn.com/media/product/60335_ram_desktop_kingston_fury_kf432c16bbk2_16_16gb_2x8gb_ddr4_3200mhz_11.JPG",
+          "local_url": "/media/products/7c154539866cb4b78797e0dfa5dae185.webp",
+          "sha256": "7c154539866cb4b78797e0dfa5dae1854c7b982fcef68758758fcf9e07133329",
+          "width": 1200,
+          "height": 900
+        }
+      ]
+    },
+    "RAM-KNG-32G-D5-5600": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/ram-pc-kingston-fury-beast-rgb-32gb-5600mhz-ddr5-2x16gb-kf556c40bbak2-32",
+      "product_name": "Ram PC Kingston Fury Beast RGB 32GB 5600MHz DDR5 (2x16GB) KF556C40BBAK2-32",
+      "source_sku": "KF556C40BBAK2-32",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ram-pc-kingston-fury-beast-rgb-ddr5-cfd6978e-f165-4afe-ae07-0c3feac58802.jpg?v=1653989065090",
+          "local_url": "/media/products/53ea4abc36c3eb2b8167ea727d7081d9.webp",
+          "sha256": "53ea4abc36c3eb2b8167ea727d7081d96b633645b43c11f551cf622a4893703a",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ram-pc-kingston-fury-beast-rgb-2-b8ce0462-67a5-4ec2-8f03-200a18e67485.jpg?v=1653989065090",
+          "local_url": "/media/products/836497294da6c760f8e587eb5ceb368d.webp",
+          "sha256": "836497294da6c760f8e587eb5ceb368d72e02b02ec6682dc23e6bad2a81eb776",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "SSD-KNG-NV2-500G": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/ssd-kingston-nv2-m-2-pcie-gen4-x4-nvme-500gb-snv2s-500g",
+      "product_name": "SSD Kingston NV2 500GB M.2 PCIe Gen4 x4 NVMe SNV2S/500G",
+      "source_sku": "SNV2S/500G",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ssd-kingston-nv2-m-2-pcie-gen4-x4-nvme-500g-01-a1e87a01-090c-4372-85fc-42ce27466a48.jpg?v=1739504613857",
+          "local_url": "/media/products/1d7c231bf703a24d8c6b7892d1b4bc7d.webp",
+          "sha256": "1d7c231bf703a24d8c6b7892d1b4bc7d656cb09bd989e328ac0f63a3644fe45d",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ssd-kingston-nv2-m-2-pcie-gen4-x4-nvme-500g-03.jpg?v=1739504614017",
+          "local_url": "/media/products/8ed078b3da8849e6f8b6b77e4436be49.webp",
+          "sha256": "8ed078b3da8849e6f8b6b77e4436be49881bd3806fb3123812ad5872b1cc2546",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "SSD-SS-980PRO-1TB": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/ssd-samsung-980-pro-pcie-gen-4-0-x4-nvme-v-nand-m-2-2280-1tb-mz-v8p1t0bw",
+      "product_name": "SSD Samsung 980 Pro 1TB PCIe Gen 4.0 x4 NVMe V-NAND M.2 2280 MZ-V8P1T0BW",
+      "source_sku": "MZ-V8P1T0BW",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ssd-samsung-980-pro-pcie-gen-4-0-x4-nvme-v-nand-m-2-2280-1tb-mz-v8p1t0bw-2c3f5c7d-1373-4309-867a-635438f71606-f5086689-a0ab-47fa-9db5-caa3e88e394f-f30904c8-29de-4885-99f7-75ad98103793.jpg?v=1758522591920",
+          "local_url": "/media/products/62a978dba060bb4891b66424f3d7ee9c.webp",
+          "sha256": "62a978dba060bb4891b66424f3d7ee9c9dcdc3278b1ee0b2c854b9b63884eadd",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ssd-samsung-980-pro-pcie-gen-4-0-x4-nvme-v-nand-m-2-2280-1tb-mz-v8p1t0bw-1.jpg?v=1758522592163",
+          "local_url": "/media/products/71d98fa25ca71c5d0fa4dd9b589d37d6.webp",
+          "sha256": "71d98fa25ca71c5d0fa4dd9b589d37d66a07067f1095003e8a8b754a6c5883a9",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "VGA-ASUS-4070S-12G": {
+      "source_name": "NguyenCongPC",
+      "product_url": "https://nguyencongpc.vn/card-man-hinh-asus-tuf-gaming-geforce-rtx-4070-super-12gb-gddr6x",
+      "product_name": "Card Màn Hình ASUS TUF Gaming GeForce RTX 4070 SUPER 12GB GDDR6X",
+      "source_sku": "NguyenCong",
+      "images": [
+        {
+          "source_url": "https://nguyencongpc.vn/media/product/26230-fwebp--36-.png",
+          "local_url": "/media/products/ddb506cebef5221ec7777da31efc2b7f.webp",
+          "sha256": "ddb506cebef5221ec7777da31efc2b7f415934be184a7f1a37dbe2b58e2d6007",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "source_url": "https://nguyencongpc.vn/media/product/26230-fwebp--35-.png",
+          "local_url": "/media/products/cd2e1026264641423d500ddfd728e160.webp",
+          "sha256": "cd2e1026264641423d500ddfd728e1609e32feac13db26fad2bbf2447d430a57",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    "VGA-ASUS-RX6600-8G": {
+      "source_name": "GEARVN",
+      "product_url": "https://gearvn.com/products/asus-dual-radeon-rx-6600-8gb",
+      "product_name": "Card Màn Hình Asus Radeon RX 6600 Dual 8G (DUAL-RX6600-8G)",
+      "source_sku": "VGA-ASU-AMD-RADE-RX6600-DUAL-8G",
+      "images": [
+        {
+          "source_url": "https://product.hstatic.net/200000722513/product/vga_asus_dual-rx6600-8g-01_050876eda5bb47b7b5f44e90cffefec8_da8ff05f27244af39eab49b72c1f8e0f.jpg",
+          "local_url": "/media/products/bf8a3f6e8a793b84c26e5dbe258561e2.webp",
+          "sha256": "bf8a3f6e8a793b84c26e5dbe258561e2d9ce3a33a9c67cec90693b236dbc3f6c",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://product.hstatic.net/200000722513/product/gearvn-asus-dual-radeon-rx-6600-8gb-1_771c5269537e46abb443633e3465870a_44374bf631cc42f58d79251d41d7fb2b.jpg",
+          "local_url": "/media/products/22b170d59bbef2658b25efc6f085feea.webp",
+          "sha256": "22b170d59bbef2658b25efc6f085feea839f744949613d399d7578836e78a42f",
+          "width": 1200,
+          "height": 1000
+        }
+      ]
+    },
+    "VGA-GIGA-4060-8G": {
+      "source_name": "HACOM",
+      "product_url": "https://hacom.vn/card-man-hinh-gigabyte-rtx-4060-windforce-oc-8gd",
+      "product_name": "Card màn hình Gigabyte RTX 4060 WINDFORCE OC-8GD",
+      "source_sku": "VGGI0638",
+      "images": [
+        {
+          "source_url": "https://hanoicomputercdn.com/media/product/73423_card_man_hinh_gigabyte_rtx_4060_windforce_oc_8gd__2_.jpg",
+          "local_url": "/media/products/d50832871d9d65af04804f40fa94a3e7.webp",
+          "sha256": "d50832871d9d65af04804f40fa94a3e7912912ec1a3bbc0121586e89b1873a02",
+          "width": 850,
+          "height": 850
+        },
+        {
+          "source_url": "https://hanoicomputercdn.com/media/product/73423_card_man_hinh_gigabyte_rtx_4060_windforce_oc_8gd__4_.jpg",
+          "local_url": "/media/products/938832651eacdfd09462b3f47230bef1.webp",
+          "sha256": "938832651eacdfd09462b3f47230bef1b2fdaa03e03aa465ad116bca9f688717",
+          "width": 850,
+          "height": 850
+        }
+      ]
+    },
+    "VGA-MSI-3060-12G": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/vga-msi-geforce-rtx-3060-ventus-2x-12gb-oc-gddr6",
+      "product_name": "VGA MSI GeForce RTX 3060 VENTUS 2X 12GB OC GDDR6",
+      "source_sku": "RTX-3060-VENTUS-2X-12G-OC",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/vga-msi-geforce-rtx-3060-ventus-2x-12gb-oc-gddr6-912-v397-272.png?v=1743637383220",
+          "local_url": "/media/products/28907a24ec6477cfd8df13f80e24b531.webp",
+          "sha256": "28907a24ec6477cfd8df13f80e24b53180a79304ea596d895cae064056bb7098",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/vga-msi-geforce-rtx-3060-ventus-2x-12gb-oc-gddr6-912-v397-272-1.png?v=1743637383383",
+          "local_url": "/media/products/3aacb3956b689c23627dc212dfe20ff1.webp",
+          "sha256": "3aacb3956b689c23627dc212dfe20ff1ab910332117df2c00bed872eac4fa5e1",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "CPU-AMD-100-000000743BOX": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/cpu-amd-ryzen-7-5700-up-to-4-6ghz-8-cores-16-threads-16mb-100-000000743box",
+      "product_name": "CPU AMD Ryzen 7 5700 Up to 4.6GHz 8 cores 16 threads 16MB 100-000000743BOX",
+      "source_sku": "100-000000743BOX",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/cpu-amd-ryzen-7-5700-up-to-4-6ghz-8-cores-16-threads-16mb-100-000000743box-1.jpg?v=1706090319200",
+          "local_url": "/media/products/66b8bc1e9cab35ffa59a29db1402a749.webp",
+          "sha256": "66b8bc1e9cab35ffa59a29db1402a7499fbbbf334751e8b7ccda491422c7c693",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/cpu-amd-ryzen-7-5700-up-to-4-6ghz-8-cores-16-threads-16mb-100-000000743box.jpg?v=1706090320720",
+          "local_url": "/media/products/95d713995adce1457910e6fcd1e7e522.webp",
+          "sha256": "95d713995adce1457910e6fcd1e7e5228ace080e31e22f8cf9c431b30b10cea4",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "CPU-AMD-100-100000457BOX": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/cpu-amd-ryzen-5-5500-3-6ghz-6-cores-12-threads-19mb-100-100000457box",
+      "product_name": "CPU AMD Ryzen 5 5500 3.6GHz 6 cores 12 threads 19MB 100-100000457BOX",
+      "source_sku": "100-100000457BOX",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/cpu-amd-ryzen-5-5500-3-6ghz-6-cores-12-threads-19mb-100-100000457box-1.png?v=1681810786080",
+          "local_url": "/media/products/d9cd821f3521650a592b9c7f95f1e809.webp",
+          "sha256": "d9cd821f3521650a592b9c7f95f1e809157276000f38dfc1e20e17ce4ec5bdd2",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/cpu-amd-ryzen-5-5500-3-6ghz-6-cores-12-threads-19mb-100-100000457box.png?v=1681810786080",
+          "local_url": "/media/products/8fa0847f846bbf7e21b3b56b55c69af3.webp",
+          "sha256": "8fa0847f846bbf7e21b3b56b55c69af3c9ec94c7fd81afdfb6b77c7584089af6",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "CPU-AMD-100-100000590BOX": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/cpu-amd-ryzen-9-7900-3-7ghz-12-cores-24-threads-76mb-100-100000590box",
+      "product_name": "CPU AMD Ryzen 9 7900 3.7GHz 12 cores 24 threads 76MB 100-100000590BOX",
+      "source_sku": "100-100000590BOX",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/cpu-amd-ryzen-9-7900-5-4ghz-12-cores-24-threads-64mb-100-100000590box.jpg?v=1673424515367",
+          "local_url": "/media/products/3329148bbb26de42a0bba454a37dfc2a.webp",
+          "sha256": "3329148bbb26de42a0bba454a37dfc2aa35c3cc2d7dcb5905a2d49ab09da3875",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/cpu-amd-ryzen-9-7900-5-4ghz-12-cores-24-threads-64mb-100-100000590box-1.jpg?v=1673424520197",
+          "local_url": "/media/products/466662c72065695d37763bf75926f0db.webp",
+          "sha256": "466662c72065695d37763bf75926f0dbabd0972ab57bd2757a42046e4bb0aa41",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "CPU-AMD-100-100000592BOX": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/cpu-amd-ryzen-7-7700-3-8ghz-8-cores-16-threads-40mb-100-100000592box",
+      "product_name": "CPU AMD Ryzen 7 7700 3.8GHz 8 cores 16 threads 40MB 100-100000592BOX",
+      "source_sku": "100-100000592BOX",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/cpu-amd-ryzen-7-7700.jpg?v=1681095983353",
+          "local_url": "/media/products/f5d6573fc8dae25529826dba9cdc8593.webp",
+          "sha256": "f5d6573fc8dae25529826dba9cdc85939c6285e628ea174a10d7bcd2b550477c",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/cpu-amd-ryzen-7-7700-1.jpg?v=1681095983677",
+          "local_url": "/media/products/99fd58c7b938dd9d0c42b3bc0ed23419.webp",
+          "sha256": "99fd58c7b938dd9d0c42b3bc0ed234191c2d1142180f5606dd76613cd05beb39",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "CPU-AMD-100-100000909WOF": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/cpu-amd-ryzen-9-7900x3d-up-to-5-6ghz-12-cores-24-threads-140mb-100-100000909wof",
+      "product_name": "CPU AMD Ryzen 9 7900X3D Up to 5.6GHz 12 cores 24 threads 140MB 100-100000909WOF",
+      "source_sku": "100-100000909WOF",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/cpu-amd-ryzen-9-7900x3d-4-4ghz-12-cores-24-threads-140mb-100-100000909wof.jpg?v=1677485310800",
+          "local_url": "/media/products/0af975259644e96823d64fdd0f6e9104.webp",
+          "sha256": "0af975259644e96823d64fdd0f6e910458c500bb76fc4a016321903513019adb",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/cpu-amd-ryzen-9-7900x3d-4-4ghz-12-cores-24-threads-140mb-100-100000909wof-2.jpg?v=1677485310800",
+          "local_url": "/media/products/4ef8982052e4d41e274fa4b8090f0a84.webp",
+          "sha256": "4ef8982052e4d41e274fa4b8090f0a841279df3b2b7683a4e9816fc733ca9fce",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "CPU-AMD-100-100000926WOF": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/cpu-amd-ryzen-7-5700x-3-4ghz-8-cores-16-threads-36mb-100-100000926wof",
+      "product_name": "CPU AMD Ryzen 7 5700X 3.4GHz 8 cores 16 threads 36MB 100-100000926WOF",
+      "source_sku": "100-100000926WOF",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/cpu-amd-ryzen-7-5800x-3-8ghz-8-cores-16-threads-32mb-100-100000063wof-1-4bbcc6d1-9818-4578-b373-03547dca25a3-87b5fed8-3787-4daa-8e8f-4fe294ddd6bd.png?v=1681810991303",
+          "local_url": "/media/products/ab17eed6cddb1afef367b5d9b6478137.webp",
+          "sha256": "ab17eed6cddb1afef367b5d9b6478137b192ff949a5e191933c65ab40808bce3",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/cpu-amd-ryzen-7-5800x-3-8ghz-8-cores-16-threads-32mb-100-100000063wof-8b776099-3268-47ae-a31a-3dbea7680774-e973d87c-45a2-4722-98f7-63d589459ae5.png?v=1681810991303",
+          "local_url": "/media/products/f700ecc30a1e16f9ed199e6530a23f25.webp",
+          "sha256": "f700ecc30a1e16f9ed199e6530a23f2522e3316454fbcefe6b040654dcda0699",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "CPU-AMD-100-100001503WOF": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/cpu-amd-ryzen-7-5700x3d-up-to-4-1ghz-8-cores-16-threads-96mb-100-100001503wof",
+      "product_name": "CPU AMD Ryzen 7 5700X3D Up to 4.1GHz 8 cores 16 threads 96MB 100-100001503WOF",
+      "source_sku": "100-100001503WOF",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/cpu-amd-ryzen-7-5700x3d-up-to-4-1ghz-8-cores-16-threads-96mb-100-100001503wof-fef75d75-455e-4495-85b8-b10bb7fe0f9d.jpg?v=1754585457730",
+          "local_url": "/media/products/7f98d37fef6a9492861dd748260a038a.webp",
+          "sha256": "7f98d37fef6a9492861dd748260a038a8da1bcdd65e395d479ba581b52aa22bf",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/cpu-amd-ryzen-7-5700-up-to-4-6ghz-8-cores-16-threads-16mb-100-000000743box-980f942d-aa00-4c16-9e8d-e2ad8399fb4c.jpg?v=1754585457733",
+          "local_url": "/media/products/95d713995adce1457910e6fcd1e7e522.webp",
+          "sha256": "95d713995adce1457910e6fcd1e7e5228ace080e31e22f8cf9c431b30b10cea4",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "CPU-INTEL-I3-13100": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/cpu-intel-core-i3-13100-up-to-4-5ghz-4-cores-8-threads-12mb",
+      "product_name": "CPU Intel Core i3-13100 Up to 4.5GHz 4 cores 8 threads 12MB",
+      "source_sku": "i3-13100",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/cpu-intel-core-i3-13100-001.jpg?v=1681810885027",
+          "local_url": "/media/products/b42426af8668f2489e15393bb4473964.webp",
+          "sha256": "b42426af8668f2489e15393bb4473964323997e3dde2315b39211c30dff5f405",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/cpu-intel-core-i3-13th.jpg?v=1681810885027",
+          "local_url": "/media/products/4a7f200865cf0442dae77a8a1a243bbe.webp",
+          "sha256": "4a7f200865cf0442dae77a8a1a243bbeec706d07da67c3dd590c4da2bd9d15c8",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "CPU-INTEL-I3-13100F": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/cpu-intel-core-i3-13100f-up-to-4-5ghz-4-cores-8-threads-12mb",
+      "product_name": "CPU Intel Core i3-13100F Up to 4.5GHz 4 cores 8 threads 12MB",
+      "source_sku": "i3-13100F",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/cpu-intel-core-i3-13100f-up-to-4-5ghz-4-cores-8-threads-12mb.jpg?v=1678505490270",
+          "local_url": "/media/products/b880b6282aaea72e37978667cbfd3feb.webp",
+          "sha256": "b880b6282aaea72e37978667cbfd3feba583a7df0e2d08468b19fab77a46de17",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/cpu-intel-core-i3-13100f-up-to-4-5ghz-4-cores-8-threads-12mb-1.jpg?v=1678505490270",
+          "local_url": "/media/products/04edaedb99c441fbdf12d81ec9ba2b4c.webp",
+          "sha256": "04edaedb99c441fbdf12d81ec9ba2b4ccf2a9f8bc122424767b6c053b8226320",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "CPU-INTEL-I5-13600KF": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/cpu-intel-core-i5-13600kf-up-to-5-1ghz-14-cores-20-threads-24mb",
+      "product_name": "CPU Intel Core i5-13600KF Up to 5.1GHz 14 cores 20 threads 24MB",
+      "source_sku": "i5-13600KF",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/cpu-intel-core-i5-13600kf-up-to-5-1ghz-14-cores-20-threads-24mb.jpg?v=1678418608240",
+          "local_url": "/media/products/7fc78edc969d17cd80ce8880752f4619.webp",
+          "sha256": "7fc78edc969d17cd80ce8880752f46197a0704e3f54af26ae9c892e90f0b13d7",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/cpu-intel-core-i5-13600kf-up-to-5-1ghz-14-cores-20-threads-24mb-2.jpg?v=1678418608240",
+          "local_url": "/media/products/c71c43ea44734b79a7d1fa5d2bac1def.webp",
+          "sha256": "c71c43ea44734b79a7d1fa5d2bac1def289bdbd57c416441538ec7b2bf2d1dd6",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "CPU-INTEL-I7-13700": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/cpu-intel-core-i7-13700-up-to-5-2ghz-16-cores-24-threads-30mb",
+      "product_name": "CPU Intel Core i7-13700 Up to 5.2GHz 16 cores 24 threads 30MB",
+      "source_sku": "i7-13700",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/fbf1c6b5-347b-4e88-8dc5-189d3e577b74.jpg?v=1678420913687",
+          "local_url": "/media/products/592783f064e2ea3c90570c23e30279d0.webp",
+          "sha256": "592783f064e2ea3c90570c23e30279d0bc4abb062c5cb937e90ef05a65a40f0c",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/cpu-intel-core-i7-13700-up-to-5-2ghz-16-cores-24-threads-30mb-2.jpg?v=1678420913687",
+          "local_url": "/media/products/ac4fc16f13f69455ee837f78cc98bc14.webp",
+          "sha256": "ac4fc16f13f69455ee837f78cc98bc14af141d1203f593024561df143f71f706",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "CPU-INTEL-I7-13700F": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/cpu-intel-core-i7-13700f-up-to-5-2ghz-16-cores-24-threads-30mb",
+      "product_name": "CPU Intel Core i7-13700F Up to 5.2GHz 16 cores 24 threads 30MB",
+      "source_sku": "i7-13700F",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/5b4487d2-0d93-4069-97f6-6aecb9bf9fc1.jpg?v=1678421201003",
+          "local_url": "/media/products/cfd05d60adad8c6cfbe9817dc47bd191.webp",
+          "sha256": "cfd05d60adad8c6cfbe9817dc47bd1913a66e074fb750c8f6903066323a4cf30",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/a9ccf59d-bcf2-452d-ac7f-8d93665159f6.jpg?v=1678421201003",
+          "local_url": "/media/products/f7e701a4bcb8c9472e00287c661186e4.webp",
+          "sha256": "f7e701a4bcb8c9472e00287c661186e4af12b373584a85e651e81008b454e64c",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "CPU-INTEL-I9-14900": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/cpu-intel-core-i9-14900-up-to-5-8ghz-24-cores-32-threads-36mb",
+      "product_name": "CPU Intel Core i9-14900 Up to 5.8GHz 24 cores 32 threads 36MB",
+      "source_sku": "i9-14900",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/cpu-intel-core-i9-14900-01.jpg?v=1723540837323",
+          "local_url": "/media/products/7cbf869d9a8ad5b18cb883cbf324dcd6.webp",
+          "sha256": "7cbf869d9a8ad5b18cb883cbf324dcd6853107dcb5541da683a4cc125d176083",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/cpu-intel-core-i9-14900-02.jpg?v=1723540838167",
+          "local_url": "/media/products/7b17c77bce65c89a4d3a55d71a420fb1.webp",
+          "sha256": "7b17c77bce65c89a4d3a55d71a420fb18b4f46eda59106286b350208a9c93877",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "CPU-INTEL-I9-14900F": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/cpu-intel-core-i9-14900f",
+      "product_name": "CPU Intel Core i9-14900F Up to 5.8GHz 24 cores 32 threads 36MB",
+      "source_sku": "i9-14900F",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/cpu-intel-core-i9-14900f-01.jpg?v=1720598970913",
+          "local_url": "/media/products/613b53ab50eefc00c5d20d49148663a4.webp",
+          "sha256": "613b53ab50eefc00c5d20d49148663a403fe1ba714acb2f88f886a87763a2337",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/cpu-intel-core-i9-14900f-02.jpg?v=1720598971770",
+          "local_url": "/media/products/91bbba6eb44d1aea18623d1ddef31b52.webp",
+          "sha256": "91bbba6eb44d1aea18623d1ddef31b52fbe9b93e2ed6ed007d29faa57c6ad2ca",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "MB-ASROCK-B650M-HDV-M-2": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/mainboard-pc-asrock-b650m-hdv-m-2",
+      "product_name": "Mainboard ASRock B650M HDV/M.2 DDR5",
+      "source_sku": "B650M-HDV/M.2",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/mainboard-pc-asrock-b650m-hdv-m2-05.jpg?v=1743639628657",
+          "local_url": "/media/products/fa1c3cdd06169a0b8161733b79e29d05.webp",
+          "sha256": "fa1c3cdd06169a0b8161733b79e29d05c19a75ad854b2ed994e4a03d474ca00d",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/mainboard-pc-asrock-b650m-hdv-m2-01.jpg?v=1743639628800",
+          "local_url": "/media/products/db0a44269d82f2d28c6d6351d11db57b.webp",
+          "sha256": "db0a44269d82f2d28c6d6351d11db57bf4eb41273b0aa159cf1b97f912003baf",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "MB-ASROCK-B760M-PRO-RS-WIFI": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/mainboard-pc-asrock-b760m-pro-rs-wifi",
+      "product_name": "Mainboard ASRock B760M Pro RS WIFI DDR5",
+      "source_sku": "B760M-PRO-RS-WIFI",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/1-9fee2bbe-82ac-4b08-9198-d387870bfbf7.jpg?v=1743639459520",
+          "local_url": "/media/products/a01ec0e16b6af083faf1a8ba4359770a.webp",
+          "sha256": "a01ec0e16b6af083faf1a8ba4359770a265fe0ba272e13761388b07c09ef5dce",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/2-a8449a41-278b-4f8c-b29f-657bd393e5d8.jpg?v=1743639459663",
+          "local_url": "/media/products/63b209302789d65b9eb1cb838d87312f.webp",
+          "sha256": "63b209302789d65b9eb1cb838d87312fd7851e483fd4d14f8f74a36373dd1f65",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    "MB-ASROCK-B760M-PRO-RS-WIFI-WHITE": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/mainboard-pc-asrock-b760m-pro-rs-wifi-white",
+      "product_name": "Mainboard PC ASRock B760M Pro RS WIFI White",
+      "source_sku": "B760M-PRO-RS-WIFI-WHITE",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/mainboard-pc-asrock-b760m-pro-rs-wifi-white-06.jpg?v=1731386665000",
+          "local_url": "/media/products/ff288db0082636f56a70a6a59d07c0b3.webp",
+          "sha256": "ff288db0082636f56a70a6a59d07c0b38516e280bc287b654eab07dfbb677e7e",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/mainboard-pc-asrock-b760m-pro-rs-wifi-white-05.jpg?v=1731386665797",
+          "local_url": "/media/products/317f3785980365192d633ee91df51f87.webp",
+          "sha256": "317f3785980365192d633ee91df51f875a1392504d1a9d8db140cb7ad9365933",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "MB-ASROCK-B860M-STEEL-LEGEND-WIFI": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/mainboard-asrock-b860m-steel-legend-wifi-ddr5",
+      "product_name": "Mainboard ASRock B860M Steel Legend WiFi DDR5",
+      "source_sku": "B860M-Steel-Legend-Wifi",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/mainboard-asrock-b860m-steel-legend-wifi-ddr5-01.jpg?v=1756442616783",
+          "local_url": "/media/products/afa196a10d5e60036ca86a8b7a8c1477.webp",
+          "sha256": "afa196a10d5e60036ca86a8b7a8c1477f0650a618af7eedeeb84881fa8ff359e",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/mainboard-asrock-b860m-steel-legend-wifi-ddr5-02.jpg?v=1756442617800",
+          "local_url": "/media/products/f14b28c0829b4299273f89ca201ebf44.webp",
+          "sha256": "f14b28c0829b4299273f89ca201ebf44479dd483a62215aac84f98c6cfc3fcaf",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "MB-ASUS-PRIME-B550M-A-WIFI-II": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/mainboard-asus-prime-b550m-a-wifi-ii-ddr4",
+      "product_name": "Mainboard ASUS PRIME B550M-A WIFI II DDR4",
+      "source_sku": "PRIME-B550M-A-WIFI-II",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/5851963a-f813-4cdb-901c-1333536feae4.jpg?v=1792049863037",
+          "local_url": "/media/products/6533c6e77372b4cdf2e9267ec502eea2.webp",
+          "sha256": "6533c6e77372b4cdf2e9267ec502eea20e333e8dde730bf99eb5d54022230ae4",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/68b028f2-3289-499e-8a5e-a9226c2fc4f7.jpg?v=1792049863037",
+          "local_url": "/media/products/b19ccf60b8f2783d89e52e5112611c07.webp",
+          "sha256": "b19ccf60b8f2783d89e52e5112611c078efd382d4d89556580ea582db34d8a2c",
+          "width": 800,
+          "height": 800
+        }
+      ]
+    },
+    "MB-ASUS-PRIME-B860M-K-CSM": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/mainboard-pc-asus-prime-b860m-k-csm",
+      "product_name": "Mainboard PC ASUS PRIME B860M-K-CSM",
+      "source_sku": "PRIME-B860M-K-CSM",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/mainboard-pc-asus-prime-b860m-k-csm-01.jpg?v=1741765821180",
+          "local_url": "/media/products/55f36de28d287df975f5f173f3208789.webp",
+          "sha256": "55f36de28d287df975f5f173f3208789d19a9befae6a04199108f77729570764",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/mainboard-pc-asus-prime-b860m-k-csm-07.jpg?v=1741765821180",
+          "local_url": "/media/products/bf04beeb3e80c22fe699243fd3e8d7a2.webp",
+          "sha256": "bf04beeb3e80c22fe699243fd3e8d7a20ff059630a03436c6d96dbf8d79d4036",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "MB-ASUS-TUF-GAMING-B550M-PLUS-WIFI-II": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/mainboard-asus-tuf-gaming-b550m-plus-wifi-ii-ddr4",
+      "product_name": "Mainboard ASUS TUF GAMING B550M-PLUS WIFI II DDR4",
+      "source_sku": "TUF-GAMING-B550M-PLUS-WIFI-II",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/mainboard-asus-tuf-gaming-b550m-plus-wifi-ii-ddr4-01.jpg?v=1753069197993",
+          "local_url": "/media/products/1a0c1fba30fe5d7e250e4616b49602b3.webp",
+          "sha256": "1a0c1fba30fe5d7e250e4616b49602b3b4d2cef734e6e78d61db02713ad5965d",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/mainboard-asus-tuf-gaming-b550m-plus-wifi-ii-ddr4-02.jpg?v=1753069197993",
+          "local_url": "/media/products/963031acd2caa7e0d80bf6b3b448a91e.webp",
+          "sha256": "963031acd2caa7e0d80bf6b3b448a91e648ccbabd0419115affae19c832b0423",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "MB-ASUS-TUF-GAMING-B850M-PLUS-WIFI": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/mainboard-pc-asus-tuf-gaming-b850m-plus-wifi",
+      "product_name": "Mainboard PC ASUS TUF GAMING B850M-PLUS WIFI",
+      "source_sku": "TUF-GAMING-B850M-PLUS-WIFI",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/mainboard-pc-asus-tuf-gaming-b850m-plus-wifi-01.jpg?v=1744187635660",
+          "local_url": "/media/products/f00a7e52189f7b5a0c98bae207b3cfb5.webp",
+          "sha256": "f00a7e52189f7b5a0c98bae207b3cfb51d9d4d94e2f3c8dd4beb5b6b9e6ea25c",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/mainboard-pc-asus-tuf-gaming-b850m-plus-wifi-02.jpg?v=1744187636380",
+          "local_url": "/media/products/eb01287c0326bdcd35b249fb27292909.webp",
+          "sha256": "eb01287c0326bdcd35b249fb272929095d4887a1c37ad81c40350c05e4253720",
+          "width": 800,
+          "height": 800
+        }
+      ]
+    },
+    "MB-GIGABYTE-B650M-AORUS-ELITE-AX": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/mainboard-gigabyte-b650m-aorus-elite-ax-ddr5",
+      "product_name": "Mainboard Gigabyte B650M AORUS ELITE AX WIFI DDR5",
+      "source_sku": "B650M-AORUS-ELITE-AX",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/b650m-aorus-elite-ax-01.png?v=1763365724087",
+          "local_url": "/media/products/5a1c59c8eb44a19adb9cc352925c2ea1.webp",
+          "sha256": "5a1c59c8eb44a19adb9cc352925c2ea13a760930944cb250b398c762fa88b5aa",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/b650m-aorus-elite-ax-04.png?v=1763365724087",
+          "local_url": "/media/products/2116f01caea4832ceb7a10306bd13bd3.webp",
+          "sha256": "2116f01caea4832ceb7a10306bd13bd37fecdbfcb8e33b74af0e8850243f773e",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    "MB-GIGABYTE-B650M-AORUS-ELITE-AX-ICE": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/mainboard-gigabyte-b650m-aorus-elite-ax-ice-ddr5",
+      "product_name": "Mainboard Gigabyte B650M AORUS ELITE AX ICE WIFI DDR5",
+      "source_sku": "B650M-AORUS-ELITE-AX-ICE",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/b650m-aorus-elite-ax-ice-01.png?v=1765602983660",
+          "local_url": "/media/products/859c99dc1ae59e12bc46a9334a4deb33.webp",
+          "sha256": "859c99dc1ae59e12bc46a9334a4deb33f7afa4ef7d4f887ce74d7a4af369443e",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/b650m-aorus-elite-ax-ice-02.png?v=1765602983660",
+          "local_url": "/media/products/89aa42efd3f026c3176e467abd194ffe.webp",
+          "sha256": "89aa42efd3f026c3176e467abd194ffe1eeb9623ea85dfa3b9d3dfb3592dfb93",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    "MB-GIGABYTE-B760M-G-WIFI-PLUS": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/mainboard-pc-gigabyte-b760m-gaming-wifi-plus",
+      "product_name": "Mainboard PC Gigabyte B760M GAMING WIFI PLUS",
+      "source_sku": "B760M-G-WIFI-PLUS",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/mainboard-pc-gigabyte-b760m-gaming-wifi-plus-01.jpg?v=1743639697917",
+          "local_url": "/media/products/13debc75f0fb32bc5a8e8dbcf610e6de.webp",
+          "sha256": "13debc75f0fb32bc5a8e8dbcf610e6decbdd4bb7e558ceda565a28853665f886",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/mainboard-pc-gigabyte-b760m-gaming-wifi-plus-02.jpg?v=1743639698060",
+          "local_url": "/media/products/65f2bc3df8eca3c71a77727e2e5996f5.webp",
+          "sha256": "65f2bc3df8eca3c71a77727e2e5996f5cd400ac10b9c90ef888dd5cfd9d461a8",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "MB-GIGABYTE-B760M-G-WIFI-PLUS-DDR4": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/mainboard-pc-gigabyte-b760m-gaming-wifi-plus-ddr4",
+      "product_name": "Mainboard Gigabyte B760M GAMING WIFI PLUS DDR4",
+      "source_sku": "B760M-G-WIFI-PLUS-DDR4",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/mainboard-pc-gigabyte-b760m-gaming-wifi-plus-ddr4-01.jpg?v=1743639695493",
+          "local_url": "/media/products/402f697d02ceb8e605a7d51f03d6614d.webp",
+          "sha256": "402f697d02ceb8e605a7d51f03d6614d8fa3bebe812e3050560f2ee197fd5742",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/mainboard-pc-gigabyte-b760m-gaming-wifi-plus-ddr4-02.jpg?v=1743639695640",
+          "local_url": "/media/products/641f1f6399ee19ac9beb6f54405f667d.webp",
+          "sha256": "641f1f6399ee19ac9beb6f54405f667de3a43a86f266fac04189bd62b0556cb5",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "MB-MSI-B860M-GAMING-WIFI": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/mainboard-msi-b860m-gaming-wifi-ddr5",
+      "product_name": "Mainboard MSI B860M GAMING WIFI DDR5",
+      "source_sku": "B860M-GAMING-WIFI",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/mainboard-msi-b860m-gaming-wifi-ddr5-01.jpg?v=1763440772780",
+          "local_url": "/media/products/f167f23a954c76ac0f1363bbda154fd8.webp",
+          "sha256": "f167f23a954c76ac0f1363bbda154fd8a0dfb5d77dc74e659564c0bf5699c4a1",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/mainboard-msi-b860m-gaming-wifi-ddr5-02.jpg?v=1763440773770",
+          "local_url": "/media/products/ccd885175e0e88499951f994cfe12bed.webp",
+          "sha256": "ccd885175e0e88499951f994cfe12bed21fc43ec7c3f5c734953fe8758a00e76",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "MB-MSI-MAG-B850M-MORTAR-WIFI": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/mainboard-msi-b850m-mortar-wifi-ddr5",
+      "product_name": "Mainboard MSI B850M MORTAR WIFI DDR5",
+      "source_sku": "MAG-B850M-MORTAR-WIFI",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/2f33bbbd-c040-44ea-bf3e-bf964d725d5b.png?v=1759549570473",
+          "local_url": "/media/products/f38f9073aea7b7255c0f4e49b8e88f4a.webp",
+          "sha256": "f38f9073aea7b7255c0f4e49b8e88f4a7ecea0bb9aec3661fe153e6a866394dd",
+          "width": 1024,
+          "height": 819
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/d8f958d9-a5f8-44c9-aebc-aa9b4d25c9a2.png?v=1759549570473",
+          "local_url": "/media/products/94092cde4c839b58d8d8aa2d4cdb1a21.webp",
+          "sha256": "94092cde4c839b58d8d8aa2d4cdb1a21799a415f4d5c6721ccde54a8df7e3bee",
+          "width": 1024,
+          "height": 819
+        }
+      ]
+    },
+    "MB-MSI-PRO-B760M-B-DDR4": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/mainboard-msi-b760m-b-ddr4-2",
+      "product_name": "Mainboard MSI PRO B760M-B DDR4",
+      "source_sku": "PRO-B760M-B-DDR4",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/930b3651-8f70-4404-addd-1589106f198f.png?v=1770971406427",
+          "local_url": "/media/products/38faae00fe96e9511deb68393b2c2153.webp",
+          "sha256": "38faae00fe96e9511deb68393b2c2153a556c1cb8d158c8f95588c10b683c62a",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/15d82d78-5749-4570-9078-3e28674f5ee3.png?v=1770971406427",
+          "local_url": "/media/products/2ce30d316c186306fa46120116c7303d.webp",
+          "sha256": "2ce30d316c186306fa46120116c7303d3a6f1c5438e879d64326fedefa679d46",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "MB-MSI-PRO-B840M-P-WIFI6E": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/mainboard-msi-pro-b840m-p-wifi6e-ddr5",
+      "product_name": "Mainboard MSI PRO B840M-P WIFI6E DDR5",
+      "source_sku": "PRO-B840M-P-WIFI6E",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/mainboard-msi-pro-b840m-p-wifi6e-ddr5-01.jpg?v=1761894166963",
+          "local_url": "/media/products/0a1db7f143544cf211495f02bd7b73a3.webp",
+          "sha256": "0a1db7f143544cf211495f02bd7b73a307df7bc29e56dbd762159d911e5988e8",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/mainboard-msi-pro-b840m-p-wifi6e-ddr5-02.jpg?v=1761894167913",
+          "local_url": "/media/products/ac24cec074f59eec949c56946102daa0.webp",
+          "sha256": "ac24cec074f59eec949c56946102daa0a0b0890afbb22ac20fd15fa666527a0b",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "RAM-ADATA-AX4U300038G16-DR80": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/ram-pc-adata-xpg-spectrix-d80-ddr4-rgb-kit-16gb-2x8gb-bus-3000mhz-tan-nhiet-nuoc",
+      "product_name": "Ram PC Adata XPG Spectrix D80 RGB 16GB 3000Mhz DDR4 (2x8GB) AX4U300038G16-DR80 (Tản nhiệt nước)",
+      "source_sku": "AX4U300038G16-DR80",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/xpg-spectrix-d80-ddr4-00.jpg?v=1569833874287",
+          "local_url": "/media/products/f5cb59127edb1669e6f1ee6ee92de95a.webp",
+          "sha256": "f5cb59127edb1669e6f1ee6ee92de95ac78aa627cf1c2fb4bf25ee5b49371b2a",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/xpg-spectrix-d80-ddr4-03.jpg?v=1569833874287",
+          "local_url": "/media/products/03c7b1c5d2c46040fe4afad721de6d2f.webp",
+          "sha256": "03c7b1c5d2c46040fe4afad721de6d2f13c9965d1be4e48c1406854b3599f69d",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "RAM-ADATA-AX4U320016G16A-SBKD35": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/ram-pc-adata-xpg-gammix-d35-16gb-3200mhz-ddr4-1x16gb-ax4u320016g16a-sbkd",
+      "product_name": "RAM PC ADATA XPG GAMMIX D35 16GB 3200MHz DDR4 (1x16GB) AX4U320016G16A-SBKD",
+      "source_sku": "AX4U320016G16A-SBKD35",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ram-pc-adata-xpg-gammix-d35-16gb-3200mhz-ddr4-1x16gb-ax4u320016g16a-sbkd-01.png?v=1781257375353",
+          "local_url": "/media/products/cd77806b7779796a23ebb230d509ad70.webp",
+          "sha256": "cd77806b7779796a23ebb230d509ad70200683f8df25038895ed251cda2b11b7",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ram-pc-adata-xpg-gammix-d35-16gb-3200mhz-ddr4-1x16gb-ax4u320016g16a-sbkd-02.jpg?v=1781257376293",
+          "local_url": "/media/products/c1e77514e26900021deec331b3236d4d.webp",
+          "sha256": "c1e77514e26900021deec331b3236d4d33ec975650bb8a8cfa166de311c276e0",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "RAM-ADATA-AX5U6000C4816G-SLABBK": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/ram-pc-adata-xpg-lancer-blade-16gb-6000mhz-ddr5-1x16gb-ax5u6000c4816g-slabbk",
+      "product_name": "RAM PC ADATA XPG Lancer Blade 16GB 6000MHz DDR5 (1x16GB) AX5U6000C4816G-SLABBK",
+      "source_sku": "AX5U6000C4816G-SLABBK",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ram-pc-adata-xpg-lancer-blade-16gb-6000mhz-ddr5-1x16gb-ax5u6000c4816g-slabbk-01.jpg?v=1781672792017",
+          "local_url": "/media/products/2a5f97e4853f75666db231495730e3cb.webp",
+          "sha256": "2a5f97e4853f75666db231495730e3cbdffd31f9e011e5e9824c09f12acd64f3",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ram-pc-adata-xpg-lancer-blade-16gb-6000mhz-ddr5-1x16gb-ax5u6000c4816g-slabbk-02.jpg?v=1781672793677",
+          "local_url": "/media/products/67ae9ba1dc0519c2e551a08ddabecbc2.webp",
+          "sha256": "67ae9ba1dc0519c2e551a08ddabecbc2016acb1a3c722c655abe31abbdbfde99",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "RAM-AIRUNNER-RN43216G5U0M180B": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/ram-pc-airunner-memrunner-16gb-3200mhz-ddr4-1x16gb-rn43216g5u0m180b",
+      "product_name": "RAM PC AIRUNNER MEMRUNNER 16GB 3200MHz DDR4 (1x16GB) RN43216G5U0M180B",
+      "source_sku": "RN43216G5U0M180B",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ram-pc-airunner-memrunner-16gb-3200mhz-ddr4-1x16gb-rn43216g5u0m180b-01.jpg?v=1769396316633",
+          "local_url": "/media/products/95f0a35f7fefe6c0f058c7da94a5bfa4.webp",
+          "sha256": "95f0a35f7fefe6c0f058c7da94a5bfa49d1485237e32351ba06afd82c1207530",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ram-pc-airunner-memrunner-16gb-3200mhz-ddr4-1x16gb-rn43216g5u0m180b-02.jpg?v=1769396318207",
+          "local_url": "/media/products/1c240e97ffa9de099b424ab6647b8569.webp",
+          "sha256": "1c240e97ffa9de099b424ab6647b856939f6791fb1502b6b6f6ce0f4d1bf7443",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "RAM-AIRUNNER-RN43216G5U2J221B": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/ram-pc-airunner-memrunner-16gb-3200mhz-ddr4-1x16gb-rn43216g5u2j221b",
+      "product_name": "RAM PC AIRUNNER MEMRUNNER 16GB 3200MHz DDR4 (1x16GB) For Intel RN43216G5U2J221B",
+      "source_sku": "RN43216G5U2J221B",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ram-pc-airunner-memrunner-16gb-3200mhz-ddr4-1x16gb-rn43216g5u2j221b-05.jpg?v=1773744181743",
+          "local_url": "/media/products/9b3def4f892bb9b483c5d13eaf494eef.webp",
+          "sha256": "9b3def4f892bb9b483c5d13eaf494eef01001e065f1f1034fe12d93aa88be264",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ram-pc-airunner-memrunner-16gb-3200mhz-ddr4-1x16gb-rn43216g5u2j221b-01.jpg?v=1773744278277",
+          "local_url": "/media/products/5cc5195fe91b86bb8b4e97bd80e974a2.webp",
+          "sha256": "5cc5195fe91b86bb8b4e97bd80e974a2e54c9998fef76ac7f5c38f9146b8300e",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "RAM-AIRUNNER-RN56016G8U1P381B": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/ram-pc-airunner-memrunner-16gb-6000mhz-ddr5-1x16gb-rn56016g8u1p381b",
+      "product_name": "RAM PC AIRUNNER MEMRUNNER 16GB 6000MHz DDR5 (1x16GB) RN56016G8U1P381B",
+      "source_sku": "RN56016G8U1P381B",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ram-pc-airunner-memrunner-16gb-6000mhz-ddr5-1x16gb-rn56016g8u1p381b-01.jpg?v=1768818454630",
+          "local_url": "/media/products/b2eb0a4c4ca17897d8c915f46f61b19c.webp",
+          "sha256": "b2eb0a4c4ca17897d8c915f46f61b19c9443e8c7dc0e0008310698ca76c38927",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ram-pc-airunner-memrunner-16gb-6000mhz-ddr5-1x16gb-rn56016g8u1p381b-02.jpg?v=1768818455327",
+          "local_url": "/media/products/350964ecf472697a762f9717b3bff8b7.webp",
+          "sha256": "350964ecf472697a762f9717b3bff8b7315f02ee934b809e6ddc3a3bcb62e3c0",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "RAM-ANTEC-AM4U32168G11-7DKR": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/ram-pc-antec-katana-7-series-rgb-black-16gb-3200mhz-ddr4-2x8gb-am4u32168g11-7dkr",
+      "product_name": "Ram PC Antec KATANA 7 Series RGB Black 16GB 3200Mhz DDR4 (2x8GB) AM4U32168G11-7DKR",
+      "source_sku": "AM4U32168G11-7DKR",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/katana-kit-01.jpg?v=1590222256180",
+          "local_url": "/media/products/bf474319ac4c5cfb6398253e8edef9e0.webp",
+          "sha256": "bf474319ac4c5cfb6398253e8edef9e0c91daef72d530462de7673999cec0057",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/katana-kit-02.jpg?v=1590222256773",
+          "local_url": "/media/products/ebd6787954b0fd9bf390cdcbed5d71b9.webp",
+          "sha256": "ebd6787954b0fd9bf390cdcbed5d71b93aef314b9bc915b91f5a163775b5f6f5",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "RAM-CORSAIR-CMG32GX5M2E6000Z36": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/ram-pc-corsair-vengeance-rgb-rs-32gb-6000mhz-ddr5-2x16gb-cmg32gx5m2e6000z36",
+      "product_name": "RAM PC Corsair Vengeance RGB RS 32GB 6000MHz DDR5 (2x16GB) CMG32GX5M2E6000Z36",
+      "source_sku": "CMG32GX5M2E6000Z36",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ram-corsair-vengeance-rgb-rs-32gb-6000mhz-ddr5-2x16gb-cmg32gx5m2e6000z36-07.jpg?v=1782373914397",
+          "local_url": "/media/products/7496d94a0f3796842e99471099034194.webp",
+          "sha256": "7496d94a0f3796842e994710990341947a6d83229f4f30a852e3a16924428245",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ram-corsair-vengeance-rgb-rs-32gb-6000mhz-ddr5-2x16gb-cmg32gx5m2e6000z36-02.jpg?v=1782369835700",
+          "local_url": "/media/products/88c2b6e2d1272ec4d24ecc4c2c0ed249.webp",
+          "sha256": "88c2b6e2d1272ec4d24ecc4c2c0ed24961fc0ebd6296dc7bd18f7ef19cd1e19a",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "RAM-G-SKILL-F4-3600C18S-16GTZR": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/ram-pc-g-skill-trident-z-rgb-16gb-3600mhz-ddr4-16gbx1-f4-3600c18s-16gtzr",
+      "product_name": "RAM PC G.SKILL Trident Z RGB 16GB 3600MHz DDR4 (16GBx1) F4-3600C18S-16GTZR",
+      "source_sku": "F4-3600C18S-16GTZR",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ram-pc-g-skill-trident-z-rgb-16gb-3600mhz-ddr4-16gbx1-f4-3600c18s-16gtzr-01.jpg?v=1787906181457",
+          "local_url": "/media/products/5d1405636b19ddfaec62c811e0557103.webp",
+          "sha256": "5d1405636b19ddfaec62c811e0557103c31a9a9b5a577af6d9317d98900fd052",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ram-pc-g-skill-trident-z-rgb-16gb-3600mhz-ddr4-16gbx1-f4-3600c18s-16gtzr-02.jpg?v=1787906181457",
+          "local_url": "/media/products/102591aa8546c44c85975ecaaae71551.webp",
+          "sha256": "102591aa8546c44c85975ecaaae71551b4f86a3ca1df732f9f709f6457eb703c",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "RAM-KINGBANK-KINGBANK-KJIB": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/ram-pc-kingbank-kjib-16gb-3200mhz-ddr4-1x16gb-for-intel",
+      "product_name": "RAM PC KINGBANK KJIB 16GB 3200MHz DDR4 (1x16GB) For Intel",
+      "source_sku": "KINGBANK-KJIB",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ram-pc-kingbank-kjib-16gb-3200mhz-ddr4-1x16gb-for-intel-01.jpg?v=1770867368993",
+          "local_url": "/media/products/500b80db9916d79277c61e721524ce71.webp",
+          "sha256": "500b80db9916d79277c61e721524ce71cf83be7c201b1469d57a98ebfa1c7fea",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ram-pc-kingbank-kjib-16gb-3200mhz-ddr4-1x16gb-for-intel-02.webp?v=1770867368993",
+          "local_url": "/media/products/bf96781ce9f20bcf229dba263f5335d6.webp",
+          "sha256": "bf96781ce9f20bcf229dba263f5335d68bd32f8e8daa5ff2a1f198780ae12f94",
+          "width": 990,
+          "height": 990
+        }
+      ]
+    },
+    "RAM-KINGSTON-KF432C16BB1-16WP": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/ram-pc-kingston-fury-beast-black-16gb-3200mhz-ddr4-kf432c16bb1-16wp",
+      "product_name": "Ram PC Kingston Fury Beast Black 16GB 3200MHz DDR4 KF432C16BB1/16WP",
+      "source_sku": "KF432C16BB1/16WP",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/fury-beast-ddr4-black-02-40804750-7b55-4921-a17f-1c224b19259a-06ccca9d-52bd-49af-abdd-f967f32f720e.jpg?v=1757040207877",
+          "local_url": "/media/products/517204997ad28bf18d4b117e98f73ea2.webp",
+          "sha256": "517204997ad28bf18d4b117e98f73ea29342a643288b6af2aff034f87ab574c4",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/fury-beast-ddr4-black-01-18d92331-e4f3-41db-8911-20cdfb59efd6-cfb0d9d5-0131-4228-b267-3add8486f62a.jpg?v=1757040207877",
+          "local_url": "/media/products/e5e8ec636cc28b6accd13ddc311a66b5.webp",
+          "sha256": "e5e8ec636cc28b6accd13ddc311a66b5ee22a9be17ef0df3aaa8c9cbe03bad8f",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "RAM-LEXAR-LD4BU008G-R3600GDLA": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/ram-pc-lexar-ares-rgb-black-16gb-3600mhz-ddr4-2x8gb",
+      "product_name": "Ram PC Lexar ARES RGB Black 16GB 3600MHz DDR4 (2x8GB) LD4BU008G-R3600GDLA",
+      "source_sku": "LD4BU008G-R3600GDLA",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ram-pc-lexar-ares-rgb-black-16gb-3600mhz-ddr4-2x8gb-03-af433318-724a-4bb7-8072-0f505233340c-ad74b507-01ff-4d6a-94af-17d26a020986.jpg?v=1754793606890",
+          "local_url": "/media/products/3d519302cab7671dbf780bcfadb50293.webp",
+          "sha256": "3d519302cab7671dbf780bcfadb50293ddf0cdd67e2fe4311c17c1b07f532eb0",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ram-pc-lexar-ares-rgb-black-16gb-3600mhz-ddr4-2x8gb-01.jpg?v=1754793607680",
+          "local_url": "/media/products/ed256b668257db35c3ea13edc4f867b6.webp",
+          "sha256": "ed256b668257db35c3ea13edc4f867b65db357c330cdbba57831f67e124e4938",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "RAM-LEXAR-LD4BU016G-R3600GDLA": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/ram-pc-lexar-ares-rgb-32gb-3600mhz-ddr4-2x16gb-ld4bu016g-r3600gdla",
+      "product_name": "Ram PC Lexar ARES RGB 32GB 3600MHz DDR4 (2x16GB) LD4BU016G-R3600GDLA",
+      "source_sku": "LD4BU016G-R3600GDLA",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ram-pc-lexar-ares-rgb-32gb-3600mhz-ddr4-2x16gb-ld4bu016g-r3600gdla.jpg?v=1719680806457",
+          "local_url": "/media/products/70ab671c3e2db5a6f628a848d5a2304d.webp",
+          "sha256": "70ab671c3e2db5a6f628a848d5a2304df0168e52ec362da232c1ac5754277073",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ram-pc-lexar-ares-rgb-32gb-3600mhz-ddr4-2x16gb-ld4bu016g-r3600gdla-2.jpg?v=1719680806627",
+          "local_url": "/media/products/f2ec46a195a0d0863b2abedb5dc45176.webp",
+          "sha256": "f2ec46a195a0d0863b2abedb5dc45176a6ac2eaff009e36b6a87ee87b19cdec4",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "RAM-PATRIOT-PSP48G3200H1": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/ram-pc-patriot-signature-premium-8gb-3200mhz-ddr4-1x8gb-psp48g3200h1",
+      "product_name": "RAM PC Patriot Signature Premium 8GB 3200MHz DDR4 (1x8GB) PSP48G3200H1",
+      "source_sku": "PSP48G3200H1",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ram-pc-patriot-signature-premium-8gb-3200mhz-ddr4-1x8gb-psp48g3200h1-01.jpg?v=1780885900827",
+          "local_url": "/media/products/e6307d25d394a26cc30c34d2c1198081.webp",
+          "sha256": "e6307d25d394a26cc30c34d2c1198081f739529307ad1d77ec6b3c7d280b053e",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ram-pc-patriot-signature-premium-8gb-3200mhz-ddr4-1x8gb-psp48g3200h1-02.jpg?v=1780885902347",
+          "local_url": "/media/products/7823febc18a6f37f428b2eb8bcbc917d.webp",
+          "sha256": "7823febc18a6f37f428b2eb8bcbc917d5e40d7ee87e7714903cd00f782c3e5bf",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "RAM-SAMSUNG-M378A2K43EB1-CWED0": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/ram-pc-samsung-16gb-3200mhz-ddr4-m378a2k43eb1-cwed0",
+      "product_name": "Ram PC Samsung 16GB 3200MHz DDR4 M378A2K43EB1-CWED0",
+      "source_sku": "M378A2K43EB1-CWED0",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ss2.jpg?v=1704776548550",
+          "local_url": "/media/products/b3761534d6b1976ec21c4bbf5df18195.webp",
+          "sha256": "b3761534d6b1976ec21c4bbf5df181953d3dc486465c5eae703e471dbc427f58",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ss1.jpg?v=1704776549627",
+          "local_url": "/media/products/be288700de5b36174f76679cf6be4e88.webp",
+          "sha256": "be288700de5b36174f76679cf6be4e88edd57c4be06ec7d3443626ea7835d513",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "RAM-TEAMGROUP-FF3D516G6000HC38J01": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/ram-pc-teamgroup-delta-black-rgb-16gb-6000mhz-ddr5-1x16gb-ff3d516g6000hc38j01",
+      "product_name": "RAM PC TeamGroup Delta Black RGB 16GB 6000MHz DDR5 (1x16GB) FF3D516G6000HC38J01",
+      "source_sku": "FF3D516G6000HC38J01",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ram-pc-teamgroup-delta-black-rgb-16gb-6000mhz-ddr5-1x16gb-ff3d516g6000hc38j01-01.jpg?v=1790830804430",
+          "local_url": "/media/products/06efaf5410f69daf245bbb9cfb3da01c.webp",
+          "sha256": "06efaf5410f69daf245bbb9cfb3da01ce992259b96c861473ff2a6a2870f1872",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ram-pc-teamgroup-delta-black-rgb-16gb-6000mhz-ddr5-1x16gb-ff3d516g6000hc38j01-02.jpg?v=1790830804430",
+          "local_url": "/media/products/795a065d2ca0370cd25ccf3d9292d252.webp",
+          "sha256": "795a065d2ca0370cd25ccf3d9292d25258590fa67d3c26f370bcf7acc8cb4469",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "VGA-ASROCK-RX7600XT-CL-16GO": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/vga-asrock-radeon-rx-7600-xt-challenger-16gb-oc-gddr6-rx7600xt-cl-16go",
+      "product_name": "VGA ASRock Radeon RX 7600 XT Challenger 16GB OC GDDR6 RX7600XT-CL-16GO",
+      "source_sku": "RX7600XT-CL-16GO",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/vga-asrock-radeon-rx-7600-xt-challenger-16gb-oc-gddr6-rx7600xt-cl-16go-08.jpg?v=1743639725077",
+          "local_url": "/media/products/97dc7116c74a4ee04ba51027af6f3c2f.webp",
+          "sha256": "97dc7116c74a4ee04ba51027af6f3c2f95975dfae006ce3c6a751f45d1fe9af3",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/vga-asrock-radeon-rx-7600-xt-challenger-16gb-oc-gddr6-rx7600xt-cl-16go-07.jpg?v=1743639725253",
+          "local_url": "/media/products/033dd49341ef8c1b8329bb2d45a946ea.webp",
+          "sha256": "033dd49341ef8c1b8329bb2d45a946eadcbf685658a9b66e4788fd78d6ebed86",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "VGA-ASROCK-RX7700XT-SL-12GO": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/vga-asrock-radeon-rx-7700-xt-steel-legend-12g-oc-gddr6-rx7700xt-sl-12go",
+      "product_name": "VGA ASRock Radeon RX 7700 XT Steel Legend 12G OC GDDR6 RX7700XT-SL-12GO",
+      "source_sku": "RX7700XT-SL-12GO",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/vga-asrock-radeon-rx-7700-xt-steel-legend-12g-oc-gddr6-rx7700xt-sl-12go.jpg?v=1743639002040",
+          "local_url": "/media/products/439614544b08d987def21035f1f74946.webp",
+          "sha256": "439614544b08d987def21035f1f74946bb129a8ef21b73528b8c194f9399b86b",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/vga-asrock-radeon-rx-7800-xt-steel-legend-16g-oc-gddr6-rx7800xt-sl-16go-5-341ad86e-f117-48fe-8fe9-611c02675c7e.jpg?v=1743639002243",
+          "local_url": "/media/products/34476dff326f7f84cfd8d25e310b888f.webp",
+          "sha256": "34476dff326f7f84cfd8d25e310b888fe1a44ee5fa99260341bf5cb79404ed5a",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "VGA-ASUS-T1-RTX5060TI-O8G-GAMING": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/vga-asus-t1-geforce-rtx-5060-ti-8gb-gddr7-oc-edition",
+      "product_name": "VGA ASUS T1 GeForce RTX 5060 Ti 8GB GDDR7 OC Edition",
+      "source_sku": "T1-RTX5060TI-O8G-GAMING",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/747b0696-43a4-4608-b141-2b325a6b1935.jpg?v=1787729059923",
+          "local_url": "/media/products/fb52d71c04fdade99956b01f419e2546.webp",
+          "sha256": "fb52d71c04fdade99956b01f419e254644fe0061e985dabf5d896288f22220db",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/7fabfcd8-7b1a-4bae-ac33-c0c3b6ef341a.jpg?v=1787729059923",
+          "local_url": "/media/products/8c0db0d90646fb38cfc41eee0be0499e.webp",
+          "sha256": "8c0db0d90646fb38cfc41eee0be0499e351c1a1d1b4b92afb57ec2eea762c700",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "VGA-ASUS-T1-RTX5070-O12G-GAMING": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/vga-asus-t1-geforce-rtx-5070-12gb-gddr7-oc-edition",
+      "product_name": "VGA ASUS T1 GeForce RTX 5070 12GB GDDR7 OC Edition",
+      "source_sku": "T1-RTX5070-O12G-GAMING",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/vga-asus-t1-geforce-rtx-5070-12gb-gddr7-oc-edition-01.jpg?v=1787799830330",
+          "local_url": "/media/products/27fd9edd83de4fc1c0298850d5654195.webp",
+          "sha256": "27fd9edd83de4fc1c0298850d56541953a25eca8a85187a445914e72bd530fef",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/vga-asus-t1-geforce-rtx-5070-12gb-gddr7-oc-edition-02.jpg?v=1787799834500",
+          "local_url": "/media/products/c697d67c334a5f0b3d4f6858fc023518.webp",
+          "sha256": "c697d67c334a5f0b3d4f6858fc0235181e54d62a570066fd4b86d72f7409f1d7",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "VGA-COLORFUL-RTX-5060-ULTRA-W-DUO-OC-8GB-V": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/vga-colorful-igame-geforce-rtx-5060-ultra-w-duo-oc-8gb-v-gddr7",
+      "product_name": "VGA Colorful iGame GeForce RTX 5060 Ultra W DUO OC 8GB-V GDDR7",
+      "source_sku": "RTX-5060-Ultra-W-DUO-OC-8GB-V",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/vga-colorful-igame-geforce-rtx-5060-ultra-w-duo-oc-8gb-v-gddr7-01.jpg?v=1749211861533",
+          "local_url": "/media/products/d23e8dec8483e17208d1410c1ba96fd5.webp",
+          "sha256": "d23e8dec8483e17208d1410c1ba96fd5cb3ae2d73c30a207afbf1bc917e2b21b",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/vga-colorful-igame-geforce-rtx-5060-ultra-w-duo-oc-8gb-v-gddr7-02.jpg?v=1749211862463",
+          "local_url": "/media/products/5a542bf43b947fa706e4529158e1ab33.webp",
+          "sha256": "5a542bf43b947fa706e4529158e1ab3383f711958e4f637238ea4dafd752ac64",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "VGA-COLORFUL-RTX5060-ULTRA-W-OC-8GB": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/vga-colorful-igame-geforce-rtx-5060-ultra-w-oc-8gb-v-gddr7",
+      "product_name": "VGA Colorful iGame GeForce RTX 5060 Ultra W OC 8GB-V GDDR7",
+      "source_sku": "RTX5060-ULTRA-W-OC-8GB",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/vga-colorful-igame-geforce-rtx-5060-ultra-w-oc-8gb-v-gddr7-01.jpg?v=1783564091067",
+          "local_url": "/media/products/3c9a015e5a8743e161d300228c286fac.webp",
+          "sha256": "3c9a015e5a8743e161d300228c286fac707d49b01b1064acdef20dec104d8cc8",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/vga-colorful-igame-geforce-rtx-5060-ultra-w-oc-8gb-v-gddr7-02.jpg?v=1783564092040",
+          "local_url": "/media/products/77a666e1ccd8a1a881a86788e5b9d704.webp",
+          "sha256": "77a666e1ccd8a1a881a86788e5b9d7040d83fd5cab07b9e563ee4d9937ba9faf",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "VGA-GIGABYTE-GV-N5060WF2OC-8GD": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/vga-gigabyte-geforce-rtx-5060-winforce-oc-8gb-gddr7",
+      "product_name": "VGA Gigabyte GeForce RTX 5060 WINFORCE OC 8GB GDDR7",
+      "source_sku": "GV-N5060WF2OC-8GD",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/vga-gigabyte-geforce-rtx-5060-winforce-oc-8gb-gddr7-01.jpg?v=1789023758553",
+          "local_url": "/media/products/dce229f405c221a01ac5e5122a87e990.webp",
+          "sha256": "dce229f405c221a01ac5e5122a87e990dfc0d81c25d1803ec1905cec5697270b",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/vga-gigabyte-geforce-rtx-5060-winforce-oc-8gb-gddr7-02.jpg?v=1789023760040",
+          "local_url": "/media/products/b95be17b6d69e6adc8753086fd68dd8f.webp",
+          "sha256": "b95be17b6d69e6adc8753086fd68dd8fc275ebfbb3043fe3acaf99060ced071e",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "VGA-MSI-G5060-8V2CV1": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/vga-msi-geforce-rtx-5060-ventus-2x-oc-v1-8gb-gddr7",
+      "product_name": "VGA MSI GeForce RTX 5060 VENTUS 2X OC V1 8GB GDDR7",
+      "source_sku": "G5060-8V2CV1",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/vga-msi-geforce-rtx-5060-ventus-2x-oc-v1-8gb-gddr7-01.jpg?v=1788860706130",
+          "local_url": "/media/products/d1e9f972c600dd646c0f0161de1894bb.webp",
+          "sha256": "d1e9f972c600dd646c0f0161de1894bb804544c36444f1374dcb0d4837cb6ac3",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/vga-msi-geforce-rtx-5060-ventus-2x-oc-v1-8gb-gddr7-02.jpg?v=1788860707123",
+          "local_url": "/media/products/88569f2e6f2e13443af72800774850f7.webp",
+          "sha256": "88569f2e6f2e13443af72800774850f756ef32209e4b9af004ed7a17da7a6404",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "VGA-MSI-G507T-16FEC": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/vga-msi-geforce-rtx-5070-ti-16g-frieren-edition-oc-16gb-gddr7",
+      "product_name": "VGA MSI GeForce RTX 5070 Ti 16G FRIEREN EDITION OC 16GB GDDR7",
+      "source_sku": "G507T-16FEC",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/vga-msi-geforce-rtx-5070-ti-16g-frieren-edition-oc-16gb-gddr7-01.jpg?v=1775197701460",
+          "local_url": "/media/products/1071b453c1dc919e437c17bd8c3d945c.webp",
+          "sha256": "1071b453c1dc919e437c17bd8c3d945c2ca30d109ddd98d11de0e6f96b0c34d3",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/vga-msi-geforce-rtx-5070-ti-16g-frieren-edition-oc-16gb-gddr7-02.jpg?v=1775197701460",
+          "local_url": "/media/products/c8fb06e30bb4dc5b05416932120a12e5.webp",
+          "sha256": "c8fb06e30bb4dc5b05416932120a12e5ac2d840c8eb68f324ebc363bd4f7d8c3",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "VGA-PALIT-NE64060019P1-1070L": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/vga-pelit-geforce-rtx-4060-8gb-gddr6-infinity-2-ne64060019p1-1070l",
+      "product_name": "VGA Palit GeForce RTX 4060 8GB GDDR6 Infinity 2 NE64060019P1-1070L",
+      "source_sku": "NE64060019P1-1070L",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/vga-palit-geforce-rtx-4060-8gb-gddr6-infinity-2-ne64060019p1-1070l-01.jpg?v=1735232725990",
+          "local_url": "/media/products/9c5c8d56154d44a2fd21ece1a56e77b0.webp",
+          "sha256": "9c5c8d56154d44a2fd21ece1a56e77b01ff288f6be8b687313601b1d425dbeab",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/vga-palit-geforce-rtx-4060-8gb-gddr6-infinity-2-ne64060019p1-1070l-02.jpg?v=1735232726133",
+          "local_url": "/media/products/2676fc0221246fd944080023ed828bb1.webp",
+          "sha256": "2676fc0221246fd944080023ed828bb1dd9f3b39e6603dcf06461b3fa3f3b100",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "VGA-POWERCOLOR-AXRX-6500XT-4GBD6-DH-OC": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/vga-powercolor-radeon-fighter-rx-6500-xt-4gb-gddr6-axrx-6500xt-4gbd6-dh-oc",
+      "product_name": "VGA PowerColor Radeon Fighter RX 6500 XT 4GB GDDR6 AXRX-6500XT-4GBD6-DH/OC",
+      "source_sku": "AXRX-6500XT-4GBD6-DH/OC",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/vga-radeon-fighter-rx-6500-xt-4gb-gddr6-axrx-6500xt-4gbd6-dh-oc-05.jpg?v=1754585542830",
+          "local_url": "/media/products/bc524b3ced29b397924d2648489983b3.webp",
+          "sha256": "bc524b3ced29b397924d2648489983b3db1962e335935fc7a3e5be2abf1d07ee",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/vga-radeon-fighter-rx-6500-xt-4gb-gddr6-axrx-6500xt-4gbd6-dh-oc-01.jpg?v=1754585542830",
+          "local_url": "/media/products/c36b3b6d7fbeca95cbe54d7d8f7863d1.webp",
+          "sha256": "c36b3b6d7fbeca95cbe54d7d8f7863d1301493ced509cf4cb66cf0a2fac49f57",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "VGA-SAPPHIRE-11348-02-20G": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/vga-sapphire-pure-radeon-rx-9070-xt-gaming-oc-16gb-gddr6",
+      "product_name": "VGA Sapphire PURE Radeon RX 9070 XT Gaming OC 16GB GDDR6",
+      "source_sku": "11348-02-20G",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/vga-sapphire-pure-radeon-rx-9070-xt-gaming-oc-16gb-gddr6-01.jpg?v=1756200567700",
+          "local_url": "/media/products/6a4e452e3394fb0690272b832b97dfa2.webp",
+          "sha256": "6a4e452e3394fb0690272b832b97dfa2a25837cde90e62c9421c1f48f3118896",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/vga-sapphire-pure-radeon-rx-9070-xt-gaming-oc-16gb-gddr6-02.jpg?v=1756200568687",
+          "local_url": "/media/products/3951079cbf241d616b87323fd2f13ed1.webp",
+          "sha256": "3951079cbf241d616b87323fd2f13ed136b53bee4dd80508cc2d2a92e2059373",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "VGA-SPARKLE-SA750R-8GOC": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/vga-sparkle-intel-arc-a750-roc-oc-edition-8gb-gddr6-a750-roc-8g",
+      "product_name": "VGA SPARKLE Intel Arc A750 ROC OC Edition 8GB GDDR6",
+      "source_sku": "SA750R-8GOC",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/vga-sparkle-intel-arc-a750-roc-oc-edition-8gb-gddr6-a750-roc-8g-01.jpg?v=1781857890900",
+          "local_url": "/media/products/3d32a5b9bc08f9fdd75e2fbe369fc9c4.webp",
+          "sha256": "3d32a5b9bc08f9fdd75e2fbe369fc9c4c44a7b20a6c49d57001c059fadc8190b",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/vga-sparkle-intel-arc-a750-roc-oc-edition-8gb-gddr6-a750-roc-8g-02.jpg?v=1781857891887",
+          "local_url": "/media/products/5dcb2c47e31e5e68f5f8c69918ee4617.webp",
+          "sha256": "5dcb2c47e31e5e68f5f8c69918ee46172afb5d41e949bbf11396eafee0256b21",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "VGA-MSI-G506T-8V2CP": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/vga-msi-geforce-rtx-5060-ti-ventus-2x-oc-plus-8gb-gddr7",
+      "product_name": "VGA MSI GeForce RTX 5060 Ti VENTUS 2X OC PLUS 8GB GDDR7",
+      "source_sku": "G506T-8V2CP",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/vga-msi-geforce-rtx-5060-ti-ventus-2x-plus-8gb-gddr7-01-59d20329-671f-4fca-9db1-29987c675699.jpg?v=1773482922263",
+          "local_url": "/media/products/b9a4b797078e93463f265f78dde70c63.webp",
+          "sha256": "b9a4b797078e93463f265f78dde70c63bb3864a4cf6bcceff003cf3e74d21fe2",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/vga-msi-geforce-rtx-5060-ti-ventus-2x-plus-8gb-gddr7-02-655cec54-9ced-4073-bfed-26ab5fac8ee6.jpg?v=1773482922263",
+          "local_url": "/media/products/117fc085f2eb96a8bbaade3d36829c30.webp",
+          "sha256": "117fc085f2eb96a8bbaade3d36829c306660f3d4c1a3af267a45ce6fd6f01171",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "SSD-ADATA-SLEG-860-1000GCS": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/ssd-adata-legend-860-1tb-pcie-gen4-x4-nvme-m-2-sleg-860-1000gcs",
+      "product_name": "SSD ADATA Legend 860 1TB PCIe Gen4 x4 NVMe M.2 SLEG-860-1000GCS",
+      "source_sku": "SLEG-860-1000GCS",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ssd-adata-legend-860-1tb-pcie-gen4-x4-nvme-m-2-sleg-860-1000gcs-06.jpg?v=1765162593980",
+          "local_url": "/media/products/c1e99bc0156a1a903d3f56a6f0135d4a.webp",
+          "sha256": "c1e99bc0156a1a903d3f56a6f0135d4a6b468a505fd0cb5dca5a891d8e1761d8",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ssd-adata-legend-860-1tb-pcie-gen4-x4-nvme-m-2-sleg-860-1000gcs-10.jpg?v=1765162981310",
+          "local_url": "/media/products/44fb2cf1ad04425fce65a07c1c66d29e.webp",
+          "sha256": "44fb2cf1ad04425fce65a07c1c66d29ec81a3b35c2fe8d2c40efa8d4fbb5b459",
+          "width": 800,
+          "height": 800
+        }
+      ]
+    },
+    "SSD-ADATA-SLEG-860-2000GCS": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/ssd-adata-legend-860-2tb-pcie-gen4-x4-nvme-m-2-sleg-860-2000gcs",
+      "product_name": "SSD ADATA Legend 860 2TB PCIe Gen4 x4 NVMe M.2 SLEG-860-2000GCS",
+      "source_sku": "SLEG-860-2000GCS",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ssd-adata-legend-860-2tb-pcie-gen4-x4-nvme-m-2-sleg-860-2000gcs-01.jpg?v=1780297423070",
+          "local_url": "/media/products/e469356f235af72ac6c2be1d212a8fbc.webp",
+          "sha256": "e469356f235af72ac6c2be1d212a8fbcb9ab909d921d531f44f9f2d7c5afb8ae",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ssd-adata-legend-860-2tb-pcie-gen4-x4-nvme-m-2-sleg-860-2000gcs-02.jpg?v=1780297424307",
+          "local_url": "/media/products/53d1c0069e9bbc93198d98ec980b850e.webp",
+          "sha256": "53d1c0069e9bbc93198d98ec980b850eb213ce7947f33c5f1f229962fc987a57",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "SSD-BIWIN-BM100NN01TB-RGX": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/ssd-biwin-m100-1tb-2-5-inch-sata-iii-bm100nn01tb-rgx",
+      "product_name": "SSD Biwin M100 1TB 2.5-Inch SATA III BM100NN01TB-RGX",
+      "source_sku": "BM100NN01TB-RGX",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ssd-biwin-m100-1tb-2-5-inch-sata-iii-bm100nn01tb-rgx-01.jpg?v=1791519049487",
+          "local_url": "/media/products/78cb1005e2ac645951d39d907e62e0e5.webp",
+          "sha256": "78cb1005e2ac645951d39d907e62e0e565d8c45933f50821ccd0b6c9731485d7",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ssd-biwin-m100-1tb-2-5-inch-sata-iii-bm100nn01tb-rgx-02.jpg?v=1791519050677",
+          "local_url": "/media/products/9e699a8d11bd74625cf86a3e821e44ce.webp",
+          "sha256": "9e699a8d11bd74625cf86a3e821e44ce5f4b9e54a92ca405da48aceb7d69c3cd",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "SSD-CRUCIAL-CT1000E100SSD8": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/ssd-crucial-e100-1tb-m-2-pcie-gen4-x4-nvme-ct1000e100ssd8",
+      "product_name": "SSD Crucial E100 1TB M.2 PCIe Gen4 NVMe CT1000E100SSD8",
+      "source_sku": "CT1000E100SSD8",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ssd-crucial-e100-1tb-m-2-pcie-gen4-x4-nvme-ct1000e100ssd8-01.jpg?v=1779092051180",
+          "local_url": "/media/products/ca9a0a2f54c9d25925da53c1f2ef2896.webp",
+          "sha256": "ca9a0a2f54c9d25925da53c1f2ef289622f51abc446b28f9b68c1dd69cc230f0",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ssd-crucial-e100-1tb-m-2-pcie-gen4-x4-nvme-ct1000e100ssd8-02.jpg?v=1779092063067",
+          "local_url": "/media/products/29d6f60e2143d4fb41af0d58433f0b31.webp",
+          "sha256": "29d6f60e2143d4fb41af0d58433f0b318ee8d1747c3479d3311604b5c56f53aa",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "SSD-CRUCIAL-CT2000P510SSD8": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/ssd-crucial-p510-2tb-m-2-pcie-gen5-x4-nvme-ct2000p510ssd8",
+      "product_name": "SSD Crucial P510 2TB M.2 PCIe Gen5 x4 NVMe CT2000P510SSD8",
+      "source_sku": "CT2000P510SSD8",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ssd-crucial-p510-2tb-m-2-pcie-gen5-x4-nvme-ct2000p510ssd8-01.jpg?v=1769426406177",
+          "local_url": "/media/products/b426eeb8e4bb66e40579f64260b12639.webp",
+          "sha256": "b426eeb8e4bb66e40579f64260b12639e53342e3cc988684ae5b4a30a40fd19b",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ssd-crucial-p510-2tb-m-2-pcie-gen5-x4-nvme-ct2000p510ssd8-02.jpg?v=1769426407993",
+          "local_url": "/media/products/dbfe64966cb8304570ad3f3526629cf1.webp",
+          "sha256": "dbfe64966cb8304570ad3f3526629cf12b96a2196f1787896add70ddb8574805",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "SSD-GIGABYTE-GP-ASM2NE6200TTTD": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/ssd-gigabyte-aorus-2tb-pcie-gen4-x4-nvme-m-2-gp-asm2ne6200tttd",
+      "product_name": "SSD Gigabyte Aorus 2TB PCIe Gen4 x4 NVMe M.2 GP-ASM2NE6200TTTD",
+      "source_sku": "GP-ASM2NE6200TTTD",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ssd-gigabyte-aorus-2tb-pcie-gen4-x4-nvme-m-2-gp-asm2ne6200tttd.png?v=1630418196113",
+          "local_url": "/media/products/abac79b15df5d0c8504bcebb621cd5bf.webp",
+          "sha256": "abac79b15df5d0c8504bcebb621cd5bf333174a03032226432211c3b88e859ef",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ssd-gigabyte-aorus-2tb-pcie-gen4-x4-nvme-m-2-gp-asm2ne6200tttd-4.png?v=1630418196113",
+          "local_url": "/media/products/f1f3b33071a1f4a0a2f0bab9288081c7.webp",
+          "sha256": "f1f3b33071a1f4a0a2f0bab9288081c75b179415bb25f5f07daced0807e3e086",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "SSD-HUADISK-HYV512X3-HXY": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/ssd-huadisk-512gb-m-2-pcie-gen3-x4-nvme-hyv512x3-hxy",
+      "product_name": "SSD HUADISK 512GB M.2 PCIe Gen3 x4 NVMe HYV512X3(HXY)",
+      "source_sku": "HYV512X3(HXY)",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ssd-huadisk-512gb-m-2-pcie-gen3-x4-nvme-hyv512x3-hxy-01.jpg?v=1791947268887",
+          "local_url": "/media/products/764b53b7acfb0578b4ed4172639cfb6d.webp",
+          "sha256": "764b53b7acfb0578b4ed4172639cfb6deae4909ae57752409dd0bb7aaee0b965",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ssd-huadisk-512gb-m-2-pcie-gen3-x4-nvme-hyv512x3-hxy-02.jpg?v=1791947269930",
+          "local_url": "/media/products/47fc5b310ea0cb24213c44c04a934eb1.webp",
+          "sha256": "47fc5b310ea0cb24213c44c04a934eb1c727773045a52e1148e3e3c8d63a47ac",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "SSD-INTEL-PVN2272": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/ssd-intel-660p-2tb-3d-nand-qlc-m-2-nvme-pcie-gen3-0-x4",
+      "product_name": "SSD Intel 660P 2TB 3D-NAND QLC M.2 NVMe PCIe Gen3.0 x4 SSDPEKNW020T8X1",
+      "source_sku": "PVN2272",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/intel-660p-01-104c5357-b03e-457f-ab3f-1767086b7b0f-a8c03c3b-6338-49b7-9ad9-4b0d2b8b123f-3288b8ef-cb44-4f59-88ea-4f78c1ce1400.jpg?v=1553493845663",
+          "local_url": "/media/products/fcc8f648ec5a368b62eab16a5d9f4696.webp",
+          "sha256": "fcc8f648ec5a368b62eab16a5d9f469604104fc21cf97f363c61497b3b785d00",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/intel-660p-02-e543867c-2a7e-41fd-b754-77abbb1fd151-57748336-e313-4b5c-b07b-07b4a95da1f5.jpg?v=1553493845663",
+          "local_url": "/media/products/c5962518b423bf0c102a2ab372e00d29.webp",
+          "sha256": "c5962518b423bf0c102a2ab372e00d29db7968e9c1829ad9022f33eba9098f6f",
+          "width": 1200,
+          "height": 900
+        }
+      ]
+    },
+    "SSD-KINGSTON-SFYR2S-2T0": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/ssd-kingston-fury-renegade-g5-m-2-pcie-gen5-x4-nvme-2tb-sfyr2s-2t0",
+      "product_name": "SSD Kingston FURY Renegade G5 M.2 PCIe Gen5 x4 NVMe 2TB SFYR2S/2T0",
+      "source_sku": "SFYR2S/2T0",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ssd-kingston-fury-renegade-g5-m-2-pcie-gen5-x4-nvme-2tb-sfyr2s-2t0-01.jpg?v=1750216036443",
+          "local_url": "/media/products/b12f1310ff6d0c6335a11e566f6c578a.webp",
+          "sha256": "b12f1310ff6d0c6335a11e566f6c578a3be427bbd731c80b12b7cb5e296720c5",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ssd-kingston-fury-renegade-g5-m-2-pcie-gen5-x4-nvme-2tb-sfyr2s-2t0-03.jpg?v=1750216046740",
+          "local_url": "/media/products/b79fb2df43cc43dbc5e06d6b1732370a.webp",
+          "sha256": "b79fb2df43cc43dbc5e06d6b1732370a8603468693416caf196712cc220116e4",
+          "width": 800,
+          "height": 533
+        }
+      ]
+    },
+    "SSD-KIOXIA-LSF10Z002TG8": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/ssd-kioxia-exceria-basic-2tb-m-2-pcie-gen4-x4-bics-flash-lsf10z002tg8",
+      "product_name": "SSD Kioxia Exceria Basic 2TB M.2 PCIe Gen4 x4 BiCS FLASH LSF10Z002TG8",
+      "source_sku": "LSF10Z002TG8",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ssd-kioxia-exceria-basic-2tb-m-2-pcie-gen4-x4-bics-flash-lsf10z002tg8-01.jpg?v=1765786387053",
+          "local_url": "/media/products/63475a3ca055629da4e8c611120b5ad7.webp",
+          "sha256": "63475a3ca055629da4e8c611120b5ad73f5c7993b0bad7a8613f8bdbcee1db7e",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ssd-kioxia-exceria-basic-2tb-m-2-pcie-gen4-x4-bics-flash-lsf10z002tg8-03.jpg?v=1765786390977",
+          "local_url": "/media/products/3ff94d3c79c2076c4eb5ae5e649db16d.webp",
+          "sha256": "3ff94d3c79c2076c4eb5ae5e649db16d27af211b19334758b5f047efb3cb0c35",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "SSD-LEXAR-LNMPLYX001T-RNNNG": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/ssd-lexar-play-x-1tb-m-2-pcie-gen4-x4-nvme-lnmplyx001t-rnnng",
+      "product_name": "SSD Lexar Play X 1TB M.2 PCIe Gen4 x4 NVMe LNMPLYX001T-RNNNG",
+      "source_sku": "LNMPLYX001T-RNNNG",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ssd-lexar-play-x-1tb-m-2-pcie-gen4-x4-nvme-lnmplyx001t-rnnng-08.jpg?v=1777956714463",
+          "local_url": "/media/products/72ce957a71b4207238de1c102428c320.webp",
+          "sha256": "72ce957a71b4207238de1c102428c32053c21ec3610110fff279fa6ec0190450",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ssd-lexar-play-x-1tb-m-2-pcie-gen4-x4-nvme-lnmplyx001t-rnnng-10.jpg?v=1777956714463",
+          "local_url": "/media/products/df27cbb03a55b510daf500e762a0304a.webp",
+          "sha256": "df27cbb03a55b510daf500e762a0304a419a6c61565ee48adffad756404376d3",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "SSD-LEXAR-LNMPLYX512G-RNNNG": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/ssd-lexar-play-x-512gb-m-2-pcie-gen4-x4-nvme-lnmplyx512g-rnnng",
+      "product_name": "SSD Lexar Play X 512GB M.2 PCIe Gen4 x4 NVMe LNMPLYX512G-RNNNG",
+      "source_sku": "LNMPLYX512G-RNNNG",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ssd-lexar-play-x-512gb-m-2-pcie-gen4-x4-nvme-lnmplyx512g-rnnng-07-08.jpg?v=1777956849440",
+          "local_url": "/media/products/72ce957a71b4207238de1c102428c320.webp",
+          "sha256": "72ce957a71b4207238de1c102428c32053c21ec3610110fff279fa6ec0190450",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ssd-lexar-play-x-512gb-m-2-pcie-gen4-x4-nvme-lnmplyx512g-rnnng-07-10.jpg?v=1777956849440",
+          "local_url": "/media/products/df27cbb03a55b510daf500e762a0304a.webp",
+          "sha256": "df27cbb03a55b510daf500e762a0304a419a6c61565ee48adffad756404376d3",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "SSD-MSI-SPATIUM-M480P-2TB": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/ssd-msi-spatium-m480-pro-2tb-m-2-2280-pcie-gen4-x4-nvme-spatium-m480p-2tb",
+      "product_name": "SSD MSI SPATIUM M480 Pro 2TB M.2 2280 PCIe Gen4 x4 NVMe SPATIUM-M480P-2TB",
+      "source_sku": "SPATIUM-M480P-2TB",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ssd-msi-spatium-m480-pro-2tb-m-2-2280-pcie-gen4-x4-nvme-spatium-m480p-2tb-01.jpg?v=1754296856660",
+          "local_url": "/media/products/4cd5ac7d582c8c5090ae04c92bf6089a.webp",
+          "sha256": "4cd5ac7d582c8c5090ae04c92bf6089a7a04b6622c36ee5f2e63b1d8f68fc502",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ssd-msi-spatium-m480-pro-2tb-m-2-2280-pcie-gen4-x4-nvme-spatium-m480p-2tb-02.jpg?v=1754296857593",
+          "local_url": "/media/products/469814b296b97aad6db3ba19d42ed509.webp",
+          "sha256": "469814b296b97aad6db3ba19d42ed5098d1edacfab7e0d262aa2a5bcc9bab890",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "SSD-SAMSUNG-MZ-V9P2T0BW-NK": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/ssd-samsung-990-pro-2tb-pcie-gen-4-0-x4-nvme-v-nand-m-2-2280-mz-v9p2t0bw-nhap-khau",
+      "product_name": "SSD Samsung 990 Pro 2TB PCIe Gen 4.0 x4 NVMe V-NAND M.2 2280 MZ-V9P2T0BW (Nhập Khẩu)",
+      "source_sku": "MZ-V9P2T0BW-NK",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ssd-samsung-990-pro-pcie-gen-4-0-x4-nvme-v-nand-m-2-2280-2tb-mz-v9p2t0bw-54e4db22-626b-40e1-9e4a-c4958b68f653.jpg?v=1786446469300",
+          "local_url": "/media/products/db1da0bdeaf847a00e29d9e44f6aabc3.webp",
+          "sha256": "db1da0bdeaf847a00e29d9e44f6aabc38dae89b59b0a1d0accec730f619a261f",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ssd-samsung-990-pro-pcie-gen-4-0-x4-nvme-v-nand-m-2-2280-1tb-mz-v9p1t0bw-3-af5fb4ff-e546-4c0b-96af-9b7c545492c2-36c0f317-65de-4f06-8310-5c87a288bbaa.jpg?v=1786446469300",
+          "local_url": "/media/products/d27584dba227e6ee2738a9c38c66749f.webp",
+          "sha256": "d27584dba227e6ee2738a9c38c66749fbedbebc3dccd91397b034f246851b983",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "SSD-SANDISK-SDSP81100TAN-000E0": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/ssd-sandisk-optimus-gx-pro-850x-1tb-pcie-gen4-x4-nvme-m-2-sdsp81100tan-000e0",
+      "product_name": "SSD SanDisk Optimus GX Pro 850X 1TB PCIe Gen4 x4 NVMe M.2 SDSP81100TAN-000E0",
+      "source_sku": "SDSP81100TAN-000E0",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ssd-sandisk-optimus-gx-pro-850x-1tb-pcie-gen4-x4-nvme-m-2-sdsp81100tan-000e0-01.jpg?v=1788493048770",
+          "local_url": "/media/products/b1acdd0ee76bf8f34a91ea792fbaf453.webp",
+          "sha256": "b1acdd0ee76bf8f34a91ea792fbaf4538b5928f17bef12adaf833ff54bbcce2f",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ssd-sandisk-optimus-gx-pro-850x-1tb-pcie-gen4-x4-nvme-m-2-sdsp81100tan-000e0-03.jpg?v=1788493443920",
+          "local_url": "/media/products/31a7fde20a0136440149c3b740392fd3.webp",
+          "sha256": "31a7fde20a0136440149c3b740392fd3c2cf839e2466cd0c962503fd587fced6",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "SSD-WESTERN-DIGITAL-WDS200T4X0E": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/ssd-wd-black-sn7100-2tb-pcie-gen4-x4-nvme-m-2-wds200t4x0e",
+      "product_name": "SSD WD Black SN7100 2TB PCIe Gen4 x4 NVMe M.2 WDS200T4X0E",
+      "source_sku": "WDS200T4X0E",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ssd-wd-black-sn7100-2tb-pcie-gen4-x4-nvme-m-2-wds200t4x0e-01.jpg?v=1777863117173",
+          "local_url": "/media/products/c343ad81c1705f6193460b0995c49aed.webp",
+          "sha256": "c343ad81c1705f6193460b0995c49aed0d3c5422accd25f137b9f0fa48ab9614",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/ssd-wd-black-sn7100-2tb-pcie-gen4-x4-nvme-m-2-wds200t4x0e-03.jpg?v=1777863117407",
+          "local_url": "/media/products/e31f50497c911edd729f02fe1f2d4b9a.webp",
+          "sha256": "e31f50497c911edd729f02fe1f2d4b9a84069656698e48a1059a6adaad767dfd",
+          "width": 800,
+          "height": 800
+        }
+      ]
+    },
+    "PSU-ANTEC-NE850G-M": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/nguon-may-tinh-antec-neoeco-ne850g-m-850w-80-plus-gold-ne850g-m",
+      "product_name": "Nguồn máy tính Antec NeoECO NE850G M 850W 80 Plus Gold NE850G-M",
+      "source_sku": "NE850G-M",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/nguon-may-tinh-antec-neoeco-ne850g-m-850w-80-plus-gold-ne850g-m.jpg?v=1661486479330",
+          "local_url": "/media/products/3ef6f9511b82f47c375834cabbdc8ec3.webp",
+          "sha256": "3ef6f9511b82f47c375834cabbdc8ec3c44a07b2b5059847b5e44b493a7c32b3",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/nguon-may-tinh-antec-neoeco-ne850g-m-850w-80-plus-gold-ne850g-m-4.jpg?v=1661486479330",
+          "local_url": "/media/products/a302e0b31d2a45623849ee0e7499be63.webp",
+          "sha256": "a302e0b31d2a45623849ee0e7499be6350a3feb5977bc9bd335c17644e8a23ed",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "PSU-ASUS-TUF-GAMING-750B": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/nguon-may-tinh-asus-tuf-gaming-750w-80-plus-bronze-tuf-gaming-750b",
+      "product_name": "Nguồn máy tính ASUS TUF Gaming 750W 80 Plus Bronze TUF-GAMING-750B",
+      "source_sku": "TUF-GAMING-750B",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/nguon-may-tinh-asus-tuf-gaming-750w-80-plus-bronze-tuf-gaming-750b-2.jpg?v=1743639195603",
+          "local_url": "/media/products/9843a971ef2835ebfc7f926cd2d8813d.webp",
+          "sha256": "9843a971ef2835ebfc7f926cd2d8813d7a7b99d42dd4064ee970d409d267656b",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/nguon-may-tinh-asus-tuf-gaming-750w-80-plus-bronze-tuf-gaming-750b-6.jpg?v=1743639195773",
+          "local_url": "/media/products/32ce2f60ca24a23959eb068d0f2606c0.webp",
+          "sha256": "32ce2f60ca24a23959eb068d0f2606c01848f51903b2dd0f29b46d57c03a5a7b",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "PSU-CORSAIR-CP-9020295-NA": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/nguon-may-tinh-corsair-rm750e-atx-3-1-750w-cybenetics-gold-cp-9020295-na",
+      "product_name": "Nguồn máy tính Corsair RM750e ATX 3.1 750W Cybenetics Gold CP-9020295-NA",
+      "source_sku": "CP-9020295-NA",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/nguon-may-tinh-corsair-rm750e-atx-3-1-750w-cybenetics-gold-cp-9020295-na-01.jpg?v=1749469586720",
+          "local_url": "/media/products/d231d20c172d79b330d67eae6b32d4e4.webp",
+          "sha256": "d231d20c172d79b330d67eae6b32d4e465db1caf34fc9946a2f2e9e23e52dbd2",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/nguon-may-tinh-corsair-rm750e-atx-3-1-750w-cybenetics-gold-cp-9020295-na-02.jpg?v=1749469592997",
+          "local_url": "/media/products/08108159fde7d26eff1c999483cb86a3.webp",
+          "sha256": "08108159fde7d26eff1c999483cb86a329cf2016a13149a2d5fd032d676fe5e5",
+          "width": 800,
+          "height": 800
+        }
+      ]
+    },
+    "PSU-DEEPCOOL-R-PL650D-FC0B-EU-V2": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/nguon-may-tinh-deepcool-pl650d-pcie5-650w-80-plus-bronze-r-pl650d-fc0b-eu-v2",
+      "product_name": "Nguồn máy tính Deepcool PL650D PCIE5 650W 80 Plus Bronze R-PL650D-FC0B-EU-V2",
+      "source_sku": "R-PL650D-FC0B-EU-V2",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/nguon-may-tinh-deepcool-pl650d-pcie5-650w-80-plus-bronze-r-pl650d-fc0b-eu-v2-03.jpg?v=1748887247320",
+          "local_url": "/media/products/267bb8db5110970e2d27a8b01e80e3f2.webp",
+          "sha256": "267bb8db5110970e2d27a8b01e80e3f2b2367f027f7716f22096dc7640ddeb7b",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/nguon-may-tinh-deepcool-pl650d-pcie5-650w-80-plus-bronze-r-pl650d-fc0b-eu-v2-01.jpg?v=1748887247320",
+          "local_url": "/media/products/3c532ae39894d5561c6eccfb06547391.webp",
+          "sha256": "3c532ae39894d5561c6eccfb0654739121424210a2708a16126924f18426e089",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "PSU-FSP-SDA2-850-GEN5-WH": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/nguon-may-tinh-fsp-dagger-pro-850w-white-gen-5-80-plus-gold-sfx-full-modular",
+      "product_name": "Nguồn máy tính FSP Dagger Pro 850W White Gen 5 80 Plus Gold SFX Full Modular",
+      "source_sku": "SDA2-850-GEN5-WH",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/nguon-may-tinh-fsp-dagger-pro-850w-white-gen-5-80-plus-gold-sfx-full-modular-01.jpg?v=1741066934477",
+          "local_url": "/media/products/12f0ecb3175f9aa7233bac87e0d2bc81.webp",
+          "sha256": "12f0ecb3175f9aa7233bac87e0d2bc81d45c2ff38263c79097a0d63214888f6e",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/nguon-may-tinh-fsp-dagger-pro-850w-white-gen-5-80-plus-gold-sfx-full-modular-05.jpg?v=1741066954703",
+          "local_url": "/media/products/71b09aab23501f720bd1c9d69bfdcbd9.webp",
+          "sha256": "71b09aab23501f720bd1c9d69bfdcbd97d652e86c48f53b0944d28acce339116",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "PSU-GIGABYTE-GP-P750BS": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/nguon-may-tinh-gigabyte-gp-p750bs-750w-80-plus-bronze-gp-p750bs",
+      "product_name": "Nguồn máy tính Gigabyte GP-P750BS 750W 80 Plus Bronze GP-P750BS",
+      "source_sku": "GP-P750BS",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/nguon-may-tinh-gigabyte-gp-750bs-750w-80-plus-bronze-28200-p75bs-1ceur-01.jpg?v=1788928400637",
+          "local_url": "/media/products/1b11c3effc98c52fc6f99b95782e47ec.webp",
+          "sha256": "1b11c3effc98c52fc6f99b95782e47ecc6284dd88e390176afc0e8c66d436aa6",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/nguon-may-tinh-gigabyte-gp-750bs-750w-80-plus-bronze-28200-p75bs-1ceur-02.jpg?v=1788928401597",
+          "local_url": "/media/products/893c43cd6bd27ea1b4bca39017990bc4.webp",
+          "sha256": "893c43cd6bd27ea1b4bca39017990bc4aa25e6c335e740b01713937f74671f56",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "PSU-MSI-MAG-A750BN-PCIE5-III": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/nguon-may-tinh-msi-mag-a750bn-pcie5-iii-750w-80-plus-bronze-mag-a750bn-pcie5-iii",
+      "product_name": "Nguồn máy tính MSI MAG A750BN PCIE5 III 750W 80 Plus Bronze MAG-A750BN-PCIE5-III",
+      "source_sku": "MAG-A750BN-PCIE5-III",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/55bace2f-0762-4e5b-8fb6-5fb4b80889ac.png?v=1763171634977",
+          "local_url": "/media/products/d559398cb0d363bafec2b4f768e71db0.webp",
+          "sha256": "d559398cb0d363bafec2b4f768e71db0aef7d40130ce4303c648d60b722dc0c2",
+          "width": 1024,
+          "height": 819
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/81b2c091-d43e-48aa-ac1a-ec4a81a8cccf.png?v=1763171634977",
+          "local_url": "/media/products/e5179dc69228f8b9bee799b149880b42.webp",
+          "sha256": "e5179dc69228f8b9bee799b149880b42c976d02c6534d7a3bde2fed84a021ad1",
+          "width": 1024,
+          "height": 819
+        }
+      ]
+    },
+    "PSU-SUPER-FLOWER-SF-850Z92SFG": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/nguon-may-tinh-superflower-zillion-sfx-850w-atx-3-1-80-plus-gold-sf-850z92sfg",
+      "product_name": "Nguồn máy tính SuperFlower ZILLION SFX 850W ATX 3.1 80 Plus Gold SF-850Z92SFG",
+      "source_sku": "SF-850Z92SFG",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/1763005492-bcf44d5c71e5a8ca459e-3d733abf-f69c-44eb-912c-8d4ec17849b0.png?v=1770002933587",
+          "local_url": "/media/products/42389d19a3e0ade9fb2a51aed77c6eba.webp",
+          "sha256": "42389d19a3e0ade9fb2a51aed77c6ebaab3a239afe6ad64d2e5d365c3cc9c9ce",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/nguon-may-tinh-superflower-zillion-sfx-850w-atx-3-1-80-plus-gold-sf-850z92sfg-01.jpg?v=1770002933587",
+          "local_url": "/media/products/216d3cd5aaca24d4349d7e062c2a8b22.webp",
+          "sha256": "216d3cd5aaca24d4349d7e062c2a8b22b8b03f2b4e0f553adaea6730e2a2b1f8",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "PSU-SUPER-FLOWER-SF-850Z92SFG-WH": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/nguon-may-tinh-superflower-zillion-sfx-850w-atx-3-1-white-80-plus-gold-sf-850z92sfg-wh",
+      "product_name": "Nguồn máy tính SuperFlower ZILLION SFX 850W ATX 3.1 White 80 Plus Gold SF-850Z92SFG(WH)",
+      "source_sku": "SF-850Z92SFG(WH)",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/8c59a458-c6d6-4b7a-aaa4-49e242b7763f.png?v=1791172686527",
+          "local_url": "/media/products/3ac6f9d262638d97ec81effaebd34197.webp",
+          "sha256": "3ac6f9d262638d97ec81effaebd34197f0ae8b0836090ca2637c0032faa71c6d",
+          "width": 460,
+          "height": 460
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/cf131704-9e53-4dbd-aac0-75c4ee888600.png?v=1791172686527",
+          "local_url": "/media/products/41aaa2271d98c1613311bd10a6f156c9.webp",
+          "sha256": "41aaa2271d98c1613311bd10a6f156c9770e5731ed7da24b5109ca72ff4a692d",
+          "width": 460,
+          "height": 460
+        }
+      ]
+    },
+    "PSU-XIGMATEK-EN45976": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/nguon-may-tinh-xigmatek-x-power-iii-x-500-450w",
+      "product_name": "Nguồn máy tính XIGMATEK X-POWER III X-500 450W 85% Efficiency EN45976",
+      "source_sku": "EN45976",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/nguon-may-tinh-xigmatek-x-power-iii-x-500-450w-04.jpg?v=1743639757397",
+          "local_url": "/media/products/13a7286c588fe65c8bbac72fa5bc926a.webp",
+          "sha256": "13a7286c588fe65c8bbac72fa5bc926a0af14f4fa59bb02fd81af1ab59f19ca7",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/nguon-may-tinh-xigmatek-x-power-iii-x-500-450w-05.jpg?v=1743639757543",
+          "local_url": "/media/products/a56080d9d73731c740c67ea1138f1c14.webp",
+          "sha256": "a56080d9d73731c740c67ea1138f1c146743c9ca9d855df69cec3e895cfe33ac",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "CASE-ASUS-ASUS-PRIME-AP201TG-W": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/case-may-tinh-microatx-asus-prime-ap201-tempered-glass-white",
+      "product_name": "Case máy tính MicroATX Asus Prime AP201 Tempered Glass White",
+      "source_sku": "ASUS-Prime-AP201TG-W",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/case-may-tinh-microatx-asus-prime-ap201-tempered-glass-white.jpg?v=1743638385540",
+          "local_url": "/media/products/84837cc746410531ee66e0318b4abd11.webp",
+          "sha256": "84837cc746410531ee66e0318b4abd110a837fb17c9857f83b0efb10dfdffaa3",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/1712d8dd-1772-444d-a5e8-67bb4fcbba0a.jpg?v=1743638385697",
+          "local_url": "/media/products/c67c33c8781422c780a2f007a9977e79.webp",
+          "sha256": "c67c33c8781422c780a2f007a9977e79e17d673e8c115a3566dcc6557964b525",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "CASE-CORSAIR-CC-9011297-WW": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/case-may-tinh-corsair-frame-4000d-rs-argb-airflow-white-cc-9011297-ww",
+      "product_name": "Case máy tính Corsair FRAME 4000D RS ARGB Airflow White CC-9011297-WW",
+      "source_sku": "CC-9011297-WW",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/case-may-tinh-corsair-frame-4000d-rs-argb-airflow-white-cc-9011297-ww-10.jpg?v=1739780462210",
+          "local_url": "/media/products/7b33f73b9bc11626d145a4232192a5c5.webp",
+          "sha256": "7b33f73b9bc11626d145a4232192a5c5ddce21ac4a563f32f838938d4a0069f2",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/case-may-tinh-corsair-frame-4000d-rs-argb-airflow-white-cc-9011297-ww-09.jpg?v=1739780463087",
+          "local_url": "/media/products/d47a0fd1675d23e3f906e776f71bc3ea.webp",
+          "sha256": "d47a0fd1675d23e3f906e776f71bc3eafadebbee081738fefedcd6d558160be1",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "CASE-DEEPCOOL-R-CG380-BKAGM3-G": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/case-may-tinh-deepcool-cg380-3f-black-r-cg380-bkagm3-g",
+      "product_name": "Case máy tính DeepCool CG380 3F Black R-CG380-BKAGM3-G",
+      "source_sku": "R-CG380-BKAGM3-G",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/case-may-tinh-deepcool-cg380-3f-black-r-cg380-bkagm3-g-01.jpg?v=1786612003490",
+          "local_url": "/media/products/182056bcc229d03d67e1d306634f8eb6.webp",
+          "sha256": "182056bcc229d03d67e1d306634f8eb6917901526ef988e19170152775c12761",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/case-may-tinh-deepcool-cg380-3f-black-r-cg380-bkagm3-g-02.jpg?v=1786612004437",
+          "local_url": "/media/products/907b125aa321b92745f5fb74bf1b241c.webp",
+          "sha256": "907b125aa321b92745f5fb74bf1b241c3745488a80b23888370965472104a8e0",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "CASE-FRACTAL-FD-C-DEFOA-04": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/case-may-tinh-fractal-define-one-light-solid",
+      "product_name": "Case máy tính Fractal Define One Light Solid",
+      "source_sku": "FD-C-DEFOA-04",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/case-may-tinh-fractal-define-one-light-solid-01.jpg?v=1788850175283",
+          "local_url": "/media/products/3d30bdd7f2773b041fdbf6dbaa9846af.webp",
+          "sha256": "3d30bdd7f2773b041fdbf6dbaa9846afbce98bdc7fa9ff9c6ad1e93f671a47a1",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/case-may-tinh-fractal-define-one-light-solid-02.jpg?v=1788850175860",
+          "local_url": "/media/products/827918a996bd6e9f2e54988eff748f80.webp",
+          "sha256": "827918a996bd6e9f2e54988eff748f80b38d31673b3047041d2985a71761c09a",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "CASE-GAMDIAS-CAAURAGC15BLGA": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/case-may-tinh-gamdias-aura-gc15-argb-caauragc15blga",
+      "product_name": "Case máy tính Gamdias AURA GC15 ARGB CAAURAGC15BLGA",
+      "source_sku": "CAAURAGC15BLGA",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/case-may-tinh-gamdias-aura-gc15-argb-caauragc15blga-01.jpg?v=1791771366883",
+          "local_url": "/media/products/d8df870b7f194e23d942f851e631d132.webp",
+          "sha256": "d8df870b7f194e23d942f851e631d1328bf7402bcf20f3735f94f26c955d04ff",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/case-may-tinh-gamdias-aura-gc15-argb-caauragc15blga-02.jpg?v=1791771368027",
+          "local_url": "/media/products/45ef86abdef01c8cf319c668bfafd483.webp",
+          "sha256": "45ef86abdef01c8cf319c668bfafd483645718331fc7075afc1fe4be4bb4f584",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "CASE-LIAN-LI-LAN217X-BLACK": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/case-may-tinh-lian-li-lancool-217-black",
+      "product_name": "Case máy tính Lian Li LANCOOL 217 Black",
+      "source_sku": "LAN217X-BLACK",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/case-may-tinh-lian-li-lancool-217-black-01.jpg?v=1787107104550",
+          "local_url": "/media/products/f38e3db875a7edf34f8ef8fe41600dd2.webp",
+          "sha256": "f38e3db875a7edf34f8ef8fe41600dd28b6838931fc6ae60e38570c53a296377",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/case-may-tinh-lian-li-lancool-217-black-02.jpg?v=1787107106837",
+          "local_url": "/media/products/e9c2682204ca9c78b315af067ac20329.webp",
+          "sha256": "e9c2682204ca9c78b315af067ac20329b20ebf01c8233cf4f5e968608c40122d",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "CASE-MONTECH-CAAIR903BASEWHMT": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/case-may-tinh-montech-air-903-base-white-caair903basewhmt",
+      "product_name": "Case máy tính Montech Air 903 Base White CAAIR903BASEWHMT",
+      "source_sku": "CAAIR903BASEWHMT",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/case-may-tinh-montech-air-903-base-white-caair903basewhmt-01.jpg?v=1773716754463",
+          "local_url": "/media/products/56db11eb1466f9efb1ef919c2758226a.webp",
+          "sha256": "56db11eb1466f9efb1ef919c2758226a33fcdb9cb4b8de463c9b1cc422b8fdb0",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/case-may-tinh-montech-air-903-base-white-caair903basewhmt-03.jpg?v=1773716878777",
+          "local_url": "/media/products/c8c0ca4974ac06556679256e3d567adb.webp",
+          "sha256": "c8c0ca4974ac06556679256e3d567adb78a8f0580e5ac2e75411297eb8641c8b",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "CASE-NZXT-CC-H61FB-R1": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/case-may-tinh-nzxt-h6-flow-rgb-black-cc-h61fb-r1",
+      "product_name": "Case máy tính NZXT H6 Flow RGB Black CC-H61FB-R1",
+      "source_sku": "CC-H61FB-R1",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/case-may-tinh-nzxt-h6-flow-rgb-black-cc-h61fb-r1-05.jpg?v=1743639658070",
+          "local_url": "/media/products/1c0cbc3a4e2bb8f09f3c70d9f5166e0a.webp",
+          "sha256": "1c0cbc3a4e2bb8f09f3c70d9f5166e0a07f4b62cefd4eebf3846029ed3cd1001",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/case-may-tinh-nzxt-h6-flow-rgb-black-cc-h61fb-r1-06.jpg?v=1743639658233",
+          "local_url": "/media/products/1e4dbf659ea99afb2de79a09d62774bc.webp",
+          "sha256": "1e4dbf659ea99afb2de79a09d62774bc7329487823d49a3c6afb44a483033a6f",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "COOL-COOLER-MASTER-RR-S4NA-17PA-R1": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/tan-nhiet-khi-cooler-master-hyper-212-spectrum-v3-rr-s4na-17pa-r1",
+      "product_name": "Tản nhiệt khí Cooler Master Hyper 212 Spectrum V3 RR-S4NA-17PA-R1",
+      "source_sku": "RR-S4NA-17PA-R1",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/tan-nhiet-khi-cooler-master-hyper-212-spectrum-v3-rr-s4na-17pa-r1.jpg?v=1692589015067",
+          "local_url": "/media/products/7fff7443709441a77a403d915b547fef.webp",
+          "sha256": "7fff7443709441a77a403d915b547fef683d6c3b5393f90111d2330c7596f191",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/tan-nhiet-khi-cooler-master-hyper-212-spectrum-v3-rr-s4na-17pa-r1-1.jpg?v=1692589015313",
+          "local_url": "/media/products/ec39cdd3b672d784990490a12628ecbf.webp",
+          "sha256": "ec39cdd3b672d784990490a12628ecbfcca45a8a6bf36f4f6421084c42b97e9e",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "COOL-CORSAIR-CT-9010011-WW": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/tan-nhiet-khi-corsair-a115-twin-tower-ct-9010011-ww",
+      "product_name": "Tản nhiệt khí Corsair A115 Twin Tower CT-9010011-WW",
+      "source_sku": "CT-9010011-WW",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/tan-nhiet-khi-corsair-a115-twin-tower-ct-9010011-ww-3.jpg?v=1743639426463",
+          "local_url": "/media/products/3407a203fde4d826b1a46a338231f8c9.webp",
+          "sha256": "3407a203fde4d826b1a46a338231f8c9026f31346fb992a68a4f029d6fe924f7",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/tan-nhiet-khi-corsair-a115-twin-tower-ct-9010011-ww.jpg?v=1743639426633",
+          "local_url": "/media/products/13eb03f6680d4b2b5fb8b963076d47c1.webp",
+          "sha256": "13eb03f6680d4b2b5fb8b963076d47c1b78dc6b52014995e5a58f446acb83ee7",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "COOL-GAMDIAS-CCBORE41DWHGA": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/tan-nhiet-khi-gamdias-boreas-e2-41dwh-digital-white-ccbore41dwhga",
+      "product_name": "Tản nhiệt khí Gamdias BOREAS E2-41DWH Digital White CCBORE41DWHGA",
+      "source_sku": "CCBORE41DWHGA",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/1-3e63d7f4-5b7d-41a3-9882-a5fb0a268cec.jpg?v=1743436852203",
+          "local_url": "/media/products/2a9862a663b191d5772987aa4940c457.webp",
+          "sha256": "2a9862a663b191d5772987aa4940c45765c3dcb4e39c6f5268cc1b17d02843dc",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/8-b19718ea-0682-4d31-811f-77ab0560229a.jpg?v=1743436852400",
+          "local_url": "/media/products/a318c86880034c1f915776b8e5c751b3.webp",
+          "sha256": "a318c86880034c1f915776b8e5c751b3ac3fbb253d9d18bd98b80953e22555f4",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    "COOL-ID-COOLING-ID-CPU-SE-214-XT": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/tan-nhiet-khi-id-cooling-se-214-xt-id-cpu-se-214-xt",
+      "product_name": "Tản nhiệt khí ID-Cooling SE-214-XT ID-CPU-SE-214-XT",
+      "source_sku": "ID-CPU-SE-214-XT",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/tan-nhiet-khi-id-cooling-se-214-xt-id-cpu-se-214-xt.png?v=1652672586320",
+          "local_url": "/media/products/c8f493541944831d285999d8b7b9645b.webp",
+          "sha256": "c8f493541944831d285999d8b7b9645be972f7b7d01781e0f028940545873334",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/tan-nhiet-khi-id-cooling-se-214-xt-id-cpu-se-214-xt-1.png?v=1652672586320",
+          "local_url": "/media/products/d0f9e5a550298dba8ee2df630f0d2864.webp",
+          "sha256": "d0f9e5a550298dba8ee2df630f0d286402183a5859b725f3d25d7bba7fcbb0bc",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    "COOL-ID-COOLING-SE-214-XT-V2": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/tan-nhiet-khi-id-cooling-se-214-xt-v2",
+      "product_name": "Tản nhiệt khí ID-Cooling SE-214-XT V2",
+      "source_sku": "SE-214-XT-V2",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/cb67c174-f3a6-4489-9f99-3cd9db2a004d.jpg?v=1789354181397",
+          "local_url": "/media/products/a2081058633bbb6d0842efe5f77b99ec.webp",
+          "sha256": "a2081058633bbb6d0842efe5f77b99ece7d727123867e38c03d3f6b2e915aea3",
+          "width": 1000,
+          "height": 1000
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/f22ef5e1-7d7d-4e91-b0d6-23c0fc25a84b.jpg?v=1789354181397",
+          "local_url": "/media/products/2203e9b4687bbc4be8d7cfb5c72e0cb5.webp",
+          "sha256": "2203e9b4687bbc4be8d7cfb5c72e0cb59e9f81921bb1d85181e6a752af777b23",
+          "width": 1200,
+          "height": 960
+        }
+      ]
+    },
+    "COOL-JONSBO-HP-600-BLACK": {
+      "source_name": "MemoryZone",
+      "product_url": "https://memoryzone.com.vn/tan-nhiet-khi-jonsbo-hp-600-black",
+      "product_name": "Tản nhiệt khí Jonsbo HP-600 Black",
+      "source_sku": "HP-600-BLACK",
+      "images": [
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/271871b8-76e8-4ed5-96da-9186943e220e.jpg?v=1780026893703",
+          "local_url": "/media/products/7745c8277b0d4259bb13ecab70806d4d.webp",
+          "sha256": "7745c8277b0d4259bb13ecab70806d4da2b5b5f1c41b4d1c67f2ac1bac88cb1a",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "source_url": "https://bizweb.dktcdn.net/100/329/122/products/66399ba9-0c79-4d9e-8bf6-68acd0ab4156.jpg?v=1780026893703",
+          "local_url": "/media/products/c84628798195b76515fbb4c247caf664.webp",
+          "sha256": "c84628798195b76515fbb4c247caf6640d21d10a2e787084dad24a1536da62a2",
+          "width": 800,
+          "height": 800
+        }
+      ]
+    }
+  }
+}

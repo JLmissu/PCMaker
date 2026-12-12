@@ -1,0 +1,1266 @@
+{
+  "prepared_at": "2026-10-16T11:39:29.2958549Z",
+  "bundles": [
+    {
+      "slug": "pcmaker-nova",
+      "items": [
+        {
+          "sku": "CPU-INTEL-13400F",
+          "quantity": 1,
+          "category_slug": "cpu",
+          "name": "Bo vi xu ly Intel Core i5-13400F",
+          "reference_images": [
+            "/media/products/8d30fadd7ad2f8af50b8cedd53b86243.webp",
+            "/media/products/967c1fc8ead72d34588f091327226476.webp"
+          ],
+          "specs": {
+            "tdp_watt": 65,
+            "socket": "LGA1700",
+            "memory_type": [
+              "DDR4",
+              "DDR5"
+            ],
+            "threads": 16,
+            "cores": 10
+          }
+        },
+        {
+          "sku": "MB-ASR-B760M-PRO-RS-D5",
+          "quantity": 1,
+          "category_slug": "motherboard",
+          "name": "Bo mach chu ASRock B760M Pro RS DDR5",
+          "reference_images": [
+            "/media/products/74a444c92fd2934cc99c9c435ab700fa.webp",
+            "/media/products/d2d818a86d5f1b4dbf93fdd946051bc8.webp"
+          ],
+          "specs": {
+            "socket": "LGA1700",
+            "form_factor": "Micro-ATX",
+            "memory_type": [
+              "DDR5"
+            ],
+            "m2_slots": 3,
+            "ram_slots": 4
+          }
+        },
+        {
+          "sku": "VGA-GIGA-4060-8G",
+          "quantity": 1,
+          "category_slug": "gpu",
+          "name": "Card man hinh Gigabyte GeForce RTX 4060 WINDFORCE OC 8G",
+          "reference_images": [
+            "/media/products/d50832871d9d65af04804f40fa94a3e7.webp",
+            "/media/products/938832651eacdfd09462b3f47230bef1.webp"
+          ],
+          "specs": {
+            "length_mm": 192,
+            "recommended_psu_watt": 500,
+            "tdp_watt": 115
+          }
+        },
+        {
+          "sku": "RAM-KNG-32G-D5-5600",
+          "quantity": 1,
+          "category_slug": "ram",
+          "name": "Bo nho RAM Kingston Fury Beast RGB 32GB (2x16GB) DDR5 5600MHz",
+          "reference_images": [
+            "/media/products/53ea4abc36c3eb2b8167ea727d7081d9.webp",
+            "/media/products/836497294da6c760f8e587eb5ceb368d.webp"
+          ],
+          "specs": {
+            "capacity_gb": 32,
+            "memory_type": "DDR5",
+            "bus_speed_mhz": 5600
+          }
+        },
+        {
+          "sku": "SSD-SS-980PRO-1TB",
+          "quantity": 1,
+          "category_slug": "ssd",
+          "name": "O cung SSD Samsung 980 PRO 1TB M.2 PCIe Gen4 NVMe",
+          "reference_images": [
+            "/media/products/62a978dba060bb4891b66424f3d7ee9c.webp",
+            "/media/products/71d98fa25ca71c5d0fa4dd9b589d37d6.webp"
+          ],
+          "specs": {
+            "interface": "PCIe Gen4",
+            "capacity_gb": 1024
+          }
+        },
+        {
+          "sku": "PSU-COR-RM750E",
+          "quantity": 1,
+          "category_slug": "psu",
+          "name": "Nguon may tinh Corsair RM750e 750W 80 Plus Gold ATX 3.0",
+          "reference_images": [
+            "/media/products/c1ca9e8892cda66b4649fe80f052d5f6.webp",
+            "/media/products/b0f6892cdb8354444825d69d4e518bf9.webp"
+          ],
+          "specs": {
+            "psu_wattage": 750
+          }
+        },
+        {
+          "sku": "CASE-MIK-LV07-BK",
+          "quantity": 1,
+          "category_slug": "case",
+          "name": "Vo may MIK LV07 Black (Be Ca Kinh Cuong Luc)",
+          "reference_images": [
+            "/media/products/0fa71cbb98edd837d685e83eade8ef7c.webp",
+            "/media/products/475492b9ab18fa83e7ebd6b6b608963c.webp"
+          ],
+          "specs": {
+            "max_cooler_height_mm": 165,
+            "max_gpu_length_mm": 400,
+            "supported_form_factors": [
+              "ATX",
+              "Micro-ATX"
+            ]
+          }
+        },
+        {
+          "sku": "COOL-TR-AQUA-240",
+          "quantity": 1,
+          "category_slug": "cooler",
+          "name": "Tan nhiet nuoc AIO Thermalright Aqua Elite 240 ARGB V3",
+          "reference_images": [
+            "/media/products/cb4d0e48ad2ad118f9dc0079c733542f.webp",
+            "/media/products/30e9d814a3b1408ab4c5562e3f9726e1.webp"
+          ],
+          "specs": {
+            "height_mm": 120,
+            "supported_sockets": [
+              "LGA1700",
+              "AM4",
+              "AM5"
+            ]
+          }
+        }
+      ],
+      "name": "PCMaker Nova",
+      "generation": {
+        "prompt": "Use case: product-mockup. Asset: a single landscape 3:2 premium ecommerce illustration of an assembled desktop PC for PCMaker. Input image 1 is the CASE IDENTITY reference: preserve its exact enclosure silhouette, black/white color, front-panel design, glass/mesh surfaces, feet, ports and proportions. Its existing interior is only an example: replace it with the requested installed parts. Input image 2 is the GPU appearance reference, showing its cooler/shroud; ignore ALL retail packaging and badges. Create one photorealistic physically coherent fully assembled PC, powered on, no boxes or loose parts. Install exactly one motherboard, one horizontally mounted GPU (fans face down naturally, show its side/backplate, do not turn it upright to display fans), the specified CPU cooler, exactly TWO RAM sticks in the motherboard, M.2 SSD installed on the board (may be concealed by heatsink), PSU and tidy cables in their normal locations. Hidden CPU/PSU/SSD do not need to be exposed artificially. Through the side panel show a genuinely populated interior, not an empty case. Respect the distinct AIR versus AIO cooler, do not invent an LCD screen or extra GPUs. Scene: seamless dark charcoal studio, soft neutral key light, subtle floor shadow, natural materials, restrained internal lighting. Full tower centered with generous 12% breathing room and all feet visible, front three-quarter view with clear view of side interior, suitable for a 300px catalog card. Image itself contains NO added titles, PCMaker logos, specifications, price, watermark, sticker, arrows or labels. Do not fabricate component text. This is an illustration inspired by the parts, not a claim of exact assembly or benchmarking. Preserve reference case identity over artistic reinterpretation.\nConfigured system (required): CASE MIK LV07 Black panoramic tempered-glass. CPU Intel Core i5-13400F; ASRock B760M Pro RS DDR5 motherboard with silver heatsinks; Gigabyte RTX 4060 WINDFORCE OC compact black dual-fan GPU; two Kingston Fury Beast RGB DDR5 sticks; Thermalright Aqua Elite 240 ARGB V3 liquid cooler, two-fan 240mm TOP radiator, compact pump block and two realistic tubes; Samsung 980 PRO 1TB M.2; Corsair RM750e 750W PSU hidden in shroud. Purple/cyan restrained ARGB accents. Front and glass-side geometry must match MIK photo.",
+        "reference_images": [
+          "media/products/0fa71cbb98edd837d685e83eade8ef7c.webp",
+          "media/products/d50832871d9d65af04804f40fa94a3e7.webp"
+        ],
+        "generated_source": "C:\\Users\\HP\\.codex\\generated_images\\01a12a86-df0a-7063-a1a4-42d1aaaf7e68\\exec-0ad79a44-6282-46aa-bfc8-d90beac7e263.png"
+      },
+      "illustration_signature": "33ffbd6020295226",
+      "image_url": "/media/prebuilts/pcmaker-nova-33ffbd6020295226.png",
+      "sha256": "49a18e3403d06bfe71a7ce56d7ba861cc5f65204d2b7106866295374fdf1738a",
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "slug": "pcmaker-vanguard",
+      "items": [
+        {
+          "sku": "CPU-AMD-7800X3D",
+          "quantity": 1,
+          "category_slug": "cpu",
+          "name": "Bo vi xu ly AMD Ryzen 7 7800X3D",
+          "reference_images": [
+            "/media/products/5d8b109993785b1b2f214ac97f13f2e8.webp",
+            "/media/products/b64ae84b4d6bf4de202ac9020eaa1315.webp"
+          ],
+          "specs": {
+            "tdp_watt": 120,
+            "socket": "AM5",
+            "memory_type": [
+              "DDR5"
+            ],
+            "threads": 16,
+            "cores": 8
+          }
+        },
+        {
+          "sku": "MB-MSI-B650M-GAMING-PLUS",
+          "quantity": 1,
+          "category_slug": "motherboard",
+          "name": "Bo mach chu MSI B650M GAMING PLUS WIFI",
+          "reference_images": [
+            "/media/products/fa2318ab08a86d83bdf364b49b41d4c3.webp",
+            "/media/products/896e274cb524018e860509d2c3d50d3c.webp"
+          ],
+          "specs": {
+            "socket": "AM5",
+            "form_factor": "Micro-ATX",
+            "memory_type": [
+              "DDR5"
+            ],
+            "m2_slots": 2,
+            "ram_slots": 4
+          }
+        },
+        {
+          "sku": "VGA-ASUS-4070S-12G",
+          "quantity": 1,
+          "category_slug": "gpu",
+          "name": "Card man hinh ASUS TUF Gaming GeForce RTX 4070 SUPER 12GB",
+          "reference_images": [
+            "/media/products/ddb506cebef5221ec7777da31efc2b7f.webp",
+            "/media/products/cd2e1026264641423d500ddfd728e160.webp"
+          ],
+          "specs": {
+            "length_mm": 301,
+            "recommended_psu_watt": 650,
+            "tdp_watt": 220
+          }
+        },
+        {
+          "sku": "RAM-KNG-32G-D5-5600",
+          "quantity": 1,
+          "category_slug": "ram",
+          "name": "Bo nho RAM Kingston Fury Beast RGB 32GB (2x16GB) DDR5 5600MHz",
+          "reference_images": [
+            "/media/products/53ea4abc36c3eb2b8167ea727d7081d9.webp",
+            "/media/products/836497294da6c760f8e587eb5ceb368d.webp"
+          ],
+          "specs": {
+            "capacity_gb": 32,
+            "memory_type": "DDR5",
+            "bus_speed_mhz": 5600
+          }
+        },
+        {
+          "sku": "SSD-SS-980PRO-1TB",
+          "quantity": 1,
+          "category_slug": "ssd",
+          "name": "O cung SSD Samsung 980 PRO 1TB M.2 PCIe Gen4 NVMe",
+          "reference_images": [
+            "/media/products/62a978dba060bb4891b66424f3d7ee9c.webp",
+            "/media/products/71d98fa25ca71c5d0fa4dd9b589d37d6.webp"
+          ],
+          "specs": {
+            "interface": "PCIe Gen4",
+            "capacity_gb": 1024
+          }
+        },
+        {
+          "sku": "PSU-COR-RM750E",
+          "quantity": 1,
+          "category_slug": "psu",
+          "name": "Nguon may tinh Corsair RM750e 750W 80 Plus Gold ATX 3.0",
+          "reference_images": [
+            "/media/products/c1ca9e8892cda66b4649fe80f052d5f6.webp",
+            "/media/products/b0f6892cdb8354444825d69d4e518bf9.webp"
+          ],
+          "specs": {
+            "psu_wattage": 750
+          }
+        },
+        {
+          "sku": "CASE-MIK-LV07-BK",
+          "quantity": 1,
+          "category_slug": "case",
+          "name": "Vo may MIK LV07 Black (Be Ca Kinh Cuong Luc)",
+          "reference_images": [
+            "/media/products/0fa71cbb98edd837d685e83eade8ef7c.webp",
+            "/media/products/475492b9ab18fa83e7ebd6b6b608963c.webp"
+          ],
+          "specs": {
+            "max_cooler_height_mm": 165,
+            "max_gpu_length_mm": 400,
+            "supported_form_factors": [
+              "ATX",
+              "Micro-ATX"
+            ]
+          }
+        },
+        {
+          "sku": "COOL-TR-AQUA-240",
+          "quantity": 1,
+          "category_slug": "cooler",
+          "name": "Tan nhiet nuoc AIO Thermalright Aqua Elite 240 ARGB V3",
+          "reference_images": [
+            "/media/products/cb4d0e48ad2ad118f9dc0079c733542f.webp",
+            "/media/products/30e9d814a3b1408ab4c5562e3f9726e1.webp"
+          ],
+          "specs": {
+            "height_mm": 120,
+            "supported_sockets": [
+              "LGA1700",
+              "AM4",
+              "AM5"
+            ]
+          }
+        }
+      ],
+      "name": "PCMaker Vanguard",
+      "generation": {
+        "prompt": "Use case: product-mockup. Asset: a single landscape 3:2 premium ecommerce illustration of an assembled desktop PC for PCMaker. Input image 1 is the CASE IDENTITY reference: preserve its exact enclosure silhouette, black/white color, front-panel design, glass/mesh surfaces, feet, ports and proportions. Its existing interior is only an example: replace it with the requested installed parts. Input image 2 is the GPU appearance reference, showing its cooler/shroud; ignore ALL retail packaging and badges. Create one photorealistic physically coherent fully assembled PC, powered on, no boxes or loose parts. Install exactly one motherboard, one horizontally mounted GPU (fans face down naturally, show its side/backplate, do not turn it upright to display fans), the specified CPU cooler, exactly TWO RAM sticks in the motherboard, M.2 SSD installed on the board (may be concealed by heatsink), PSU and tidy cables in their normal locations. Hidden CPU/PSU/SSD do not need to be exposed artificially. Through the side panel show a genuinely populated interior, not an empty case. Respect the distinct AIR versus AIO cooler, do not invent an LCD screen or extra GPUs. Scene: seamless dark charcoal studio, soft neutral key light, subtle floor shadow, natural materials, restrained internal lighting. Full tower centered with generous 12% breathing room and all feet visible, front three-quarter view with clear view of side interior, suitable for a 300px catalog card. Image itself contains NO added titles, PCMaker logos, specifications, price, watermark, sticker, arrows or labels. Do not fabricate component text. This is an illustration inspired by the parts, not a claim of exact assembly or benchmarking. Preserve reference case identity over artistic reinterpretation.\nConfigured system (required): CASE MIK LV07 Black panoramic tempered-glass. CPU Ryzen 7 7800X3D; MSI B650M Gaming Plus WIFI black/silver AM5 motherboard; ASUS TUF RTX 4070 SUPER long dark gray triple-fan GPU matching reference, installed horizontally; two Kingston Fury Beast RGB DDR5 sticks; Thermalright Aqua Elite 240 ARGB V3 AIO, two-fan 240mm TOP radiator and pump with TWO realistic tubes; Samsung 980 PRO 1TB M.2; Corsair RM750e 750W PSU. Restrained green-white ARGB light, a slightly more side-on camera than a generic front shot, same exact MIK case geometry.",
+        "reference_images": [
+          "media/products/0fa71cbb98edd837d685e83eade8ef7c.webp",
+          "media/products/ddb506cebef5221ec7777da31efc2b7f.webp"
+        ],
+        "generated_source": "C:\\Users\\HP\\.codex\\generated_images\\01a12a86-df0a-7063-a1a4-42d1aaaf7e68\\exec-cff12e9b-1eed-485c-9b67-c3539854da68.png"
+      },
+      "illustration_signature": "eee584b04934c0bc",
+      "image_url": "/media/prebuilts/pcmaker-vanguard-eee584b04934c0bc.png",
+      "sha256": "2a1ed18ad40516d7b0d9d38680f246a5c450fcdd3b3454b85cb12667e367206d",
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "slug": "pcmaker-studio",
+      "items": [
+        {
+          "sku": "CPU-INTEL-14700K",
+          "quantity": 1,
+          "category_slug": "cpu",
+          "name": "Bo vi xu ly Intel Core i7-14700K",
+          "reference_images": [
+            "/media/products/86687e6dd773f4d3704ed95f219a42d0.webp",
+            "/media/products/177afcadd9475dbe4b31ee3f488ae1e8.webp"
+          ],
+          "specs": {
+            "tdp_watt": 125,
+            "socket": "LGA1700",
+            "memory_type": [
+              "DDR4",
+              "DDR5"
+            ],
+            "threads": 28,
+            "cores": 20
+          }
+        },
+        {
+          "sku": "MB-ASR-B760M-PRO-RS-D5",
+          "quantity": 1,
+          "category_slug": "motherboard",
+          "name": "Bo mach chu ASRock B760M Pro RS DDR5",
+          "reference_images": [
+            "/media/products/74a444c92fd2934cc99c9c435ab700fa.webp",
+            "/media/products/d2d818a86d5f1b4dbf93fdd946051bc8.webp"
+          ],
+          "specs": {
+            "socket": "LGA1700",
+            "form_factor": "Micro-ATX",
+            "memory_type": [
+              "DDR5"
+            ],
+            "m2_slots": 3,
+            "ram_slots": 4
+          }
+        },
+        {
+          "sku": "VGA-ASUS-4070S-12G",
+          "quantity": 1,
+          "category_slug": "gpu",
+          "name": "Card man hinh ASUS TUF Gaming GeForce RTX 4070 SUPER 12GB",
+          "reference_images": [
+            "/media/products/ddb506cebef5221ec7777da31efc2b7f.webp",
+            "/media/products/cd2e1026264641423d500ddfd728e160.webp"
+          ],
+          "specs": {
+            "length_mm": 301,
+            "recommended_psu_watt": 650,
+            "tdp_watt": 220
+          }
+        },
+        {
+          "sku": "RAM-KNG-32G-D5-5600",
+          "quantity": 1,
+          "category_slug": "ram",
+          "name": "Bo nho RAM Kingston Fury Beast RGB 32GB (2x16GB) DDR5 5600MHz",
+          "reference_images": [
+            "/media/products/53ea4abc36c3eb2b8167ea727d7081d9.webp",
+            "/media/products/836497294da6c760f8e587eb5ceb368d.webp"
+          ],
+          "specs": {
+            "capacity_gb": 32,
+            "memory_type": "DDR5",
+            "bus_speed_mhz": 5600
+          }
+        },
+        {
+          "sku": "SSD-SS-980PRO-1TB",
+          "quantity": 1,
+          "category_slug": "ssd",
+          "name": "O cung SSD Samsung 980 PRO 1TB M.2 PCIe Gen4 NVMe",
+          "reference_images": [
+            "/media/products/62a978dba060bb4891b66424f3d7ee9c.webp",
+            "/media/products/71d98fa25ca71c5d0fa4dd9b589d37d6.webp"
+          ],
+          "specs": {
+            "interface": "PCIe Gen4",
+            "capacity_gb": 1024
+          }
+        },
+        {
+          "sku": "PSU-COR-RM750E",
+          "quantity": 1,
+          "category_slug": "psu",
+          "name": "Nguon may tinh Corsair RM750e 750W 80 Plus Gold ATX 3.0",
+          "reference_images": [
+            "/media/products/c1ca9e8892cda66b4649fe80f052d5f6.webp",
+            "/media/products/b0f6892cdb8354444825d69d4e518bf9.webp"
+          ],
+          "specs": {
+            "psu_wattage": 750
+          }
+        },
+        {
+          "sku": "CASE-MIK-LV07-BK",
+          "quantity": 1,
+          "category_slug": "case",
+          "name": "Vo may MIK LV07 Black (Be Ca Kinh Cuong Luc)",
+          "reference_images": [
+            "/media/products/0fa71cbb98edd837d685e83eade8ef7c.webp",
+            "/media/products/475492b9ab18fa83e7ebd6b6b608963c.webp"
+          ],
+          "specs": {
+            "max_cooler_height_mm": 165,
+            "max_gpu_length_mm": 400,
+            "supported_form_factors": [
+              "ATX",
+              "Micro-ATX"
+            ]
+          }
+        },
+        {
+          "sku": "COOL-TR-AQUA-240",
+          "quantity": 1,
+          "category_slug": "cooler",
+          "name": "Tan nhiet nuoc AIO Thermalright Aqua Elite 240 ARGB V3",
+          "reference_images": [
+            "/media/products/cb4d0e48ad2ad118f9dc0079c733542f.webp",
+            "/media/products/30e9d814a3b1408ab4c5562e3f9726e1.webp"
+          ],
+          "specs": {
+            "height_mm": 120,
+            "supported_sockets": [
+              "LGA1700",
+              "AM4",
+              "AM5"
+            ]
+          }
+        }
+      ],
+      "name": "PCMaker Studio",
+      "generation": {
+        "prompt": "Use case: product-mockup. Asset: a single landscape 3:2 premium ecommerce illustration of an assembled desktop PC for PCMaker. Input image 1 is the CASE IDENTITY reference: preserve its exact enclosure silhouette, black/white color, front-panel design, glass/mesh surfaces, feet, ports and proportions. Its existing interior is only an example: replace it with the requested installed parts. Input image 2 is the GPU appearance reference, showing its cooler/shroud; ignore ALL retail packaging and badges. Create one photorealistic physically coherent fully assembled PC, powered on, no boxes or loose parts. Install exactly one motherboard, one horizontally mounted GPU (fans face down naturally, show its side/backplate, do not turn it upright to display fans), the specified CPU cooler, exactly TWO RAM sticks in the motherboard, M.2 SSD installed on the board (may be concealed by heatsink), PSU and tidy cables in their normal locations. Hidden CPU/PSU/SSD do not need to be exposed artificially. Through the side panel show a genuinely populated interior, not an empty case. Respect the distinct AIR versus AIO cooler, do not invent an LCD screen or extra GPUs. Scene: seamless dark charcoal studio, soft neutral key light, subtle floor shadow, natural materials, restrained internal lighting. Full tower centered with generous 12% breathing room and all feet visible, front three-quarter view with clear view of side interior, suitable for a 300px catalog card. Image itself contains NO added titles, PCMaker logos, specifications, price, watermark, sticker, arrows or labels. Do not fabricate component text. This is an illustration inspired by the parts, not a claim of exact assembly or benchmarking. Preserve reference case identity over artistic reinterpretation.\nConfigured system (required): CASE MIK LV07 Black panoramic tempered-glass. Intel Core i7-14700K under Thermalright Aqua Elite 240 ARGB V3 AIO pump; two-fan 240mm TOP radiator with two realistic tubes; ASRock B760M Pro RS DDR5 silver/black motherboard; ASUS TUF RTX 4070 SUPER dark gray long triple-fan GPU installed horizontally; two Kingston Fury Beast RGB DDR5 sticks; Samsung 980 PRO 1TB M.2; Corsair RM750e 750W hidden PSU. Clean white with subtle blue internal light, professional workstation feeling, camera slightly elevated three-quarter, same exact MIK case identity.",
+        "reference_images": [
+          "media/products/0fa71cbb98edd837d685e83eade8ef7c.webp",
+          "media/products/ddb506cebef5221ec7777da31efc2b7f.webp"
+        ],
+        "generated_source": "C:\\Users\\HP\\.codex\\generated_images\\01a12a86-df0a-7063-a1a4-42d1aaaf7e68\\exec-4d2aa18b-bd82-49c3-89d8-63cb29ca7ee1.png"
+      },
+      "illustration_signature": "2e7856b35d626d61",
+      "image_url": "/media/prebuilts/pcmaker-studio-2e7856b35d626d61.png",
+      "sha256": "d2e55124b8b030388d1ac7f73466cc90b78ffb8e137b64af90a7613935700130",
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "slug": "pcmaker-essential",
+      "items": [
+        {
+          "sku": "CPU-INTEL-12100F",
+          "quantity": 1,
+          "category_slug": "cpu",
+          "name": "Bo vi xu ly Intel Core i3-12100F",
+          "reference_images": [
+            "/media/products/67ee40c0291cd25ef0f3bf10cf63ca44.webp",
+            "/media/products/8eb517b75bdef620f522de2b66890175.webp"
+          ],
+          "specs": {
+            "tdp_watt": 58,
+            "socket": "LGA1700",
+            "memory_type": [
+              "DDR4",
+              "DDR5"
+            ],
+            "threads": 8,
+            "cores": 4
+          }
+        },
+        {
+          "sku": "MB-MSI-H610M-E-D4",
+          "quantity": 1,
+          "category_slug": "motherboard",
+          "name": "Bo mach chu MSI PRO H610M-E DDR4",
+          "reference_images": [
+            "/media/products/5336f6d7202cbc380ede821175dd966a.webp",
+            "/media/products/2e7f48a6a50de8734af4bad9d09d177e.webp"
+          ],
+          "specs": {
+            "socket": "LGA1700",
+            "form_factor": "Micro-ATX",
+            "memory_type": [
+              "DDR4"
+            ],
+            "m2_slots": 1,
+            "ram_slots": 2
+          }
+        },
+        {
+          "sku": "RAM-KNG-16G-D4-3200",
+          "quantity": 1,
+          "category_slug": "ram",
+          "name": "Bo nho RAM Kingston Fury Beast 16GB (2x8GB) DDR4 3200MHz",
+          "reference_images": [
+            "/media/products/8afa67ba1f962a0ad96fb4a1774377ee.webp",
+            "/media/products/7c154539866cb4b78797e0dfa5dae185.webp"
+          ],
+          "specs": {
+            "capacity_gb": 16,
+            "memory_type": "DDR4",
+            "bus_speed_mhz": 3200
+          }
+        },
+        {
+          "sku": "VGA-ASUS-RX6600-8G",
+          "quantity": 1,
+          "category_slug": "gpu",
+          "name": "Card man hinh ASUS Dual Radeon RX 6600 8GB",
+          "reference_images": [
+            "/media/products/bf8a3f6e8a793b84c26e5dbe258561e2.webp",
+            "/media/products/22b170d59bbef2658b25efc6f085feea.webp"
+          ],
+          "specs": {
+            "length_mm": 243,
+            "recommended_psu_watt": 500,
+            "tdp_watt": 132
+          }
+        },
+        {
+          "sku": "SSD-KNG-NV2-500G",
+          "quantity": 1,
+          "category_slug": "ssd",
+          "name": "O cung SSD Kingston NV2 500GB M.2 PCIe Gen4 x4 NVMe",
+          "reference_images": [
+            "/media/products/1d7c231bf703a24d8c6b7892d1b4bc7d.webp",
+            "/media/products/8ed078b3da8849e6f8b6b77e4436be49.webp"
+          ],
+          "specs": {
+            "interface": "PCIe Gen4",
+            "capacity_gb": 500
+          }
+        },
+        {
+          "sku": "PSU-XIG-500W",
+          "quantity": 1,
+          "category_slug": "psu",
+          "name": "Nguon may tinh Xigmatek X-Power III 550 (500W)",
+          "reference_images": [
+            "/media/products/aa232a151f7a7767ab1f231f4045fb0c.webp",
+            "/media/products/9d6ca1f324cf7017962ba6ab9fbd790f.webp"
+          ],
+          "specs": {
+            "psu_wattage": 500
+          }
+        },
+        {
+          "sku": "CASE-XIG-GAMING-X",
+          "quantity": 1,
+          "category_slug": "case",
+          "name": "Vo may Xigmatek Gaming X 3FX",
+          "reference_images": [
+            "/media/products/483a1473ad445ae72789b86d0e613c9d.webp",
+            "/media/products/77f0c0e9d503a7333b90f32dce185c7b.webp"
+          ],
+          "specs": {
+            "max_cooler_height_mm": 160,
+            "max_gpu_length_mm": 310,
+            "supported_form_factors": [
+              "ATX",
+              "Micro-ATX",
+              "Mini-ITX"
+            ]
+          }
+        },
+        {
+          "sku": "COOL-TR-AX120-SE",
+          "quantity": 1,
+          "category_slug": "cooler",
+          "name": "Tan nhiet khi Thermalright Assassin X 120 Refined SE ARGB",
+          "reference_images": [
+            "/media/products/a21c4a5cccc0b65ba60ee6807b79eb6e.webp",
+            "/media/products/f8a2e69b090452dbc238f708b4821904.webp"
+          ],
+          "specs": {
+            "height_mm": 148,
+            "supported_sockets": [
+              "LGA1700",
+              "AM4",
+              "AM5"
+            ]
+          }
+        }
+      ],
+      "name": "PCMaker Essential",
+      "generation": {
+        "prompt": "Use case: product-mockup. Asset: a single landscape 3:2 premium ecommerce illustration of an assembled desktop PC for PCMaker. Input image 1 is the CASE IDENTITY reference: preserve its exact enclosure silhouette, black/white color, front-panel design, glass/mesh surfaces, feet, ports and proportions. Its existing interior is only an example: replace it with the requested installed parts. Input image 2 is the GPU appearance reference, showing its cooler/shroud; ignore ALL retail packaging and badges. Create one photorealistic physically coherent fully assembled PC, powered on, no boxes or loose parts. Install exactly one motherboard, one horizontally mounted GPU (fans face down naturally, show its side/backplate, do not turn it upright to display fans), the specified CPU cooler, exactly TWO RAM sticks in the motherboard, M.2 SSD installed on the board (may be concealed by heatsink), PSU and tidy cables in their normal locations. Hidden CPU/PSU/SSD do not need to be exposed artificially. Through the side panel show a genuinely populated interior, not an empty case. Respect the distinct AIR versus AIO cooler, do not invent an LCD screen or extra GPUs. Scene: seamless dark charcoal studio, soft neutral key light, subtle floor shadow, natural materials, restrained internal lighting. Full tower centered with generous 12% breathing room and all feet visible, front three-quarter view with clear view of side interior, suitable for a 300px catalog card. Image itself contains NO added titles, PCMaker logos, specifications, price, watermark, sticker, arrows or labels. Do not fabricate component text. This is an illustration inspired by the parts, not a claim of exact assembly or benchmarking. Preserve reference case identity over artistic reinterpretation.\nConfigured system (required): CASE Xigmatek Gaming X 3FX BLACK: preserve mesh front with exactly three front RGB fans and angular frame, tempered glass side. Intel Core i3-12100F; MSI PRO H610M-E DDR4 compact black motherboard; ASUS Dual Radeon RX 6600 compact black two-fan GPU installed horizontally; two NON-RGB black Kingston Fury Beast DDR4 sticks; Thermalright Assassin X 120 Refined SE ARGB single-tower AIR cooler, one 120mm fan, aluminum fins, NO water tubes or radiator; Kingston NV2 500GB M.2; Xigmatek X-Power III 500W PSU hidden in lower shroud. Warm restrained amber/orange accents in case fans.",
+        "reference_images": [
+          "media/products/483a1473ad445ae72789b86d0e613c9d.webp",
+          "media/products/bf8a3f6e8a793b84c26e5dbe258561e2.webp"
+        ],
+        "generated_source": "C:\\Users\\HP\\.codex\\generated_images\\01a12a86-df0a-7063-a1a4-42d1aaaf7e68\\exec-34183b33-b6e8-416a-a751-5799f30fa5c7.png"
+      },
+      "illustration_signature": "2cfa07cc63bd8fa0",
+      "image_url": "/media/prebuilts/pcmaker-essential-2cfa07cc63bd8fa0.png",
+      "sha256": "488de2afb5850b2d2021886dafb8ff9fda853b53bb3f6bc37ce0373bc28ffed8",
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "slug": "pcmaker-spark",
+      "items": [
+        {
+          "sku": "CPU-AMD-100-100000457BOX",
+          "quantity": 1,
+          "category_slug": "cpu",
+          "name": "CPU AMD Ryzen 5 5500 3.6GHz 6 cores 12 threads 19MB 100-100000457BOX",
+          "reference_images": [
+            "/media/products/d9cd821f3521650a592b9c7f95f1e809.webp",
+            "/media/products/8fa0847f846bbf7e21b3b56b55c69af3.webp"
+          ],
+          "specs": {
+            "tdp_watt": 65,
+            "socket": "AM4",
+            "memory_type": [
+              "DDR4"
+            ],
+            "threads": 12,
+            "cores": 6
+          }
+        },
+        {
+          "sku": "MB-ASUS-PRIME-B550M-A-WIFI-II",
+          "quantity": 1,
+          "category_slug": "motherboard",
+          "name": "Mainboard ASUS PRIME B550M-A WIFI II DDR4",
+          "reference_images": [
+            "/media/products/6533c6e77372b4cdf2e9267ec502eea2.webp",
+            "/media/products/b19ccf60b8f2783d89e52e5112611c07.webp"
+          ],
+          "specs": {
+            "supported_storage_interfaces": [
+              "NVMe",
+              "SATA"
+            ],
+            "socket": "AM4",
+            "form_factor": "Micro-ATX",
+            "memory_type": [
+              "DDR4"
+            ],
+            "ram_slots": 4
+          }
+        },
+        {
+          "sku": "RAM-LEXAR-LD4BU008G-R3600GDLA",
+          "quantity": 1,
+          "category_slug": "ram",
+          "name": "Ram PC Lexar ARES RGB Black 16GB 3600MHz DDR4 (2x8GB) LD4BU008G-R3600GDLA",
+          "reference_images": [
+            "/media/products/3d519302cab7671dbf780bcfadb50293.webp",
+            "/media/products/ed256b668257db35c3ea13edc4f867b6.webp"
+          ],
+          "specs": {
+            "capacity_gb": 16,
+            "memory_type": "DDR4",
+            "bus_speed_mhz": 3600
+          }
+        },
+        {
+          "sku": "VGA-ASUS-RX6600-8G",
+          "quantity": 1,
+          "category_slug": "gpu",
+          "name": "Card man hinh ASUS Dual Radeon RX 6600 8GB",
+          "reference_images": [
+            "/media/products/bf8a3f6e8a793b84c26e5dbe258561e2.webp",
+            "/media/products/22b170d59bbef2658b25efc6f085feea.webp"
+          ],
+          "specs": {
+            "length_mm": 243,
+            "recommended_psu_watt": 500,
+            "tdp_watt": 132
+          }
+        },
+        {
+          "sku": "SSD-CRUCIAL-CT1000E100SSD8",
+          "quantity": 1,
+          "category_slug": "ssd",
+          "name": "SSD Crucial E100 1TB M.2 PCIe Gen4 NVMe CT1000E100SSD8",
+          "reference_images": [
+            "/media/products/ca9a0a2f54c9d25925da53c1f2ef2896.webp",
+            "/media/products/29d6f60e2143d4fb41af0d58433f0b31.webp"
+          ],
+          "specs": {
+            "interface": "PCIe Gen4 NVMe",
+            "capacity_gb": 1000,
+            "form_factor": "M.2"
+          }
+        },
+        {
+          "sku": "PSU-DEEPCOOL-R-PL650D-FC0B-EU-V2",
+          "quantity": 1,
+          "category_slug": "psu",
+          "name": "Nguon may tinh Deepcool PL650D PCIE5 650W 80 Plus Bronze R-PL650D-FC0B-EU-V2",
+          "reference_images": [
+            "/media/products/267bb8db5110970e2d27a8b01e80e3f2.webp",
+            "/media/products/3c532ae39894d5561c6eccfb06547391.webp"
+          ],
+          "specs": {
+            "psu_wattage": 650
+          }
+        },
+        {
+          "sku": "CASE-GAMDIAS-CAAURAGC15BLGA",
+          "quantity": 1,
+          "category_slug": "case",
+          "name": "Case may tinh Gamdias AURA GC15 ARGB CAAURAGC15BLGA",
+          "reference_images": [
+            "/media/products/d8df870b7f194e23d942f851e631d132.webp",
+            "/media/products/45ef86abdef01c8cf319c668bfafd483.webp"
+          ],
+          "specs": {
+            "max_cooler_height_mm": 160,
+            "max_gpu_length_mm": 300,
+            "supported_form_factors": [
+              "Micro-ATX",
+              "Mini-ITX",
+              "ATX"
+            ]
+          }
+        },
+        {
+          "sku": "COOL-ID-COOLING-ID-CPU-SE-214-XT",
+          "quantity": 1,
+          "category_slug": "cooler",
+          "name": "Tan nhiet khi ID-Cooling SE-214-XT ID-CPU-SE-214-XT",
+          "reference_images": [
+            "/media/products/c8f493541944831d285999d8b7b9645b.webp",
+            "/media/products/d0f9e5a550298dba8ee2df630f0d2864.webp"
+          ],
+          "specs": {
+            "height_mm": 150,
+            "supported_sockets": [
+              "LGA1700",
+              "AM4",
+              "LGA1200",
+              "LGA1151",
+              "LGA1150",
+              "LGA1155",
+              "LGA1156"
+            ]
+          }
+        }
+      ],
+      "name": "PCMaker Spark",
+      "generation": {
+        "prompt": "Use case: product-mockup. Asset: a single landscape 3:2 premium ecommerce illustration of an assembled desktop PC for PCMaker. Input image 1 is the CASE IDENTITY reference: preserve its exact enclosure silhouette, black/white color, front-panel design, glass/mesh surfaces, feet, ports and proportions. Its existing interior is only an example: replace it with the requested installed parts. Input image 2 is the GPU appearance reference, showing its cooler/shroud; ignore ALL retail packaging and badges. Create one photorealistic physically coherent fully assembled PC, powered on, no boxes or loose parts. Install exactly one motherboard, one horizontally mounted GPU (fans face down naturally, show its side/backplate, do not turn it upright to display fans), the specified CPU cooler, exactly TWO RAM sticks in the motherboard, M.2 SSD installed on the board (may be concealed by heatsink), PSU and tidy cables in their normal locations. Hidden CPU/PSU/SSD do not need to be exposed artificially. Through the side panel show a genuinely populated interior, not an empty case. Respect the distinct AIR versus AIO cooler, do not invent an LCD screen or extra GPUs. Scene: seamless dark charcoal studio, soft neutral key light, subtle floor shadow, natural materials, restrained internal lighting. Full tower centered with generous 12% breathing room and all feet visible, front three-quarter view with clear view of side interior, suitable for a 300px catalog card. Image itself contains NO added titles, PCMaker logos, specifications, price, watermark, sticker, arrows or labels. Do not fabricate component text. This is an illustration inspired by the parts, not a claim of exact assembly or benchmarking. Preserve reference case identity over artistic reinterpretation.\nConfigured system (required): CASE Gamdias AURA GC15 ARGB BLACK. Preserve tall rectangular perforated black front with THREE front ARGB fans, single rear fan and glass left side; do not change to a fish-tank case. AMD Ryzen 5 5500; ASUS PRIME B550M-A WIFI II microATX motherboard black with silver heatsinks; ASUS Dual RX 6600 compact dual-fan GPU horizontal; two Lexar ARES RGB black DDR4 sticks; ID-Cooling SE-214-XT AIR cooler with single silver fin tower and ONE 120mm RGB fan, NO water tubes or radiator; Crucial E100 1TB M.2; DeepCool PL650D 650W PSU hidden below. Subtle cyan/purple fan lighting; interior fully assembled and cabled.",
+        "reference_images": [
+          "media/products/d8df870b7f194e23d942f851e631d132.webp",
+          "media/products/bf8a3f6e8a793b84c26e5dbe258561e2.webp"
+        ],
+        "generated_source": "C:\\Users\\HP\\.codex\\generated_images\\01a12a86-df0a-7063-a1a4-42d1aaaf7e68\\exec-7d9e0ee7-e8cc-41c2-b503-92b6c36c2b82.png"
+      },
+      "illustration_signature": "28d690af82ef955a",
+      "image_url": "/media/prebuilts/pcmaker-spark-28d690af82ef955a.png",
+      "sha256": "afb212410dd5acf55227bf90dd3dec85cd6531b47d1f9107cb6e75181960860d",
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "slug": "pcmaker-pulse",
+      "items": [
+        {
+          "sku": "CPU-INTEL-I5-13600KF",
+          "quantity": 1,
+          "category_slug": "cpu",
+          "name": "CPU Intel Core i5-13600KF Up to 5.1GHz 14 cores 20 threads 24MB",
+          "reference_images": [
+            "/media/products/7fc78edc969d17cd80ce8880752f4619.webp",
+            "/media/products/c71c43ea44734b79a7d1fa5d2bac1def.webp"
+          ],
+          "specs": {
+            "tdp_watt": 125,
+            "socket": "LGA1700",
+            "memory_type": [
+              "DDR5",
+              "DDR4"
+            ],
+            "threads": 20,
+            "cores": 14
+          }
+        },
+        {
+          "sku": "MB-MSI-PRO-B760M-B-DDR4",
+          "quantity": 1,
+          "category_slug": "motherboard",
+          "name": "Mainboard MSI PRO B760M-B DDR4",
+          "reference_images": [
+            "/media/products/38faae00fe96e9511deb68393b2c2153.webp",
+            "/media/products/2ce30d316c186306fa46120116c7303d.webp"
+          ],
+          "specs": {
+            "supported_storage_interfaces": [
+              "NVMe",
+              "SATA"
+            ],
+            "socket": "LGA1700",
+            "form_factor": "Micro-ATX",
+            "memory_type": [
+              "DDR4"
+            ],
+            "ram_slots": 2
+          }
+        },
+        {
+          "sku": "RAM-LEXAR-LD4BU016G-R3600GDLA",
+          "quantity": 1,
+          "category_slug": "ram",
+          "name": "Ram PC Lexar ARES RGB 32GB 3600MHz DDR4 (2x16GB) LD4BU016G-R3600GDLA",
+          "reference_images": [
+            "/media/products/70ab671c3e2db5a6f628a848d5a2304d.webp",
+            "/media/products/f2ec46a195a0d0863b2abedb5dc45176.webp"
+          ],
+          "specs": {
+            "capacity_gb": 32,
+            "memory_type": "DDR4",
+            "bus_speed_mhz": 3600
+          }
+        },
+        {
+          "sku": "VGA-GIGA-4060-8G",
+          "quantity": 1,
+          "category_slug": "gpu",
+          "name": "Card man hinh Gigabyte GeForce RTX 4060 WINDFORCE OC 8G",
+          "reference_images": [
+            "/media/products/d50832871d9d65af04804f40fa94a3e7.webp",
+            "/media/products/938832651eacdfd09462b3f47230bef1.webp"
+          ],
+          "specs": {
+            "length_mm": 192,
+            "recommended_psu_watt": 500,
+            "tdp_watt": 115
+          }
+        },
+        {
+          "sku": "SSD-CRUCIAL-CT1000E100SSD8",
+          "quantity": 1,
+          "category_slug": "ssd",
+          "name": "SSD Crucial E100 1TB M.2 PCIe Gen4 NVMe CT1000E100SSD8",
+          "reference_images": [
+            "/media/products/ca9a0a2f54c9d25925da53c1f2ef2896.webp",
+            "/media/products/29d6f60e2143d4fb41af0d58433f0b31.webp"
+          ],
+          "specs": {
+            "interface": "PCIe Gen4 NVMe",
+            "capacity_gb": 1000,
+            "form_factor": "M.2"
+          }
+        },
+        {
+          "sku": "PSU-MSI-MAG-A750BN-PCIE5-III",
+          "quantity": 1,
+          "category_slug": "psu",
+          "name": "Nguon may tinh MSI MAG A750BN PCIE5 III 750W 80 Plus Bronze MAG-A750BN-PCIE5-III",
+          "reference_images": [
+            "/media/products/d559398cb0d363bafec2b4f768e71db0.webp",
+            "/media/products/e5179dc69228f8b9bee799b149880b42.webp"
+          ],
+          "specs": {
+            "psu_wattage": 750
+          }
+        },
+        {
+          "sku": "CASE-DEEPCOOL-R-CG380-BKAGM3-G",
+          "quantity": 1,
+          "category_slug": "case",
+          "name": "Case may tinh DeepCool CG380 3F Black R-CG380-BKAGM3-G",
+          "reference_images": [
+            "/media/products/182056bcc229d03d67e1d306634f8eb6.webp",
+            "/media/products/907b125aa321b92745f5fb74bf1b241c.webp"
+          ],
+          "specs": {
+            "max_cooler_height_mm": 176,
+            "max_gpu_length_mm": 410,
+            "supported_form_factors": [
+              "Micro-ATX",
+              "Mini-ITX"
+            ]
+          }
+        },
+        {
+          "sku": "COOL-CORSAIR-CT-9010011-WW",
+          "quantity": 1,
+          "category_slug": "cooler",
+          "name": "Tan nhiet khi Corsair A115 Twin Tower CT-9010011-WW",
+          "reference_images": [
+            "/media/products/3407a203fde4d826b1a46a338231f8c9.webp",
+            "/media/products/13eb03f6680d4b2b5fb8b963076d47c1.webp"
+          ],
+          "specs": {
+            "height_mm": 164.8,
+            "supported_sockets": [
+              "AM5",
+              "AM4",
+              "LGA1700",
+              "LGA1200",
+              "LGA1150",
+              "LGA1151",
+              "LGA1155",
+              "LGA1156"
+            ]
+          }
+        }
+      ],
+      "name": "PCMaker Pulse",
+      "generation": {
+        "prompt": "Use case: product-mockup. Asset: a single landscape 3:2 premium ecommerce illustration of an assembled desktop PC for PCMaker. Input image 1 is the CASE IDENTITY reference: preserve its exact enclosure silhouette, black/white color, front-panel design, glass/mesh surfaces, feet, ports and proportions. Its existing interior is only an example: replace it with the requested installed parts. Input image 2 is the GPU appearance reference, showing its cooler/shroud; ignore ALL retail packaging and badges. Create one photorealistic physically coherent fully assembled PC, powered on, no boxes or loose parts. Install exactly one motherboard, one horizontally mounted GPU (fans face down naturally, show its side/backplate, do not turn it upright to display fans), the specified CPU cooler, exactly TWO RAM sticks in the motherboard, M.2 SSD installed on the board (may be concealed by heatsink), PSU and tidy cables in their normal locations. Hidden CPU/PSU/SSD do not need to be exposed artificially. Through the side panel show a genuinely populated interior, not an empty case. Respect the distinct AIR versus AIO cooler, do not invent an LCD screen or extra GPUs. Scene: seamless dark charcoal studio, soft neutral key light, subtle floor shadow, natural materials, restrained internal lighting. Full tower centered with generous 12% breathing room and all feet visible, front three-quarter view with clear view of side interior, suitable for a 300px catalog card. Image itself contains NO added titles, PCMaker logos, specifications, price, watermark, sticker, arrows or labels. Do not fabricate component text. This is an illustration inspired by the parts, not a claim of exact assembly or benchmarking. Preserve reference case identity over artistic reinterpretation.\nConfigured system (required): CASE DeepCool CG380 3F BLACK microATX: preserve reference compact tower, glass front and glass side, TWO FRONT RGB fans and ONE rear fan, black lower PSU shroud, front-panel outline. Intel i5-13600KF; MSI PRO B760M-B DDR4 black microATX board; Gigabyte RTX 4060 WINDFORCE OC black dual-fan compact GPU horizontal; two black Lexar ARES RGB DDR4 sticks; Corsair A115 TWIN-TOWER AIR cooler: two large silver heatsink fin towers, BLACK top plates, two black fans, NO AIO tubes, radiator or LCD; Crucial E100 1TB M.2; MSI MAG A750BN 750W PSU hidden lower. Subtle cool blue/purple case lighting without recoloring the black enclosure.",
+        "reference_images": [
+          "media/products/182056bcc229d03d67e1d306634f8eb6.webp",
+          "media/products/d50832871d9d65af04804f40fa94a3e7.webp"
+        ],
+        "generated_source": "C:\\Users\\HP\\.codex\\generated_images\\01a12a86-df0a-7063-a1a4-42d1aaaf7e68\\exec-e9af3fc3-0c11-4625-acd4-957bb95c12cf.png"
+      },
+      "illustration_signature": "20ac3e4534400eb0",
+      "image_url": "/media/prebuilts/pcmaker-pulse-20ac3e4534400eb0.png",
+      "sha256": "33e9c68ba90ee6a15bae7175c5e0efb2701dcadf144607223f31edae737e4353",
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "slug": "pcmaker-horizon",
+      "items": [
+        {
+          "sku": "CPU-AMD-100-100000592BOX",
+          "quantity": 1,
+          "category_slug": "cpu",
+          "name": "CPU AMD Ryzen 7 7700 3.8GHz 8 cores 16 threads 40MB 100-100000592BOX",
+          "reference_images": [
+            "/media/products/f5d6573fc8dae25529826dba9cdc8593.webp",
+            "/media/products/99fd58c7b938dd9d0c42b3bc0ed23419.webp"
+          ],
+          "specs": {
+            "tdp_watt": 65,
+            "socket": "AM5",
+            "memory_type": [
+              "DDR5"
+            ],
+            "threads": 16,
+            "cores": 8
+          }
+        },
+        {
+          "sku": "MB-ASROCK-B650M-HDV-M-2",
+          "quantity": 1,
+          "category_slug": "motherboard",
+          "name": "Mainboard ASRock B650M HDV/M.2 DDR5",
+          "reference_images": [
+            "/media/products/fa1c3cdd06169a0b8161733b79e29d05.webp",
+            "/media/products/db0a44269d82f2d28c6d6351d11db57b.webp"
+          ],
+          "specs": {
+            "supported_storage_interfaces": [
+              "NVMe",
+              "SATA"
+            ],
+            "socket": "AM5",
+            "form_factor": "Micro-ATX",
+            "memory_type": [
+              "DDR5"
+            ],
+            "ram_slots": 2
+          }
+        },
+        {
+          "sku": "RAM-KNG-32G-D5-5600",
+          "quantity": 1,
+          "category_slug": "ram",
+          "name": "Bo nho RAM Kingston Fury Beast RGB 32GB (2x16GB) DDR5 5600MHz",
+          "reference_images": [
+            "/media/products/53ea4abc36c3eb2b8167ea727d7081d9.webp",
+            "/media/products/836497294da6c760f8e587eb5ceb368d.webp"
+          ],
+          "specs": {
+            "capacity_gb": 32,
+            "memory_type": "DDR5",
+            "bus_speed_mhz": 5600
+          }
+        },
+        {
+          "sku": "VGA-MSI-3060-12G",
+          "quantity": 1,
+          "category_slug": "gpu",
+          "name": "Card man hinh MSI GeForce RTX 3060 Ventus 2X 12G OC",
+          "reference_images": [
+            "/media/products/28907a24ec6477cfd8df13f80e24b531.webp",
+            "/media/products/3aacb3956b689c23627dc212dfe20ff1.webp"
+          ],
+          "specs": {
+            "length_mm": 235,
+            "recommended_psu_watt": 550,
+            "tdp_watt": 170
+          }
+        },
+        {
+          "sku": "SSD-MSI-SPATIUM-M480P-2TB",
+          "quantity": 1,
+          "category_slug": "ssd",
+          "name": "SSD MSI SPATIUM M480 Pro 2TB M.2 2280 PCIe Gen4 x4 NVMe SPATIUM-M480P-2TB",
+          "reference_images": [
+            "/media/products/4cd5ac7d582c8c5090ae04c92bf6089a.webp",
+            "/media/products/469814b296b97aad6db3ba19d42ed509.webp"
+          ],
+          "specs": {
+            "interface": "PCIe Gen4 NVMe",
+            "capacity_gb": 2000,
+            "form_factor": "M.2"
+          }
+        },
+        {
+          "sku": "PSU-MSI-MAG-A750BN-PCIE5-III",
+          "quantity": 1,
+          "category_slug": "psu",
+          "name": "Nguon may tinh MSI MAG A750BN PCIE5 III 750W 80 Plus Bronze MAG-A750BN-PCIE5-III",
+          "reference_images": [
+            "/media/products/d559398cb0d363bafec2b4f768e71db0.webp",
+            "/media/products/e5179dc69228f8b9bee799b149880b42.webp"
+          ],
+          "specs": {
+            "psu_wattage": 750
+          }
+        },
+        {
+          "sku": "CASE-ASUS-ASUS-PRIME-AP201TG-W",
+          "quantity": 1,
+          "category_slug": "case",
+          "name": "Case may tinh MicroATX Asus Prime AP201 Tempered Glass White",
+          "reference_images": [
+            "/media/products/84837cc746410531ee66e0318b4abd11.webp",
+            "/media/products/c67c33c8781422c780a2f007a9977e79.webp"
+          ],
+          "specs": {
+            "max_cooler_height_mm": 170,
+            "max_gpu_length_mm": 338,
+            "supported_form_factors": [
+              "Micro-ATX",
+              "Mini-ITX"
+            ]
+          }
+        },
+        {
+          "sku": "COOL-COOLER-MASTER-RR-S4NA-17PA-R1",
+          "quantity": 1,
+          "category_slug": "cooler",
+          "name": "Tan nhiet khi Cooler Master Hyper 212 Spectrum V3 RR-S4NA-17PA-R1",
+          "reference_images": [
+            "/media/products/7fff7443709441a77a403d915b547fef.webp",
+            "/media/products/ec39cdd3b672d784990490a12628ecbf.webp"
+          ],
+          "specs": {
+            "height_mm": 152,
+            "supported_sockets": [
+              "LGA1700",
+              "LGA1200",
+              "LGA1151",
+              "LGA1150",
+              "LGA1155",
+              "LGA1156",
+              "AM5",
+              "AM4"
+            ]
+          }
+        }
+      ],
+      "name": "PCMaker Horizon",
+      "generation": {
+        "prompt": "Use case: product-mockup. Asset: a single landscape 3:2 premium ecommerce illustration of an assembled desktop PC for PCMaker. Input image 1 is the CASE IDENTITY reference: preserve its exact enclosure silhouette, black/white color, front-panel design, glass/mesh surfaces, feet, ports and proportions. Its existing interior is only an example: replace it with the requested installed parts. Input image 2 is the GPU appearance reference, showing its cooler/shroud; ignore ALL retail packaging and badges. Create one photorealistic physically coherent fully assembled PC, powered on, no boxes or loose parts. Install exactly one motherboard, one horizontally mounted GPU (fans face down naturally, show its side/backplate, do not turn it upright to display fans), the specified CPU cooler, exactly TWO RAM sticks in the motherboard, M.2 SSD installed on the board (may be concealed by heatsink), PSU and tidy cables in their normal locations. Hidden CPU/PSU/SSD do not need to be exposed artificially. Through the side panel show a genuinely populated interior, not an empty case. Respect the distinct AIR versus AIO cooler, do not invent an LCD screen or extra GPUs. Scene: seamless dark charcoal studio, soft neutral key light, subtle floor shadow, natural materials, restrained internal lighting. Full tower centered with generous 12% breathing room and all feet visible, front three-quarter view with clear view of side interior, suitable for a 300px catalog card. Image itself contains NO added titles, PCMaker logos, specifications, price, watermark, sticker, arrows or labels. Do not fabricate component text. This is an illustration inspired by the parts, not a claim of exact assembly or benchmarking. Preserve reference case identity over artistic reinterpretation.\nConfigured system (required): CASE ASUS PRIME AP201 TEMPERED GLASS WHITE compact microATX. Preserve WHITE small-volume proportions and mesh FRONT, tempered-glass SIDE, feet and front-mounted PSU area. Ryzen 7 7700; ASRock B650M HDV/M.2 microATX board; MSI RTX 3060 Ventus 2X 12GB black two-fan GPU mounted HORIZONTALLY; two black Kingston Fury Beast RGB DDR5 sticks; Cooler Master Hyper 212 Spectrum V3 single-tower AIR cooler, single RGB fan with silver fins, NO AIO tubes; MSI Spatium M480 Pro 2TB M.2; MSI MAG A750BN 750W PSU mounted at FRONT INSIDE of AP201, NOT a fictitious full-width lower PSU basement. Clean white shell, neutral light with small cyan RGB accents, fully wired interior, no fake bottom shroud. Keep front mesh geometry and white shell.",
+        "reference_images": [
+          "media/products/84837cc746410531ee66e0318b4abd11.webp",
+          "media/products/28907a24ec6477cfd8df13f80e24b531.webp"
+        ],
+        "generated_source": "C:\\Users\\HP\\.codex\\generated_images\\01a12a86-df0a-7063-a1a4-42d1aaaf7e68\\exec-b2bcdffb-a214-4a5a-9d70-8c5a8b4c7ac5.png"
+      },
+      "illustration_signature": "aaeb30343c2a4c78",
+      "image_url": "/media/prebuilts/pcmaker-horizon-aaeb30343c2a4c78.png",
+      "sha256": "b3d5499ea9cc1c95ba08b753c43af2b4040ee8609651b415af5a2442f6357510",
+      "size": [
+        1536,
+        1024
+      ]
+    },
+    {
+      "slug": "pcmaker-apex",
+      "items": [
+        {
+          "sku": "CPU-AMD-100-100000590BOX",
+          "quantity": 1,
+          "category_slug": "cpu",
+          "name": "CPU AMD Ryzen 9 7900 3.7GHz 12 cores 24 threads 76MB 100-100000590BOX",
+          "reference_images": [
+            "/media/products/3329148bbb26de42a0bba454a37dfc2a.webp",
+            "/media/products/466662c72065695d37763bf75926f0db.webp"
+          ],
+          "specs": {
+            "tdp_watt": 65,
+            "socket": "AM5",
+            "memory_type": [
+              "DDR5"
+            ],
+            "threads": 24,
+            "cores": 12
+          }
+        },
+        {
+          "sku": "MB-MSI-MAG-B850M-MORTAR-WIFI",
+          "quantity": 1,
+          "category_slug": "motherboard",
+          "name": "Mainboard MSI B850M MORTAR WIFI DDR5",
+          "reference_images": [
+            "/media/products/f38f9073aea7b7255c0f4e49b8e88f4a.webp",
+            "/media/products/94092cde4c839b58d8d8aa2d4cdb1a21.webp"
+          ],
+          "specs": {
+            "supported_storage_interfaces": [
+              "NVMe",
+              "SATA"
+            ],
+            "socket": "AM5",
+            "form_factor": "Micro-ATX",
+            "memory_type": [
+              "DDR5"
+            ],
+            "ram_slots": 4
+          }
+        },
+        {
+          "sku": "RAM-KNG-32G-D5-5600",
+          "quantity": 1,
+          "category_slug": "ram",
+          "name": "Bo nho RAM Kingston Fury Beast RGB 32GB (2x16GB) DDR5 5600MHz",
+          "reference_images": [
+            "/media/products/53ea4abc36c3eb2b8167ea727d7081d9.webp",
+            "/media/products/836497294da6c760f8e587eb5ceb368d.webp"
+          ],
+          "specs": {
+            "capacity_gb": 32,
+            "memory_type": "DDR5",
+            "bus_speed_mhz": 5600
+          }
+        },
+        {
+          "sku": "VGA-MSI-G507T-16FEC",
+          "quantity": 1,
+          "category_slug": "gpu",
+          "name": "VGA MSI GeForce RTX 5070 Ti 16G FRIEREN EDITION OC 16GB GDDR7",
+          "reference_images": [
+            "/media/products/1071b453c1dc919e437c17bd8c3d945c.webp",
+            "/media/products/c8fb06e30bb4dc5b05416932120a12e5.webp"
+          ],
+          "specs": {
+            "length_mm": 338,
+            "recommended_psu_watt": 750,
+            "tdp_watt": 300
+          }
+        },
+        {
+          "sku": "SSD-MSI-SPATIUM-M480P-2TB",
+          "quantity": 1,
+          "category_slug": "ssd",
+          "name": "SSD MSI SPATIUM M480 Pro 2TB M.2 2280 PCIe Gen4 x4 NVMe SPATIUM-M480P-2TB",
+          "reference_images": [
+            "/media/products/4cd5ac7d582c8c5090ae04c92bf6089a.webp",
+            "/media/products/469814b296b97aad6db3ba19d42ed509.webp"
+          ],
+          "specs": {
+            "interface": "PCIe Gen4 NVMe",
+            "capacity_gb": 2000,
+            "form_factor": "M.2"
+          }
+        },
+        {
+          "sku": "PSU-ANTEC-NE850G-M",
+          "quantity": 1,
+          "category_slug": "psu",
+          "name": "Nguon may tinh Antec NeoECO NE850G M 850W 80 Plus Gold NE850G-M",
+          "reference_images": [
+            "/media/products/3ef6f9511b82f47c375834cabbdc8ec3.webp",
+            "/media/products/a302e0b31d2a45623849ee0e7499be63.webp"
+          ],
+          "specs": {
+            "psu_wattage": 850
+          }
+        },
+        {
+          "sku": "CASE-MONTECH-CAAIR903BASEWHMT",
+          "quantity": 1,
+          "category_slug": "case",
+          "name": "Case may tinh Montech Air 903 Base White CAAIR903BASEWHMT",
+          "reference_images": [
+            "/media/products/56db11eb1466f9efb1ef919c2758226a.webp",
+            "/media/products/c8c0ca4974ac06556679256e3d567adb.webp"
+          ],
+          "specs": {
+            "max_cooler_height_mm": 180,
+            "max_gpu_length_mm": 400,
+            "supported_form_factors": [
+              "E-ATX",
+              "Micro-ATX",
+              "Mini-ITX",
+              "ATX"
+            ]
+          }
+        },
+        {
+          "sku": "COOL-CORSAIR-CT-9010011-WW",
+          "quantity": 1,
+          "category_slug": "cooler",
+          "name": "Tan nhiet khi Corsair A115 Twin Tower CT-9010011-WW",
+          "reference_images": [
+            "/media/products/3407a203fde4d826b1a46a338231f8c9.webp",
+            "/media/products/13eb03f6680d4b2b5fb8b963076d47c1.webp"
+          ],
+          "specs": {
+            "height_mm": 164.8,
+            "supported_sockets": [
+              "AM5",
+              "AM4",
+              "LGA1700",
+              "LGA1200",
+              "LGA1150",
+              "LGA1151",
+              "LGA1155",
+              "LGA1156"
+            ]
+          }
+        }
+      ],
+      "name": "PCMaker Apex",
+      "generation": {
+        "prompt": "Use case: product-mockup. Asset: a single landscape 3:2 premium ecommerce illustration of an assembled desktop PC for PCMaker. Input image 1 is the CASE IDENTITY reference: preserve its exact enclosure silhouette, black/white color, front-panel design, glass/mesh surfaces, feet, ports and proportions. Its existing interior is only an example: replace it with the requested installed parts. Input image 2 is the GPU appearance reference, showing its cooler/shroud; ignore ALL retail packaging and badges. Create one photorealistic physically coherent fully assembled PC, powered on, no boxes or loose parts. Install exactly one motherboard, one horizontally mounted GPU (fans face down naturally, show its side/backplate, do not turn it upright to display fans), the specified CPU cooler, exactly TWO RAM sticks in the motherboard, M.2 SSD installed on the board (may be concealed by heatsink), PSU and tidy cables in their normal locations. Hidden CPU/PSU/SSD do not need to be exposed artificially. Through the side panel show a genuinely populated interior, not an empty case. Respect the distinct AIR versus AIO cooler, do not invent an LCD screen or extra GPUs. Scene: seamless dark charcoal studio, soft neutral key light, subtle floor shadow, natural materials, restrained internal lighting. Full tower centered with generous 12% breathing room and all feet visible, front three-quarter view with clear view of side interior, suitable for a 300px catalog card. Image itself contains NO added titles, PCMaker logos, specifications, price, watermark, sticker, arrows or labels. Do not fabricate component text. This is an illustration inspired by the parts, not a claim of exact assembly or benchmarking. Preserve reference case identity over artistic reinterpretation.\nConfigured system (required): CASE Montech AIR 903 BASE WHITE: preserve large white mesh front, white body and glass side, factory large NON-RGB white case fans, not a fish tank. Ryzen 9 7900; MSI B850M Mortar WIFI microATX dark gray motherboard; MSI RTX 5070 Ti FRIEREN EDITION white/pale blue TRIPLE-fan GPU matching second reference, horizontally installed, subtle pale blue accents/backplate, no standalone anime figures or retail boxes; two black Kingston Fury Beast RGB DDR5 sticks; Corsair A115 twin-tower AIR cooler with black top plates/two black fans and aluminum fins, NO liquid tubes/radiator/LCD; MSI Spatium M480 Pro 2TB M.2; Antec NeoECO 850W Gold PSU hidden in bottom shroud. Neutral white lighting with subtle pale blue RAM light; keep front fans NON-RGB. Strong assembled interior visibility.",
+        "reference_images": [
+          "media/products/56db11eb1466f9efb1ef919c2758226a.webp",
+          "media/products/1071b453c1dc919e437c17bd8c3d945c.webp"
+        ],
+        "generated_source": "C:\\Users\\HP\\.codex\\generated_images\\01a12a86-df0a-7063-a1a4-42d1aaaf7e68\\exec-00487c7f-2e8a-47bd-9c33-e49304f332b1.png"
+      },
+      "illustration_signature": "11af497fdbc15184",
+      "image_url": "/media/prebuilts/pcmaker-apex-11af497fdbc15184.png",
+      "sha256": "a90df4f43c22b7b18be87f312bed8db4bba952e0a39d87a2ad3014619976deab",
+      "size": [
+        1536,
+        1024
+      ]
+    }
+  ],
+  "generation_mode": "built-in image_gen",
+  "notice": "Anh AI minh hoa, khong phai anh chup bo may thuc te. Cau hinh trong SQL la can cu."
+}

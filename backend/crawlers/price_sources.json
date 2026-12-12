@@ -1,0 +1,2811 @@
+{
+  "verified_at": "2026-11-20T11:53:07.882659+00:00",
+  "products": {
+    "CPU-INTEL-12400F": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/cpu-intel-core-i5-12400f-up-to-4-4ghz-6-cores-12-threads-18mb",
+          "format": "product_json",
+          "match_terms": [
+            "i5-12400f"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "i5-12400F",
+          "product_name": "CPU Intel Core i5-12400F Up to 4.4GHz 6 cores 12 threads 18MB",
+          "verified_at": "2026-10-16T05:48:09.198272+00:00",
+          "product_id": 24347702
+        }
+      ]
+    },
+    "CPU-INTEL-12100F": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/cpu-intel-core-i3-12100f-up-to-4-3ghz-4-cores-8-threads-12mb",
+          "format": "product_json",
+          "match_terms": [
+            "i3-12100f"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "i3-12100F",
+          "product_name": "CPU Intel Core i3-12100F Up to 4.3GHz 4 cores 8 threads 12MB",
+          "verified_at": "2026-10-16T05:48:10.205781+00:00",
+          "product_id": 24347647
+        }
+      ]
+    },
+    "CPU-INTEL-13400F": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/cpu-intel-core-i5-13400f-up-to-4-6ghz-10-cores-16-threads-20mb",
+          "format": "product_json",
+          "match_terms": [
+            "i5-13400f"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "i5-13400F",
+          "product_name": "CPU Intel Core i5-13400F Up to 4.6GHz 10 cores 16 threads 20MB",
+          "verified_at": "2026-10-16T05:48:11.554492+00:00",
+          "product_id": 29222971
+        }
+      ]
+    },
+    "CPU-INTEL-14700K": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/cpu-intel-core-i7-14700k-up-to-5-6ghz-20-cores-28-threads-33mb",
+          "format": "product_json",
+          "match_terms": [
+            "i7-14700k"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "i7-14700K",
+          "product_name": "CPU Intel Core i7-14700K Up to 5.6GHz 20 cores 28 threads 33MB",
+          "verified_at": "2026-10-16T05:48:12.540767+00:00",
+          "product_id": 33040983
+        }
+      ]
+    },
+    "CPU-AMD-5600X": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/cpu-amd-ryzen-5-5600x-3-7ghz-6-cores-12-threads-32mb-100-100000065box",
+          "format": "product_json",
+          "match_terms": [
+            "ryzen5",
+            "5600x"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "100-100000065BOX",
+          "product_name": "CPU AMD Ryzen 5 5600X 3.7GHz 6 cores 12 threads 32MB 100-100000065BOX",
+          "verified_at": "2026-10-16T05:48:13.814581+00:00",
+          "product_id": 22997932
+        }
+      ]
+    },
+    "CPU-AMD-5600": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/cpu-amd-ryzen-5-5600-3-5ghz-6-cores-12-threads-35mb-100-100000927box",
+          "format": "product_json",
+          "match_terms": [
+            "ryzen5",
+            "5600"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "100-100000927BOX",
+          "product_name": "CPU AMD Ryzen 5 5600 3.5GHz 6 cores 12 threads 35MB 100-100000927BOX",
+          "verified_at": "2026-10-16T05:48:14.803481+00:00",
+          "product_id": 25440714
+        }
+      ]
+    },
+    "CPU-AMD-7600": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/cpu-amd-ryzen-5-7600-3-8ghz-6-cores-12-threads-38mb-100-100001015box",
+          "format": "product_json",
+          "match_terms": [
+            "ryzen5",
+            "7600"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "100-100001015BOX",
+          "product_name": "CPU AMD Ryzen 5 7600 3.8GHz 6 cores 12 threads 38MB 100-100001015BOX",
+          "verified_at": "2026-10-16T05:48:26.041902+00:00",
+          "product_id": 29246708
+        }
+      ]
+    },
+    "CPU-AMD-7800X3D": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/cpu-amd-ryzen-7-7800x3d-4-2ghz-8-cores-16-threads-104mb-100-100000910wof",
+          "format": "product_json",
+          "match_terms": [
+            "ryzen7",
+            "7800x3d"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "100-100000910WOF",
+          "product_name": "CPU AMD Ryzen 7 7800X3D 4.2GHz 8 cores 16 threads 104MB 100-100000910WOF",
+          "verified_at": "2026-10-16T05:48:16.063211+00:00",
+          "product_id": 30375160
+        }
+      ]
+    },
+    "MB-MSI-B760M-E-D4": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/mainboard-pc-msi-pro-b760m-e-ddr4",
+          "format": "product_json",
+          "match_terms": [
+            "msi",
+            "b760me",
+            "ddr4"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "PRO-B760M-E-DDR4",
+          "product_name": "Mainboard MSI PRO B760M-E DDR4",
+          "verified_at": "2026-10-16T05:48:17.206327+00:00",
+          "product_id": 49786763
+        }
+      ]
+    },
+    "MB-MSI-H610M-E-D4": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/mainboard-pc-msi-pro-h610m-e-ddr4",
+          "format": "product_json",
+          "match_terms": [
+            "msi",
+            "h610me",
+            "ddr4"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "PRO-H610M-E-DDR4",
+          "product_name": "Mainboard MSI PRO H610M-E DDR4",
+          "verified_at": "2026-10-16T05:48:18.352714+00:00",
+          "product_id": 29011590
+        }
+      ]
+    },
+    "MB-ASR-B760M-PRO-RS-D5": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/mainboard-pc-asrock-b760m-pro-rs",
+          "format": "product_json",
+          "match_terms": [
+            "asrock",
+            "b760m",
+            "pro rs"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "B760M-PRO-RS",
+          "product_name": "Mainboard PC ASRock B760M Pro RS",
+          "verified_at": "2026-10-16T05:48:19.429095+00:00",
+          "product_id": 31065414
+        }
+      ]
+    },
+    "MB-MSI-B650M-GAMING-PLUS": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/mainboard-pc-msi-b650m-gaming-plus-wifi-ddr5",
+          "format": "product_json",
+          "match_terms": [
+            "msi",
+            "b650m",
+            "gamingplus",
+            "wifi"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "B650M-GAMING-PLUS-WIFI",
+          "product_name": "Mainboard MSI B650M GAMING PLUS WIFI DDR5",
+          "verified_at": "2026-10-16T05:48:26.976561+00:00",
+          "product_id": 35514753
+        }
+      ]
+    },
+    "MB-GIGA-B550M-AORUS-ELITE": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/mainboard-pc-gigabyte-b550m-aorus-elite",
+          "format": "product_json",
+          "match_terms": [
+            "gigabyte",
+            "b550m",
+            "aoruselite"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "B550M-AORUS-ELITE",
+          "product_name": "Mainboard Gigabyte B550M AORUS ELITE DDR4",
+          "verified_at": "2026-10-16T05:48:28.267001+00:00",
+          "product_id": 31688747
+        }
+      ]
+    },
+    "RAM-COR-32G-D4-3200": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/ram-pc-corsair-vengeance-lpx-32gb-3200mhz-ddr4-2x16gb-cmk32gx4m2e3200c16",
+          "format": "product_json",
+          "match_terms": [
+            "corsair",
+            "vengeancelpx",
+            "32gb",
+            "3200",
+            "ddr4",
+            "2x16gb"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "CMK32GX4M2E3200C16",
+          "product_name": "Ram PC Corsair Vengeance LPX 32GB 3200MHz DDR4 (2x16GB) CMK32GX4M2E3200C16",
+          "verified_at": "2026-10-16T05:48:29.286459+00:00",
+          "product_id": 18987623
+        }
+      ]
+    },
+    "RAM-KNG-32G-D5-5600": {
+      "candidates": [
+        {
+          "name": "TinHocNgoiSao",
+          "url": "https://tinhocngoisao.com/products/ram-kingston-fury-beast-32gb-2x16gb-ddr5-5600mhz-kf556c40bbk2-32wp",
+          "format": "product_json",
+          "match_terms": [
+            "kingston",
+            "32gb",
+            "ddr5",
+            "5600"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "R5.32G.5600.KT.C40BBK2-32WP",
+          "product_name": "RAM PC Kingston Fury Beast 32GB DDR5 | (2x16GB), 5600MHz, Intel/AMD KF556C40BBK2-32WP",
+          "verified_at": "2026-11-20T11:53:07.882659+00:00"
+        }
+      ]
+    },
+    "VGA-MSI-3060-12G": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/vga-msi-geforce-rtx-3060-ventus-2x-12gb-oc-gddr6",
+          "format": "product_json",
+          "match_terms": [
+            "msi",
+            "rtx3060",
+            "ventus2x",
+            "12gb",
+            "oc"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "RTX-3060-VENTUS-2X-12G-OC",
+          "product_name": "VGA MSI GeForce RTX 3060 VENTUS 2X 12GB OC GDDR6",
+          "verified_at": "2026-10-16T05:48:31.468386+00:00",
+          "product_id": 25061841
+        }
+      ]
+    },
+    "PSU-MSI-A650BN": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/nguon-may-tinh-msi-mag-a650bn-650w-80-plus-bronze-mag-a650bn",
+          "format": "product_json",
+          "match_terms": [
+            "msi",
+            "a650bn",
+            "650w"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "MAG-A650BN",
+          "product_name": "Nguồn máy tính MSI MAG A650BN 650W 80 Plus Bronze MAG-A650BN",
+          "verified_at": "2026-10-16T05:48:38.261047+00:00",
+          "product_id": 26383485
+        }
+      ]
+    },
+    "PSU-XIG-500W": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/nguon-may-tinh-xigmatek-x-power-iii-x-550-500w-85-efficiency-en45983",
+          "format": "product_json",
+          "match_terms": [
+            "xigmatek",
+            "xpoweriii",
+            "500w"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "EN45983",
+          "product_name": "Nguồn máy tính XIGMATEK X-POWER III X-550 500W 85% Efficiency EN45983",
+          "verified_at": "2026-10-16T05:48:39.342361+00:00",
+          "product_id": 32382807
+        }
+      ]
+    },
+    "PSU-COR-RM750E": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/nguon-may-tinh-corsair-rm750e-pcie5-750w-80-plus-gold-cp-9020262-na",
+          "format": "product_json",
+          "match_terms": [
+            "corsair",
+            "rm750e",
+            "750w"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "CP-9020262-NA",
+          "product_name": "Nguồn máy tính Corsair RM750e PCIE5 750W 80 Plus Gold CP-9020262-NA",
+          "verified_at": "2026-10-16T05:48:40.601156+00:00",
+          "product_id": 30647654
+        }
+      ]
+    },
+    "CASE-XIG-GAMING-X": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/case-may-tinh-xigmatek-gaming-x-3fx-en46188",
+          "format": "product_json",
+          "match_terms": [
+            "xigmatek",
+            "gamingx",
+            "3fx"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "EN46188",
+          "product_name": "Case máy tính XIGMATEK Gaming X 3FX EN46188",
+          "verified_at": "2026-10-16T05:48:41.609176+00:00",
+          "product_id": 23396594
+        }
+      ]
+    },
+    "SSD-SS-980PRO-1TB": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/ssd-samsung-980-pro-pcie-gen-4-0-x4-nvme-v-nand-m-2-2280-1tb-mz-v8p1t0bw",
+          "format": "product_json",
+          "match_terms": [
+            "samsung",
+            "980pro",
+            "1tb"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "MZ-V8P1T0BW",
+          "product_name": "SSD Samsung 980 Pro 1TB PCIe Gen 4.0 x4 NVMe V-NAND M.2 2280 MZ-V8P1T0BW",
+          "price_available": false,
+          "verified_at": "2026-10-16T05:59:46.290752+00:00",
+          "product_id": 32115154
+        },
+        {
+          "name": "HACOM",
+          "url": "https://hacom.vn/o-cung-ssd-samsung-980-pro-1tb-m.2-2280-pcie-gen4-x4",
+          "format": "jsonld",
+          "match_terms": [
+            "samsung",
+            "980pro",
+            "1tb",
+            "mzv8p1t0bw"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "HDSA0167",
+          "product_name": "Ổ Cứng SSD Samsung 980 Pro 1TB – M.2 2280 PCIe Gen4 x4 (Đọc 7000MB/s - Ghi 5000MB/s) - (MZ-V8P1T0BW)",
+          "verified_at": "2026-10-16T05:51:51.101207+00:00"
+        }
+      ]
+    },
+    "RAM-KNG-16G-D4-3200": {
+      "candidates": [
+        {
+          "name": "HACOM",
+          "url": "https://hacom.vn/ram-kingston-fury-beast-16gb-ddr4-3200mhz-kf432c16bbk2-16",
+          "format": "jsonld",
+          "match_terms": [
+            "kingston",
+            "furybeast",
+            "2x8gb",
+            "ddr4",
+            "3200"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "RAKT0295",
+          "product_name": "RAM Desktop Kingston Fury Beast (KF432C16BBK2/16) 16GB (2x8GB) DDR4 3200Mhz",
+          "verified_at": "2026-10-16T05:48:44.219359+00:00"
+        }
+      ]
+    },
+    "CASE-MIK-LV07-BK": {
+      "candidates": [
+        {
+          "name": "HACOM",
+          "url": "https://hacom.vn/vo-case-mik-lv07-black-mid-tower-den",
+          "format": "jsonld",
+          "match_terms": [
+            "mik",
+            "lv07",
+            "black"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "CSMK0001",
+          "product_name": "Vỏ Case MIK LV07 – BLACK (Mid Tower/ Màu Đen)",
+          "verified_at": "2026-10-16T05:48:45.847146+00:00"
+        }
+      ]
+    },
+    "COOL-TR-AX120-SE": {
+      "candidates": [
+        {
+          "name": "HACOM",
+          "url": "https://hacom.vn/tan-nhiet-khi-thermalright-assassin-x-120-refined-se-argb",
+          "format": "jsonld",
+          "match_terms": [
+            "thermalright",
+            "assassinx120",
+            "refinedse",
+            "argb"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "FAND0392",
+          "product_name": "Tản nhiệt khí Thermalright Assassin X 120 REFINED SE ARGB",
+          "verified_at": "2026-10-16T05:48:47.360678+00:00"
+        }
+      ]
+    },
+    "COOL-TR-AQUA-240": {
+      "candidates": [
+        {
+          "name": "HACOM",
+          "url": "https://hacom.vn/tan-nhiet-aio-thermalright-aqua-elite-240-argb-v3-black",
+          "format": "jsonld",
+          "match_terms": [
+            "thermalright",
+            "aquaelite240",
+            "argb",
+            "v3"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "FAND0395",
+          "product_name": "Tản nhiệt AIO Thermalright Aqua Elite 240 ARGB V3 Black",
+          "verified_at": "2026-10-16T05:48:49.006899+00:00"
+        }
+      ]
+    },
+    "VGA-ASUS-RX6600-8G": {
+      "candidates": [
+        {
+          "name": "GEARVN",
+          "url": "https://gearvn.com/products/asus-dual-radeon-rx-6600-8gb",
+          "format": "jsonld",
+          "match_terms": [
+            "asus",
+            "dual",
+            "rx6600",
+            "8g"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "VGA-ASU-AMD-RADE-RX6600-DUAL-8G",
+          "product_name": "Card Màn Hình Asus Radeon RX 6600 Dual 8G (DUAL-RX6600-8G)",
+          "verified_at": "2026-10-16T05:52:04.669266+00:00"
+        }
+      ]
+    },
+    "VGA-GIGA-4060-8G": {
+      "candidates": [
+        {
+          "name": "HACOM",
+          "url": "https://hacom.vn/card-man-hinh-gigabyte-rtx-4060-windforce-oc-8gd",
+          "format": "jsonld",
+          "match_terms": [
+            "gigabyte",
+            "rtx4060",
+            "windforce",
+            "oc8g"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "VGGI0638",
+          "product_name": "Card màn hình Gigabyte RTX 4060 WINDFORCE OC-8GD",
+          "verified_at": "2026-10-16T05:48:52.603431+00:00"
+        }
+      ]
+    },
+    "VGA-ASUS-4070S-12G": {
+      "candidates": [
+        {
+          "name": "NguyenCongPC",
+          "url": "https://nguyencongpc.vn/card-man-hinh-asus-tuf-gaming-geforce-rtx-4070-super-12gb-gddr6x",
+          "format": "jsonld",
+          "match_terms": [
+            "asus",
+            "tuf",
+            "rtx4070super",
+            "12gb"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "NguyenCong",
+          "product_name": "Card Màn Hình ASUS TUF Gaming GeForce RTX 4070 SUPER 12GB GDDR6X",
+          "price_available": false,
+          "verified_at": "2026-10-16T05:59:50.884767+00:00",
+          "product_id": "1830"
+        }
+      ],
+      "note": "Nguon dung model non-OC tai NguyenCongPC hien de Lien he, chua co gia hop le. Giu gia kho cho den khi nguon niem yet lai."
+    },
+    "SSD-KNG-NV2-500G": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/ssd-kingston-nv2-m-2-pcie-gen4-x4-nvme-500gb-snv2s-500g",
+          "format": "product_json",
+          "match_terms": [
+            "kingston",
+            "nv2",
+            "500gb",
+            "snv2s500g"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "SNV2S/500G",
+          "product_name": "SSD Kingston NV2 500GB M.2 PCIe Gen4 x4 NVMe SNV2S/500G",
+          "price_available": true,
+          "verified_at": "2026-10-16T06:35:07.088484+00:00",
+          "product_id": 32121036
+        }
+      ],
+      "note": "Da sua dung luong thanh NV2 500GB (SNV2S/500G) theo xac nhan cua chu du an."
+    },
+    "CPU-AMD-100-000000743BOX": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/cpu-amd-ryzen-7-5700-up-to-4-6ghz-8-cores-16-threads-16mb-100-000000743box",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "100-000000743BOX",
+          "product_name": "CPU AMD Ryzen 7 5700 Up to 4.6GHz 8 cores 16 threads 16MB 100-000000743BOX",
+          "product_id": 34369550,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:29.356828+00:00"
+        }
+      ]
+    },
+    "CPU-AMD-100-100000457BOX": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/cpu-amd-ryzen-5-5500-3-6ghz-6-cores-12-threads-19mb-100-100000457box",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "100-100000457BOX",
+          "product_name": "CPU AMD Ryzen 5 5500 3.6GHz 6 cores 12 threads 19MB 100-100000457BOX",
+          "product_id": 25440341,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:29.376894+00:00"
+        }
+      ]
+    },
+    "CPU-AMD-100-100000590BOX": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/cpu-amd-ryzen-9-7900-3-7ghz-12-cores-24-threads-76mb-100-100000590box",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "100-100000590BOX",
+          "product_name": "CPU AMD Ryzen 9 7900 3.7GHz 12 cores 24 threads 76MB 100-100000590BOX",
+          "product_id": 29243874,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:29.362971+00:00"
+        }
+      ]
+    },
+    "CPU-AMD-100-100000592BOX": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/cpu-amd-ryzen-7-7700-3-8ghz-8-cores-16-threads-40mb-100-100000592box",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "100-100000592BOX",
+          "product_name": "CPU AMD Ryzen 7 7700 3.8GHz 8 cores 16 threads 40MB 100-100000592BOX",
+          "product_id": 29244429,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:29.357890+00:00"
+        }
+      ]
+    },
+    "CPU-AMD-100-100000909WOF": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/cpu-amd-ryzen-9-7900x3d-up-to-5-6ghz-12-cores-24-threads-140mb-100-100000909wof",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "100-100000909WOF",
+          "product_name": "CPU AMD Ryzen 9 7900X3D Up to 5.6GHz 12 cores 24 threads 140MB 100-100000909WOF",
+          "product_id": 29785725,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:30.541497+00:00"
+        }
+      ]
+    },
+    "CPU-AMD-100-100000926WOF": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/cpu-amd-ryzen-7-5700x-3-4ghz-8-cores-16-threads-36mb-100-100000926wof",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "100-100000926WOF",
+          "product_name": "CPU AMD Ryzen 7 5700X 3.4GHz 8 cores 16 threads 36MB 100-100000926WOF",
+          "product_id": 25441855,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:30.536807+00:00"
+        }
+      ]
+    },
+    "CPU-AMD-100-100001503WOF": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/cpu-amd-ryzen-7-5700x3d-up-to-4-1ghz-8-cores-16-threads-96mb-100-100001503wof",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "100-100001503WOF",
+          "product_name": "CPU AMD Ryzen 7 5700X3D Up to 4.1GHz 8 cores 16 threads 96MB 100-100001503WOF",
+          "product_id": 34370031,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:30.535770+00:00"
+        }
+      ]
+    },
+    "CPU-INTEL-I3-13100": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/cpu-intel-core-i3-13100-up-to-4-5ghz-4-cores-8-threads-12mb",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "i3-13100",
+          "product_name": "CPU Intel Core i3-13100 Up to 4.5GHz 4 cores 8 threads 12MB",
+          "product_id": 29225010,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:30.540522+00:00"
+        }
+      ]
+    },
+    "CPU-INTEL-I3-13100F": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/cpu-intel-core-i3-13100f-up-to-4-5ghz-4-cores-8-threads-12mb",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "i3-13100F",
+          "product_name": "CPU Intel Core i3-13100F Up to 4.5GHz 4 cores 8 threads 12MB",
+          "product_id": 29225193,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:31.722558+00:00"
+        }
+      ]
+    },
+    "CPU-INTEL-I5-13600KF": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/cpu-intel-core-i5-13600kf-up-to-5-1ghz-14-cores-20-threads-24mb",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "i5-13600KF",
+          "product_name": "CPU Intel Core i5-13600KF Up to 5.1GHz 14 cores 20 threads 24MB",
+          "product_id": 29947309,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:31.718910+00:00"
+        }
+      ]
+    },
+    "CPU-INTEL-I7-13700": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/cpu-intel-core-i7-13700-up-to-5-2ghz-16-cores-24-threads-30mb",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "i7-13700",
+          "product_name": "CPU Intel Core i7-13700 Up to 5.2GHz 16 cores 24 threads 30MB",
+          "product_id": 29947822,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:31.715612+00:00"
+        }
+      ]
+    },
+    "CPU-INTEL-I7-13700F": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/cpu-intel-core-i7-13700f-up-to-5-2ghz-16-cores-24-threads-30mb",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "i7-13700F",
+          "product_name": "CPU Intel Core i7-13700F Up to 5.2GHz 16 cores 24 threads 30MB",
+          "product_id": 29948240,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:31.707878+00:00"
+        }
+      ]
+    },
+    "CPU-INTEL-I9-14900": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/cpu-intel-core-i9-14900-up-to-5-8ghz-24-cores-32-threads-36mb",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "i9-14900",
+          "product_name": "CPU Intel Core i9-14900 Up to 5.8GHz 24 cores 32 threads 36MB",
+          "product_id": 36954170,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:32.874997+00:00"
+        }
+      ]
+    },
+    "CPU-INTEL-I9-14900F": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/cpu-intel-core-i9-14900f",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "i9-14900F",
+          "product_name": "CPU Intel Core i9-14900F Up to 5.8GHz 24 cores 32 threads 36MB",
+          "product_id": 36492604,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:32.889657+00:00"
+        }
+      ]
+    },
+    "MB-ASROCK-B650M-HDV-M-2": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/mainboard-pc-asrock-b650m-hdv-m-2",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "B650M-HDV/M.2",
+          "product_name": "Mainboard ASRock B650M HDV/M.2 DDR5",
+          "product_id": 35608236,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:32.876903+00:00"
+        }
+      ]
+    },
+    "MB-ASROCK-B760M-PRO-RS-WIFI": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/mainboard-pc-asrock-b760m-pro-rs-wifi",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "B760M-PRO-RS-WIFI",
+          "product_name": "Mainboard ASRock B760M Pro RS WIFI DDR5",
+          "product_id": 34718459,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:32.887899+00:00"
+        }
+      ]
+    },
+    "MB-ASROCK-B760M-PRO-RS-WIFI-WHITE": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/mainboard-pc-asrock-b760m-pro-rs-wifi-white",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "B760M-PRO-RS-WIFI-WHITE",
+          "product_name": "Mainboard PC ASRock B760M Pro RS WIFI White",
+          "product_id": 38248925,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:34.126060+00:00"
+        }
+      ]
+    },
+    "MB-ASROCK-B860M-STEEL-LEGEND-WIFI": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/mainboard-asrock-b860m-steel-legend-wifi-ddr5",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "B860M-Steel-Legend-Wifi",
+          "product_name": "Mainboard ASRock B860M Steel Legend WiFi DDR5",
+          "product_id": 57335891,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:34.108455+00:00"
+        }
+      ]
+    },
+    "MB-ASUS-PRIME-B550M-A-WIFI-II": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/mainboard-asus-prime-b550m-a-wifi-ii-ddr4",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "PRIME-B550M-A-WIFI-II",
+          "product_name": "Mainboard ASUS PRIME B550M-A WIFI II DDR4",
+          "product_id": 94164415,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:34.111445+00:00"
+        }
+      ]
+    },
+    "MB-ASUS-PRIME-B860M-K-CSM": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/mainboard-pc-asus-prime-b860m-k-csm",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "PRIME-B860M-K-CSM",
+          "product_name": "Mainboard PC ASUS PRIME B860M-K-CSM",
+          "product_id": 42119151,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:34.092561+00:00"
+        }
+      ]
+    },
+    "MB-ASUS-TUF-GAMING-B550M-PLUS-WIFI-II": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/mainboard-asus-tuf-gaming-b550m-plus-wifi-ii-ddr4",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "TUF-GAMING-B550M-PLUS-WIFI-II",
+          "product_name": "Mainboard ASUS TUF GAMING B550M-PLUS WIFI II DDR4",
+          "product_id": 54365924,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:35.331782+00:00"
+        }
+      ]
+    },
+    "MB-ASUS-TUF-GAMING-B850M-PLUS-WIFI": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/mainboard-pc-asus-tuf-gaming-b850m-plus-wifi",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "TUF-GAMING-B850M-PLUS-WIFI",
+          "product_name": "Mainboard PC ASUS TUF GAMING B850M-PLUS WIFI",
+          "product_id": 43933090,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:35.327324+00:00"
+        }
+      ]
+    },
+    "MB-GIGABYTE-B650M-AORUS-ELITE-AX": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/mainboard-gigabyte-b650m-aorus-elite-ax-ddr5",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "B650M-AORUS-ELITE-AX",
+          "product_name": "Mainboard Gigabyte B650M AORUS ELITE AX WIFI DDR5",
+          "product_id": 62997135,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:35.342264+00:00"
+        }
+      ]
+    },
+    "MB-GIGABYTE-B650M-AORUS-ELITE-AX-ICE": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/mainboard-gigabyte-b650m-aorus-elite-ax-ice-ddr5",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "B650M-AORUS-ELITE-AX-ICE",
+          "product_name": "Mainboard Gigabyte B650M AORUS ELITE AX ICE WIFI DDR5",
+          "product_id": 65635382,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:35.341310+00:00"
+        }
+      ]
+    },
+    "MB-GIGABYTE-B760M-G-WIFI-PLUS": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/mainboard-pc-gigabyte-b760m-gaming-wifi-plus",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "B760M-G-WIFI-PLUS",
+          "product_name": "Mainboard PC Gigabyte B760M GAMING WIFI PLUS",
+          "product_id": 35909672,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:40.426195+00:00"
+        }
+      ]
+    },
+    "MB-GIGABYTE-B760M-G-WIFI-PLUS-DDR4": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/mainboard-pc-gigabyte-b760m-gaming-wifi-plus-ddr4",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "B760M-G-WIFI-PLUS-DDR4",
+          "product_name": "Mainboard Gigabyte B760M GAMING WIFI PLUS DDR4",
+          "product_id": 35910742,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:40.417060+00:00"
+        }
+      ]
+    },
+    "MB-MSI-B860M-GAMING-WIFI": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/mainboard-msi-b860m-gaming-wifi-ddr5",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "B860M-GAMING-WIFI",
+          "product_name": "Mainboard MSI B860M GAMING WIFI DDR5",
+          "product_id": 63013429,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:40.415987+00:00"
+        }
+      ]
+    },
+    "MB-MSI-MAG-B850M-MORTAR-WIFI": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/mainboard-msi-b850m-mortar-wifi-ddr5",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "MAG-B850M-MORTAR-WIFI",
+          "product_name": "Mainboard MSI B850M MORTAR WIFI DDR5",
+          "product_id": 60064926,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:40.423379+00:00"
+        }
+      ]
+    },
+    "MB-MSI-PRO-B760M-B-DDR4": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/mainboard-msi-b760m-b-ddr4-2",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "PRO-B760M-B-DDR4",
+          "product_name": "Mainboard MSI PRO B760M-B DDR4",
+          "product_id": 72558077,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:41.683230+00:00"
+        }
+      ]
+    },
+    "MB-MSI-PRO-B840M-P-WIFI6E": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/mainboard-msi-pro-b840m-p-wifi6e-ddr5",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "PRO-B840M-P-WIFI6E",
+          "product_name": "Mainboard MSI PRO B840M-P WIFI6E DDR5",
+          "product_id": 61781593,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:41.680786+00:00"
+        }
+      ]
+    },
+    "RAM-ADATA-AX4U300038G16-DR80": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/ram-pc-adata-xpg-spectrix-d80-ddr4-rgb-kit-16gb-2x8gb-bus-3000mhz-tan-nhiet-nuoc",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "AX4U300038G16-DR80",
+          "product_name": "Ram PC Adata XPG Spectrix D80 RGB 16GB 3000Mhz DDR4 (2x8GB) AX4U300038G16-DR80 (Tản nhiệt nước)",
+          "product_id": 12489195,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:41.684667+00:00"
+        }
+      ]
+    },
+    "RAM-ADATA-AX4U320016G16A-SBKD35": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/ram-pc-adata-xpg-gammix-d35-16gb-3200mhz-ddr4-1x16gb-ax4u320016g16a-sbkd",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "AX4U320016G16A-SBKD35",
+          "product_name": "RAM PC ADATA XPG GAMMIX D35 16GB 3200MHz DDR4 (1x16GB) AX4U320016G16A-SBKD",
+          "product_id": 82788882,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:41.674844+00:00"
+        }
+      ]
+    },
+    "RAM-ADATA-AX5U6000C4816G-SLABBK": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/ram-pc-adata-xpg-lancer-blade-16gb-6000mhz-ddr5-1x16gb-ax5u6000c4816g-slabbk",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "AX5U6000C4816G-SLABBK",
+          "product_name": "RAM PC ADATA XPG Lancer Blade 16GB 6000MHz DDR5 (1x16GB) AX5U6000C4816G-SLABBK",
+          "product_id": 82939952,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:43.093691+00:00"
+        }
+      ]
+    },
+    "RAM-AIRUNNER-RN43216G5U0M180B": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/ram-pc-airunner-memrunner-16gb-3200mhz-ddr4-1x16gb-rn43216g5u0m180b",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "RN43216G5U0M180B",
+          "product_name": "RAM PC AIRUNNER MEMRUNNER 16GB 3200MHz DDR4 (1x16GB) RN43216G5U0M180B",
+          "product_id": 70916441,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:43.087504+00:00"
+        }
+      ]
+    },
+    "RAM-AIRUNNER-RN43216G5U2J221B": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/ram-pc-airunner-memrunner-16gb-3200mhz-ddr4-1x16gb-rn43216g5u2j221b",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "RN43216G5U2J221B",
+          "product_name": "RAM PC AIRUNNER MEMRUNNER 16GB 3200MHz DDR4 (1x16GB) For Intel RN43216G5U2J221B",
+          "product_id": 74933006,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:43.084842+00:00"
+        }
+      ]
+    },
+    "RAM-AIRUNNER-RN56016G8U1P381B": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/ram-pc-airunner-memrunner-16gb-6000mhz-ddr5-1x16gb-rn56016g8u1p381b",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "RN56016G8U1P381B",
+          "product_name": "RAM PC AIRUNNER MEMRUNNER 16GB 6000MHz DDR5 (1x16GB) RN56016G8U1P381B",
+          "product_id": 70350650,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:43.095201+00:00"
+        }
+      ]
+    },
+    "RAM-ANTEC-AM4U32168G11-7DKR": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/ram-pc-antec-katana-7-series-rgb-black-16gb-3200mhz-ddr4-2x8gb-am4u32168g11-7dkr",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "AM4U32168G11-7DKR",
+          "product_name": "Ram PC Antec KATANA 7 Series RGB Black 16GB 3200Mhz DDR4 (2x8GB) AM4U32168G11-7DKR",
+          "product_id": 18056855,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:44.681890+00:00"
+        }
+      ]
+    },
+    "RAM-CORSAIR-CMG32GX5M2E6000Z36": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/ram-pc-corsair-vengeance-rgb-rs-32gb-6000mhz-ddr5-2x16gb-cmg32gx5m2e6000z36",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "CMG32GX5M2E6000Z36",
+          "product_name": "RAM PC Corsair Vengeance RGB RS 32GB 6000MHz DDR5 (2x16GB) CMG32GX5M2E6000Z36",
+          "product_id": 83608813,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:44.688976+00:00"
+        }
+      ]
+    },
+    "RAM-G-SKILL-F4-3600C18S-16GTZR": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/ram-pc-g-skill-trident-z-rgb-16gb-3600mhz-ddr4-16gbx1-f4-3600c18s-16gtzr",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "F4-3600C18S-16GTZR",
+          "product_name": "RAM PC G.SKILL Trident Z RGB 16GB 3600MHz DDR4 (16GBx1) F4-3600C18S-16GTZR",
+          "product_id": 88508546,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:44.693919+00:00"
+        }
+      ]
+    },
+    "RAM-KINGBANK-KINGBANK-KJIB": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/ram-pc-kingbank-kjib-16gb-3200mhz-ddr4-1x16gb-for-intel",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "KINGBANK-KJIB",
+          "product_name": "RAM PC KINGBANK KJIB 16GB 3200MHz DDR4 (1x16GB) For Intel",
+          "product_id": 72425298,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:44.684253+00:00"
+        }
+      ]
+    },
+    "RAM-KINGSTON-KF432C16BB1-16WP": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/ram-pc-kingston-fury-beast-black-16gb-3200mhz-ddr4-kf432c16bb1-16wp",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "KF432C16BB1/16WP",
+          "product_name": "Ram PC Kingston Fury Beast Black 16GB 3200MHz DDR4 KF432C16BB1/16WP",
+          "product_id": 57675694,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:52.036182+00:00"
+        }
+      ]
+    },
+    "RAM-LEXAR-LD4BU008G-R3600GDLA": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/ram-pc-lexar-ares-rgb-black-16gb-3600mhz-ddr4-2x8gb",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "LD4BU008G-R3600GDLA",
+          "product_name": "Ram PC Lexar ARES RGB Black 16GB 3600MHz DDR4 (2x8GB) LD4BU008G-R3600GDLA",
+          "product_id": 36434003,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:52.013948+00:00"
+        }
+      ]
+    },
+    "RAM-LEXAR-LD4BU016G-R3600GDLA": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/ram-pc-lexar-ares-rgb-32gb-3600mhz-ddr4-2x16gb-ld4bu016g-r3600gdla",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "LD4BU016G-R3600GDLA",
+          "product_name": "Ram PC Lexar ARES RGB 32GB 3600MHz DDR4 (2x16GB) LD4BU016G-R3600GDLA",
+          "product_id": 35414938,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:52.025723+00:00"
+        }
+      ]
+    },
+    "RAM-PATRIOT-PSP48G3200H1": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/ram-pc-patriot-signature-premium-8gb-3200mhz-ddr4-1x8gb-psp48g3200h1",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "PSP48G3200H1",
+          "product_name": "RAM PC Patriot Signature Premium 8GB 3200MHz DDR4 (1x8GB) PSP48G3200H1",
+          "product_id": 82442435,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:52.018554+00:00"
+        }
+      ]
+    },
+    "RAM-SAMSUNG-M378A2K43EB1-CWED0": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/ram-pc-samsung-16gb-3200mhz-ddr4-m378a2k43eb1-cwed0",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "M378A2K43EB1-CWED0",
+          "product_name": "Ram PC Samsung 16GB 3200MHz DDR4 M378A2K43EB1-CWED0",
+          "product_id": 34196652,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:53.619076+00:00"
+        }
+      ]
+    },
+    "RAM-TEAMGROUP-FF3D516G6000HC38J01": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/ram-pc-teamgroup-delta-black-rgb-16gb-6000mhz-ddr5-1x16gb-ff3d516g6000hc38j01",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "FF3D516G6000HC38J01",
+          "product_name": "RAM PC TeamGroup Delta Black RGB 16GB 6000MHz DDR5 (1x16GB) FF3D516G6000HC38J01",
+          "product_id": 92589495,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:53.620095+00:00"
+        }
+      ]
+    },
+    "VGA-ASROCK-RX7600XT-CL-16GO": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/vga-asrock-radeon-rx-7600-xt-challenger-16gb-oc-gddr6-rx7600xt-cl-16go",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "RX7600XT-CL-16GO",
+          "product_name": "VGA ASRock Radeon RX 7600 XT Challenger 16GB OC GDDR6 RX7600XT-CL-16GO",
+          "product_id": 36134415,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:53.605935+00:00"
+        }
+      ]
+    },
+    "VGA-ASROCK-RX7700XT-SL-12GO": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/vga-asrock-radeon-rx-7700-xt-steel-legend-12g-oc-gddr6-rx7700xt-sl-12go",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "RX7700XT-SL-12GO",
+          "product_name": "VGA ASRock Radeon RX 7700 XT Steel Legend 12G OC GDDR6 RX7700XT-SL-12GO",
+          "product_id": 32954436,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:53.617873+00:00"
+        }
+      ]
+    },
+    "VGA-ASUS-T1-RTX5060TI-O8G-GAMING": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/vga-asus-t1-geforce-rtx-5060-ti-8gb-gddr7-oc-edition",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "T1-RTX5060TI-O8G-GAMING",
+          "product_name": "VGA ASUS T1 GeForce RTX 5060 Ti 8GB GDDR7 OC Edition",
+          "product_id": 89603444,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:54.854405+00:00"
+        }
+      ]
+    },
+    "VGA-ASUS-T1-RTX5070-O12G-GAMING": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/vga-asus-t1-geforce-rtx-5070-12gb-gddr7-oc-edition",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "T1-RTX5070-O12G-GAMING",
+          "product_name": "VGA ASUS T1 GeForce RTX 5070 12GB GDDR7 OC Edition",
+          "product_id": 89604624,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:54.851128+00:00"
+        }
+      ]
+    },
+    "VGA-COLORFUL-RTX-5060-ULTRA-W-DUO-OC-8GB-V": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/vga-colorful-igame-geforce-rtx-5060-ultra-w-duo-oc-8gb-v-gddr7",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "RTX-5060-Ultra-W-DUO-OC-8GB-V",
+          "product_name": "VGA Colorful iGame GeForce RTX 5060 Ultra W DUO OC 8GB-V GDDR7",
+          "product_id": 50254046,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:54.838605+00:00"
+        }
+      ]
+    },
+    "VGA-COLORFUL-RTX5060-ULTRA-W-OC-8GB": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/vga-colorful-igame-geforce-rtx-5060-ultra-w-oc-8gb-v-gddr7",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "RTX5060-ULTRA-W-OC-8GB",
+          "product_name": "VGA Colorful iGame GeForce RTX 5060 Ultra W OC 8GB-V GDDR7",
+          "product_id": 84710771,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:54.863331+00:00"
+        }
+      ]
+    },
+    "VGA-GIGABYTE-GV-N5060WF2OC-8GD": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/vga-gigabyte-geforce-rtx-5060-winforce-oc-8gb-gddr7",
+          "format": "product_json",
+          "match_terms": [
+            "gigabyte",
+            "rtx5060",
+            "8gb"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "GV-N5060WF2OC-8GD",
+          "product_name": "VGA Gigabyte GeForce RTX 5060 WINDFORCE OC 8GB GDDR7",
+          "verified_at": "2026-11-20T11:53:07.882659+00:00"
+        }
+      ]
+    },
+    "VGA-MSI-G5060-8V2CV1": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/vga-msi-geforce-rtx-5060-ventus-2x-oc-v1-8gb-gddr7",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "G5060-8V2CV1",
+          "product_name": "VGA MSI GeForce RTX 5060 VENTUS 2X OC V1 8GB GDDR7",
+          "product_id": 90588130,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:56.438742+00:00"
+        }
+      ]
+    },
+    "VGA-MSI-G507T-16FEC": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/vga-msi-geforce-rtx-5070-ti-16g-frieren-edition-oc-16gb-gddr7",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "G507T-16FEC",
+          "product_name": "VGA MSI GeForce RTX 5070 Ti 16G FRIEREN EDITION OC 16GB GDDR7",
+          "product_id": 76936407,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:56.444477+00:00"
+        }
+      ]
+    },
+    "VGA-PALIT-NE64060019P1-1070L": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/vga-pelit-geforce-rtx-4060-8gb-gddr6-infinity-2-ne64060019p1-1070l",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "NE64060019P1-1070L",
+          "product_name": "VGA Palit GeForce RTX 4060 8GB GDDR6 Infinity 2 NE64060019P1-1070L",
+          "product_id": 37296252,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:56.441050+00:00"
+        }
+      ]
+    },
+    "VGA-POWERCOLOR-AXRX-6500XT-4GBD6-DH-OC": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/vga-powercolor-radeon-fighter-rx-6500-xt-4gb-gddr6-axrx-6500xt-4gbd6-dh-oc",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "AXRX-6500XT-4GBD6-DH/OC",
+          "product_name": "VGA PowerColor Radeon Fighter RX 6500 XT 4GB GDDR6 AXRX-6500XT-4GBD6-DH/OC",
+          "product_id": 36269806,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:00:58.225521+00:00"
+        }
+      ]
+    },
+    "VGA-SAPPHIRE-11348-02-20G": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/vga-sapphire-pure-radeon-rx-9070-xt-gaming-oc-16gb-gddr6",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "11348-02-20G",
+          "product_name": "VGA Sapphire PURE Radeon RX 9070 XT Gaming OC 16GB GDDR6",
+          "product_id": 56977921,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:01:03.781592+00:00"
+        }
+      ]
+    },
+    "VGA-SPARKLE-SA750R-8GOC": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/vga-sparkle-intel-arc-a750-roc-oc-edition-8gb-gddr6-a750-roc-8g",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "SA750R-8GOC",
+          "product_name": "VGA SPARKLE Intel Arc A750 ROC OC Edition 8GB GDDR6",
+          "product_id": 83226977,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:01:03.779374+00:00"
+        }
+      ]
+    },
+    "VGA-MSI-G506T-8V2CP": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/vga-msi-geforce-rtx-5060-ti-ventus-2x-oc-plus-8gb-gddr7",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "G506T-8V2CP",
+          "product_name": "VGA MSI GeForce RTX 5060 Ti VENTUS 2X OC PLUS 8GB GDDR7",
+          "product_id": 74752141,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:01:03.777211+00:00"
+        }
+      ]
+    },
+    "SSD-ADATA-SLEG-860-1000GCS": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/ssd-adata-legend-860-1tb-pcie-gen4-x4-nvme-m-2-sleg-860-1000gcs",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "SLEG-860-1000GCS",
+          "product_name": "SSD ADATA Legend 860 1TB PCIe Gen4 x4 NVMe M.2 SLEG-860-1000GCS",
+          "product_id": 65075108,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:01:03.789302+00:00"
+        }
+      ]
+    },
+    "SSD-ADATA-SLEG-860-2000GCS": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/ssd-adata-legend-860-2tb-pcie-gen4-x4-nvme-m-2-sleg-860-2000gcs",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "SLEG-860-2000GCS",
+          "product_name": "SSD ADATA Legend 860 2TB PCIe Gen4 x4 NVMe M.2 SLEG-860-2000GCS",
+          "product_id": 82049378,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:01:04.988258+00:00"
+        }
+      ]
+    },
+    "SSD-BIWIN-BM100NN01TB-RGX": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/ssd-biwin-m100-1tb-2-5-inch-sata-iii-bm100nn01tb-rgx",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "BM100NN01TB-RGX",
+          "product_name": "SSD Biwin M100 1TB 2.5-Inch SATA III BM100NN01TB-RGX",
+          "product_id": 93640688,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:01:04.982053+00:00"
+        }
+      ]
+    },
+    "SSD-CRUCIAL-CT1000E100SSD8": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/ssd-crucial-e100-1tb-m-2-pcie-gen4-x4-nvme-ct1000e100ssd8",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "CT1000E100SSD8",
+          "product_name": "SSD Crucial E100 1TB M.2 PCIe Gen4 NVMe CT1000E100SSD8",
+          "product_id": 80654045,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:01:04.978000+00:00"
+        }
+      ]
+    },
+    "SSD-CRUCIAL-CT2000P510SSD8": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/ssd-crucial-p510-2tb-m-2-pcie-gen5-x4-nvme-ct2000p510ssd8",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "CT2000P510SSD8",
+          "product_name": "SSD Crucial P510 2TB M.2 PCIe Gen5 x4 NVMe CT2000P510SSD8",
+          "product_id": 70953404,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:01:04.983985+00:00"
+        }
+      ]
+    },
+    "SSD-GIGABYTE-GP-ASM2NE6200TTTD": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/ssd-gigabyte-aorus-2tb-pcie-gen4-x4-nvme-m-2-gp-asm2ne6200tttd",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "GP-ASM2NE6200TTTD",
+          "product_name": "SSD Gigabyte Aorus 2TB PCIe Gen4 x4 NVMe M.2 GP-ASM2NE6200TTTD",
+          "product_id": 21638613,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:01:06.231946+00:00"
+        }
+      ]
+    },
+    "SSD-HUADISK-HYV512X3-HXY": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/ssd-huadisk-512gb-m-2-pcie-gen3-x4-nvme-hyv512x3-hxy",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "HYV512X3(HXY)",
+          "product_name": "SSD HUADISK 512GB M.2 PCIe Gen3 x4 NVMe HYV512X3(HXY)",
+          "product_id": 94073906,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:01:06.211297+00:00"
+        }
+      ]
+    },
+    "SSD-INTEL-PVN2272": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/ssd-intel-660p-2tb-3d-nand-qlc-m-2-nvme-pcie-gen3-0-x4",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "PVN2272",
+          "product_name": "SSD Intel 660P 2TB 3D-NAND QLC M.2 NVMe PCIe Gen3.0 x4 SSDPEKNW020T8X1",
+          "product_id": 14063636,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:01:06.219317+00:00"
+        }
+      ]
+    },
+    "SSD-KINGSTON-SFYR2S-2T0": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/ssd-kingston-fury-renegade-g5-m-2-pcie-gen5-x4-nvme-2tb-sfyr2s-2t0",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "SFYR2S/2T0",
+          "product_name": "SSD Kingston FURY Renegade G5 M.2 PCIe Gen5 x4 NVMe 2TB SFYR2S/2T0",
+          "product_id": 51046719,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:01:06.231073+00:00"
+        }
+      ]
+    },
+    "SSD-KIOXIA-LSF10Z002TG8": {
+      "candidates": [
+        {
+          "name": "TinHocNgoiSao",
+          "url": "https://tinhocngoisao.com/products/o-cung-ssd-kioxia-exceria-basic-2tb-nvme-gen4-lsf10z002tg8-m-2-2280-pcie-gen4-x4-7-300-mb-s",
+          "format": "product_json",
+          "match_terms": [
+            "kioxia",
+            "2tb",
+            "lsf10z002tg8"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "SS.2T.KX.BS",
+          "product_name": "Ổ cứng SSD Kioxia Exceria Basic 2TB NVMe Gen4 (LSF10Z002TG8) | M.2 2280, PCIe Gen4 x4, 7.300 MB/s",
+          "verified_at": "2026-11-20T11:53:07.882659+00:00"
+        }
+      ]
+    },
+    "SSD-LEXAR-LNMPLYX001T-RNNNG": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/ssd-lexar-play-x-1tb-m-2-pcie-gen4-x4-nvme-lnmplyx001t-rnnng",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "LNMPLYX001T-RNNNG",
+          "product_name": "SSD Lexar Play X 1TB M.2 PCIe Gen4 x4 NVMe LNMPLYX001T-RNNNG",
+          "product_id": 79801150,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:01:07.461911+00:00"
+        }
+      ]
+    },
+    "SSD-LEXAR-LNMPLYX512G-RNNNG": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/ssd-lexar-play-x-512gb-m-2-pcie-gen4-x4-nvme-lnmplyx512g-rnnng",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "LNMPLYX512G-RNNNG",
+          "product_name": "SSD Lexar Play X 512GB M.2 PCIe Gen4 x4 NVMe LNMPLYX512G-RNNNG",
+          "product_id": 79794316,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:01:07.466665+00:00"
+        }
+      ]
+    },
+    "SSD-MSI-SPATIUM-M480P-2TB": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/ssd-msi-spatium-m480-pro-2tb-m-2-2280-pcie-gen4-x4-nvme-spatium-m480p-2tb",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "SPATIUM-M480P-2TB",
+          "product_name": "SSD MSI SPATIUM M480 Pro 2TB M.2 2280 PCIe Gen4 x4 NVMe SPATIUM-M480P-2TB",
+          "product_id": 55336896,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:01:07.468488+00:00"
+        }
+      ]
+    },
+    "SSD-SAMSUNG-MZ-V9P2T0BW-NK": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/ssd-samsung-990-pro-2tb-pcie-gen-4-0-x4-nvme-v-nand-m-2-2280-mz-v9p2t0bw-nhap-khau",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "MZ-V9P2T0BW-NK",
+          "product_name": "SSD Samsung 990 Pro 2TB PCIe Gen 4.0 x4 NVMe V-NAND M.2 2280 MZ-V9P2T0BW (Nhập Khẩu)",
+          "product_id": 88251336,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:01:08.951373+00:00"
+        }
+      ]
+    },
+    "SSD-SANDISK-SDSP81100TAN-000E0": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/ssd-sandisk-optimus-gx-pro-850x-1tb-pcie-gen4-x4-nvme-m-2-sdsp81100tan-000e0",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "SDSP81100TAN-000E0",
+          "product_name": "SSD SanDisk Optimus GX Pro 850X 1TB PCIe Gen4 x4 NVMe M.2 SDSP81100TAN-000E0",
+          "product_id": 90296389,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:01:08.965917+00:00"
+        }
+      ]
+    },
+    "SSD-WESTERN-DIGITAL-WDS200T4X0E": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/ssd-wd-black-sn7100-2tb-pcie-gen4-x4-nvme-m-2-wds200t4x0e",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "WDS200T4X0E",
+          "product_name": "SSD WD Black SN7100 2TB PCIe Gen4 x4 NVMe M.2 WDS200T4X0E",
+          "product_id": 55747928,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:01:08.967102+00:00"
+        }
+      ]
+    },
+    "PSU-ANTEC-NE850G-M": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/nguon-may-tinh-antec-neoeco-ne850g-m-850w-80-plus-gold-ne850g-m",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "NE850G-M",
+          "product_name": "Nguồn máy tính Antec NeoECO NE850G M 850W 80 Plus Gold NE850G-M",
+          "product_id": 27426600,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:01:08.958834+00:00"
+        }
+      ]
+    },
+    "PSU-ASUS-TUF-GAMING-750B": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/nguon-may-tinh-asus-tuf-gaming-750w-80-plus-bronze-tuf-gaming-750b",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "TUF-GAMING-750B",
+          "product_name": "Nguồn máy tính ASUS TUF Gaming 750W 80 Plus Bronze TUF-GAMING-750B",
+          "product_id": 33835949,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:01:10.360911+00:00"
+        }
+      ]
+    },
+    "PSU-CORSAIR-CP-9020295-NA": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/nguon-may-tinh-corsair-rm750e-atx-3-1-750w-cybenetics-gold-cp-9020295-na",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "CP-9020295-NA",
+          "product_name": "Nguồn máy tính Corsair RM750e ATX 3.1 750W Cybenetics Gold CP-9020295-NA",
+          "product_id": 50638909,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:01:10.386928+00:00"
+        }
+      ]
+    },
+    "PSU-DEEPCOOL-R-PL650D-FC0B-EU-V2": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/nguon-may-tinh-deepcool-pl650d-pcie5-650w-80-plus-bronze-r-pl650d-fc0b-eu-v2",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "R-PL650D-FC0B-EU-V2",
+          "product_name": "Nguồn máy tính Deepcool PL650D PCIE5 650W 80 Plus Bronze R-PL650D-FC0B-EU-V2",
+          "product_id": 44993591,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:01:10.349999+00:00"
+        }
+      ]
+    },
+    "PSU-FSP-SDA2-850-GEN5-WH": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/nguon-may-tinh-fsp-dagger-pro-850w-white-gen-5-80-plus-gold-sfx-full-modular",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "SDA2-850-GEN5-WH",
+          "product_name": "Nguồn máy tính FSP Dagger Pro 850W White Gen 5 80 Plus Gold SFX Full Modular",
+          "product_id": 41698925,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:01:10.368992+00:00"
+        }
+      ]
+    },
+    "PSU-GIGABYTE-GP-P750BS": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/nguon-may-tinh-gigabyte-gp-p750bs-750w-80-plus-bronze-gp-p750bs",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "GP-P750BS",
+          "product_name": "Nguồn máy tính Gigabyte GP-P750BS 750W 80 Plus Bronze GP-P750BS",
+          "product_id": 90640436,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:01:11.611938+00:00"
+        }
+      ]
+    },
+    "PSU-MSI-MAG-A750BN-PCIE5-III": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/nguon-may-tinh-msi-mag-a750bn-pcie5-iii-750w-80-plus-bronze-mag-a750bn-pcie5-iii",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "MAG-A750BN-PCIE5-III",
+          "product_name": "Nguồn máy tính MSI MAG A750BN PCIE5 III 750W 80 Plus Bronze MAG-A750BN-PCIE5-III",
+          "product_id": 62045554,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:01:11.617904+00:00"
+        }
+      ]
+    },
+    "PSU-SUPER-FLOWER-SF-850Z92SFG": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/nguon-may-tinh-superflower-zillion-sfx-850w-atx-3-1-80-plus-gold-sf-850z92sfg",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "SF-850Z92SFG",
+          "product_name": "Nguồn máy tính SuperFlower ZILLION SFX 850W ATX 3.1 80 Plus Gold SF-850Z92SFG",
+          "product_id": 62437133,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:01:11.621446+00:00"
+        }
+      ]
+    },
+    "PSU-SUPER-FLOWER-SF-850Z92SFG-WH": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/nguon-may-tinh-superflower-zillion-sfx-850w-atx-3-1-white-80-plus-gold-sf-850z92sfg-wh",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "SF-850Z92SFG(WH)",
+          "product_name": "Nguồn máy tính SuperFlower ZILLION SFX 850W ATX 3.1 White 80 Plus Gold SF-850Z92SFG(WH)",
+          "product_id": 93044007,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:01:11.613623+00:00"
+        }
+      ]
+    },
+    "PSU-XIGMATEK-EN45976": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/nguon-may-tinh-xigmatek-x-power-iii-x-500-450w",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "EN45976",
+          "product_name": "Nguồn máy tính XIGMATEK X-POWER III X-500 450W 85% Efficiency EN45976",
+          "product_id": 36238146,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:01:13.014476+00:00"
+        }
+      ]
+    },
+    "CASE-ASUS-ASUS-PRIME-AP201TG-W": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/case-may-tinh-microatx-asus-prime-ap201-tempered-glass-white",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "ASUS-Prime-AP201TG-W",
+          "product_name": "Case máy tính MicroATX Asus Prime AP201 Tempered Glass White",
+          "product_id": 30112780,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:01:12.978846+00:00"
+        }
+      ]
+    },
+    "CASE-CORSAIR-CC-9011297-WW": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/case-may-tinh-corsair-frame-4000d-rs-argb-airflow-white-cc-9011297-ww",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "CC-9011297-WW",
+          "product_name": "Case máy tính Corsair FRAME 4000D RS ARGB Airflow White CC-9011297-WW",
+          "product_id": 40815011,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:01:13.000507+00:00"
+        }
+      ]
+    },
+    "CASE-DEEPCOOL-R-CG380-BKAGM3-G": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/case-may-tinh-deepcool-cg380-3f-black-r-cg380-bkagm3-g",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "R-CG380-BKAGM3-G",
+          "product_name": "Case máy tính DeepCool CG380 3F Black R-CG380-BKAGM3-G",
+          "product_id": 88443550,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:01:13.001774+00:00"
+        }
+      ]
+    },
+    "CASE-FRACTAL-FD-C-DEFOA-04": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/case-may-tinh-fractal-define-one-light-solid",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "FD-C-DEFOA-04",
+          "product_name": "Case máy tính Fractal Define One Light Solid",
+          "product_id": 90547497,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:01:14.120183+00:00"
+        }
+      ]
+    },
+    "CASE-GAMDIAS-CAAURAGC15BLGA": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/case-may-tinh-gamdias-aura-gc15-argb-caauragc15blga",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "CAAURAGC15BLGA",
+          "product_name": "Case máy tính Gamdias AURA GC15 ARGB CAAURAGC15BLGA",
+          "product_id": 93894445,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:01:15.424168+00:00"
+        }
+      ]
+    },
+    "CASE-LIAN-LI-LAN217X-BLACK": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/case-may-tinh-lian-li-lancool-217-black",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "LAN217X-BLACK",
+          "product_name": "Case máy tính Lian Li LANCOOL 217 Black",
+          "product_id": 88999898,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:01:15.404323+00:00"
+        }
+      ]
+    },
+    "CASE-MONTECH-CAAIR903BASEWHMT": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/case-may-tinh-montech-air-903-base-white-caair903basewhmt",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "CAAIR903BASEWHMT",
+          "product_name": "Case máy tính Montech Air 903 Base White CAAIR903BASEWHMT",
+          "product_id": 74932324,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:01:15.407504+00:00"
+        }
+      ]
+    },
+    "CASE-NZXT-CC-H61FB-R1": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/case-may-tinh-nzxt-h6-flow-rgb-black-cc-h61fb-r1",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "CC-H61FB-R1",
+          "product_name": "Case máy tính NZXT H6 Flow RGB Black CC-H61FB-R1",
+          "product_id": 35839271,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:01:15.420808+00:00"
+        }
+      ]
+    },
+    "COOL-COOLER-MASTER-RR-S4NA-17PA-R1": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/tan-nhiet-khi-cooler-master-hyper-212-spectrum-v3-rr-s4na-17pa-r1",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "RR-S4NA-17PA-R1",
+          "product_name": "Tản nhiệt khí Cooler Master Hyper 212 Spectrum V3 RR-S4NA-17PA-R1",
+          "product_id": 30851474,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:01:16.705554+00:00"
+        }
+      ]
+    },
+    "COOL-CORSAIR-CT-9010011-WW": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/tan-nhiet-khi-corsair-a115-twin-tower-ct-9010011-ww",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "CT-9010011-WW",
+          "product_name": "Tản nhiệt khí Corsair A115 Twin Tower CT-9010011-WW",
+          "product_id": 34518966,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:01:16.700187+00:00"
+        }
+      ]
+    },
+    "COOL-GAMDIAS-CCBORE41DWHGA": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/tan-nhiet-khi-gamdias-boreas-e2-41dwh-digital-white-ccbore41dwhga",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "CCBORE41DWHGA",
+          "product_name": "Tản nhiệt khí Gamdias BOREAS E2-41DWH Digital White CCBORE41DWHGA",
+          "product_id": 38125514,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:01:16.699187+00:00"
+        }
+      ]
+    },
+    "COOL-ID-COOLING-ID-CPU-SE-214-XT": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/tan-nhiet-khi-id-cooling-se-214-xt-id-cpu-se-214-xt",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "ID-CPU-SE-214-XT",
+          "product_name": "Tản nhiệt khí ID-Cooling SE-214-XT ID-CPU-SE-214-XT",
+          "product_id": 26110644,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:01:16.729739+00:00"
+        }
+      ]
+    },
+    "COOL-ID-COOLING-SE-214-XT-V2": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/tan-nhiet-khi-id-cooling-se-214-xt-v2",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "SE-214-XT-V2",
+          "product_name": "Tản nhiệt khí ID-Cooling SE-214-XT V2",
+          "product_id": 90934950,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:01:17.491483+00:00"
+        }
+      ]
+    },
+    "COOL-JONSBO-HP-600-BLACK": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/tan-nhiet-khi-jonsbo-hp-600-black",
+          "format": "product_json",
+          "currency": "VND",
+          "verified": true,
+          "sku": "HP-600-BLACK",
+          "product_name": "Tản nhiệt khí Jonsbo HP-600 Black",
+          "product_id": 81693098,
+          "price_available": true,
+          "verified_at": "2026-10-16T10:01:17.480719+00:00"
+        }
+      ]
+    },
+    "MB-GIGA-GA-H55M-S2V": {
+      "candidates": [
+        {
+          "name": "SkyComputer",
+          "url": "https://skycomputer.vn/san-pham/mainboard-gigabyte-ga-h55m-s2v-cu/",
+          "format": "jsonld",
+          "match_terms": [
+            "gigabyte",
+            "h55m"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "3183",
+          "product_name": "Mainboard Gigabyte GA-H55M-S2V cũ",
+          "verified_at": "2026-11-20T08:08:29.511378+00:00"
+        }
+      ]
+    },
+    "MB-GIGA-GA-H55-UD3H": {
+      "candidates": [
+        {
+          "name": "SkyComputer",
+          "url": "https://skycomputer.vn/san-pham/mainboard-gigabyte-ga-h55-ud3h-cu/",
+          "format": "jsonld",
+          "match_terms": [
+            "gigabyte",
+            "h55",
+            "ud3h"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "3181",
+          "product_name": "Mainboard Gigabyte GA-H55-UD3H Cũ",
+          "verified_at": "2026-11-20T08:08:29.511378+00:00"
+        }
+      ]
+    },
+    "MB-AFOX-H61-MA2": {
+      "candidates": [
+        {
+          "name": "ViTinhTruongThinh",
+          "url": "https://vitinhtruongthinh.com/sanpham/mainboard-afox-h61-ma2-chinh-hang-vga-hdmi-lan-100mbps-2-khe-ram-ddr3/",
+          "format": "jsonld",
+          "match_terms": [
+            "afox",
+            "h61"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "PDC-H61-010",
+          "product_name": "Mainboard AFOX H61-MA2 Chính hãng (VGA, HDMI, LAN 100Mbps, 2 khe RAM DDR3)",
+          "verified_at": "2026-11-20T08:08:29.511378+00:00"
+        }
+      ]
+    },
+    "MB-ASUS-H61M-DDR3": {
+      "candidates": [
+        {
+          "name": "ViTinhTruongThinh",
+          "url": "https://vitinhtruongthinh.com/sanpham/mainboard-asus-h61-box-renew-vga-lan-1000mbps-2-khe-ram-ddr3/",
+          "format": "jsonld",
+          "match_terms": [
+            "asus",
+            "h61"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "PDC-H61-006",
+          "product_name": "Mainboard ASUS H61 Box RENEW (VGA, LAN 1000Mbps, 2 khe RAM DDR3)",
+          "verified_at": "2026-11-20T08:08:29.511378+00:00"
+        }
+      ]
+    },
+    "MB-AIVISION-H81-M2": {
+      "candidates": [
+        {
+          "name": "TinHocNgoiSao",
+          "url": "https://tinhocngoisao.com/products/mainboard-aivision-h81-m-2-nvme-sn-h81m2001121z122501246-lga1150-itx-2-khe-ddr3",
+          "format": "product_json",
+          "match_terms": [
+            "aivision",
+            "h81"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "M.AIVISON.H81M.M2",
+          "product_name": "Mainboard AiVision H81 M.2/NVME (SN H81M2001121Z122501246) | LGA1150, ITX, 2 Khe DDR3",
+          "verified_at": "2026-11-20T08:08:29.511378+00:00",
+          "product_id": 1074373484
+        }
+      ]
+    },
+    "MB-ASROCK-H81-PRO": {
+      "candidates": [
+        {
+          "name": "TinHocNgoiSao",
+          "url": "https://tinhocngoisao.com/products/main-asrock-h81-pro",
+          "format": "product_json",
+          "match_terms": [
+            "asrock",
+            "h81"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "M.AR.H81.PRO.BTC.CU",
+          "product_name": "Main Asrock H81 Pro (QSD)",
+          "verified_at": "2026-11-20T08:08:29.511378+00:00",
+          "product_id": 1036950498
+        }
+      ]
+    },
+    "MB-ASUS-H110M-K": {
+      "candidates": [
+        {
+          "name": "TinHocNgoiSao",
+          "url": "https://tinhocngoisao.com/products/mainboard-asus-h110m-k-chi-nh-ha-ng",
+          "format": "product_json",
+          "match_terms": [
+            "asus",
+            "h110m"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "M.AS.H110M-K",
+          "product_name": "Mainboard ASUS H110M-K DDR4 | LGA 1151, mATX, 2 khe RAM",
+          "verified_at": "2026-11-20T08:08:29.511378+00:00",
+          "product_id": 1036953487
+        }
+      ]
+    },
+    "MB-ECS-H110M-C2H": {
+      "candidates": [
+        {
+          "name": "NguyenCongPC",
+          "url": "https://nguyencongpc.vn/mainboard-ecs-h110m-c2h",
+          "format": "jsonld",
+          "match_terms": [
+            "ecs",
+            "h110m"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "SP002900",
+          "product_name": "Mainboard ECS H110M C2H",
+          "verified_at": "2026-11-20T08:08:29.511378+00:00"
+        }
+      ]
+    },
+    "MB-ASUS-H310M-R-R2": {
+      "candidates": [
+        {
+          "name": "TinHocNgoiSao",
+          "url": "https://tinhocngoisao.com/products/mainboard-asus-h310-cu-nhieu-model",
+          "format": "product_json",
+          "match_terms": [
+            "asus",
+            "h310"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "M.AS.H310.CU",
+          "product_name": "Mainboard ASUS Prime H310M-R R2.0 DDR4 Cũ | LGA 1151, mATX, 2 khe RAM",
+          "verified_at": "2026-11-20T08:08:29.511378+00:00",
+          "product_id": 1036950474
+        }
+      ]
+    },
+    "MB-MSI-B365M-PRO-VH": {
+      "candidates": [
+        {
+          "name": "TinHocNgoiSao",
+          "url": "https://tinhocngoisao.com/products/mainboard-msi-b365m-pro-vh-cu",
+          "format": "product_json",
+          "match_terms": [
+            "msi",
+            "b365m"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "M.MSI.B365M.PRO-VH.CU",
+          "product_name": "Mainboard MSI B365M Pro-VH DDR4 Cũ | LGA 1151, mATX, 2 khe RAM",
+          "verified_at": "2026-11-20T08:08:29.511378+00:00",
+          "product_id": 1042134559
+        }
+      ]
+    },
+    "MB-ASUS-PRIME-Z390M-PLUS": {
+      "candidates": [
+        {
+          "name": "SongPhuong",
+          "url": "https://songphuong.vn/product/mainboard-asus-prime-z390m-plus/",
+          "format": "jsonld",
+          "match_terms": [
+            "asus",
+            "z390m"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "019328",
+          "product_name": "Mainboard ASUS PRIME Z390M-PLUS - Song Phương",
+          "verified_at": "2026-11-20T08:08:29.511378+00:00"
+        }
+      ]
+    },
+    "MB-ASUS-ROG-Z390-E-GAMING": {
+      "candidates": [
+        {
+          "name": "SongPhuong",
+          "url": "https://songphuong.vn/product/mainboard-asus-rog-strix-z390-e-gaming/",
+          "format": "jsonld",
+          "match_terms": [
+            "asus",
+            "z390"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "019287",
+          "product_name": "Mainboard ASUS ROG STRIX Z390-E GAMING - Song Phương",
+          "verified_at": "2026-11-20T08:08:29.511378+00:00"
+        }
+      ]
+    },
+    "MB-MSI-H410M-A-PRO": {
+      "candidates": [
+        {
+          "name": "TinHocNgoiSao",
+          "url": "https://tinhocngoisao.com/products/mainboard-msi-h410m-a-pro-d4-intel-h410-lga1200-matx-2-khe-ddr4",
+          "format": "product_json",
+          "match_terms": [
+            "msi",
+            "h410m"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "M.MSI.H410M-A.PRO.D4",
+          "product_name": "Mainboard MSI H410M-A PRO D4 | Intel H410, LGA1200, mATX, 2 khe DDR4",
+          "verified_at": "2026-11-20T08:08:29.511378+00:00",
+          "product_id": 1074918844
+        }
+      ]
+    },
+    "MB-CLF-H510M-K-M2": {
+      "candidates": [
+        {
+          "name": "TinHocNgoiSao",
+          "url": "https://tinhocngoisao.com/products/mainboard-colorful-h510m-k-m-2-v21",
+          "format": "product_json",
+          "match_terms": [
+            "colorful",
+            "h510m"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "M.CLF.CH510MK.M2.V21",
+          "product_name": "Mainboard Colorful H510M-K M.2 V21 DDR4 | LGA 1200, mATX, 2 khe RAM",
+          "verified_at": "2026-11-20T08:08:29.511378+00:00",
+          "product_id": 1072356010
+        }
+      ]
+    },
+    "MB-MSI-H510M-PRO-E": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/mainboard-pc-msi-h510m-pro-e",
+          "format": "product_json",
+          "match_terms": [
+            "msi",
+            "h510m"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "H510M-PRO-E",
+          "product_name": "Mainboard PC MSI H510M PRO-E",
+          "verified_at": "2026-11-20T08:08:29.511378+00:00",
+          "product_id": 24112552
+        }
+      ]
+    },
+    "MB-ASROCK-B560M-PRO4": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/mainboard-pc-asrock-b560m-pro4",
+          "format": "product_json",
+          "match_terms": [
+            "asrock",
+            "b560m"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "B560M-Pro4",
+          "product_name": "Mainboard PC ASRock B560M Pro4",
+          "verified_at": "2026-11-20T08:08:29.511378+00:00",
+          "product_id": 24035671
+        }
+      ]
+    },
+    "MB-ASUS-ROG-B560G-WIFI": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/mainboard-pc-asus-rog-strix-b560-g-gaming-wifi",
+          "format": "product_json",
+          "match_terms": [
+            "asus",
+            "b560"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "B560-G-GAMING-WIFI",
+          "product_name": "Mainboard PC ASUS ROG STRIX B560-G GAMING WIFI",
+          "verified_at": "2026-11-20T08:08:29.511378+00:00",
+          "product_id": 23927781
+        }
+      ]
+    },
+    "MB-CLF-H610M-P-WF-D5": {
+      "candidates": [
+        {
+          "name": "TinHocNgoiSao",
+          "url": "https://tinhocngoisao.com/products/mainboard-colorful-battle-ax-h610m-p-wifi-d5",
+          "format": "product_json",
+          "match_terms": [
+            "colorful",
+            "h610m"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "M.CLF.H610M.P.WF.D5",
+          "product_name": "Mainboard Colorful BATTLE-AX H610M-P Wifi DDR5 | LGA 1700, mATX, 2 khe RAM",
+          "verified_at": "2026-11-20T08:08:29.511378+00:00",
+          "product_id": 1071856605
+        }
+      ]
+    },
+    "MB-MSI-PRO-Z790-P-WF-D4": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/mainboard-pc-msi-pro-z790-p-wifi-ddr4",
+          "format": "product_json",
+          "match_terms": [
+            "msi",
+            "z790",
+            "ddr4"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "PRO-Z790-P-WIFI-DDR4",
+          "product_name": "Mainboard MSI PRO Z790-P WIFI DDR4",
+          "verified_at": "2026-11-20T08:08:29.511378+00:00",
+          "product_id": 28891555
+        }
+      ]
+    },
+    "MB-ASUS-ROG-Z790-A-WF2": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/mainboard-pc-asus-rog-strix-z790-a-gaming-wifi-ii",
+          "format": "product_json",
+          "match_terms": [
+            "asus",
+            "z790"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "ROG-STRIX-Z790-A-GAMING-WIFI-II",
+          "product_name": "Mainboard ASUS ROG STRIX Z790-A GAMING WIFI II DDR5",
+          "verified_at": "2026-11-20T08:08:29.511378+00:00",
+          "product_id": 33337606
+        }
+      ]
+    },
+    "MB-MSI-A320M-A-PRO": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/mainboard-pc-msi-a320m-a-pro",
+          "format": "product_json",
+          "match_terms": [
+            "msi",
+            "a320m"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "A320M-A-PRO",
+          "product_name": "Mainboard PC MSI A320M-A PRO",
+          "verified_at": "2026-11-20T08:08:29.511378+00:00",
+          "product_id": 26056557
+        }
+      ]
+    },
+    "MB-MSI-B450M-A-PRO-MAX2": {
+      "candidates": [
+        {
+          "name": "TinHocNgoiSao",
+          "url": "https://tinhocngoisao.com/products/mainboard-msi-b450m-a-pro-max-ii",
+          "format": "product_json",
+          "match_terms": [
+            "msi",
+            "b450m"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "M.MSI.B450M.A.PRO.MAX.II",
+          "product_name": "Mainboard MSI B450M-A PRO MAX II DDR4 | AM4, mATX, 2 khe RAM",
+          "verified_at": "2026-11-20T08:08:29.511378+00:00",
+          "product_id": 1057644780
+        }
+      ]
+    },
+    "MB-ASUS-PRIME-B450M-A2": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/mainboard-pc-asus-prime-b450m-a-ii",
+          "format": "product_json",
+          "match_terms": [
+            "asus",
+            "b450m"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "PRIME-B450M-A-II",
+          "product_name": "Mainboard PC ASUS PRIME B450M-A II",
+          "verified_at": "2026-11-20T08:08:29.511378+00:00",
+          "product_id": 24676028
+        }
+      ]
+    },
+    "MB-GIGA-A520M-K-V2": {
+      "candidates": [
+        {
+          "name": "TinHocNgoiSao",
+          "url": "https://tinhocngoisao.com/products/mainboard-gigabyte-a520m-k-v2-rev-1-1",
+          "format": "product_json",
+          "match_terms": [
+            "gigabyte",
+            "a520m"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "M.GG.A520M.K.V2",
+          "product_name": "Mainboard Gigabyte A520M K V2 DDR4 | AM4, mATX, 2 khe RAM",
+          "verified_at": "2026-11-20T08:08:29.511378+00:00",
+          "product_id": 1066944720
+        }
+      ]
+    },
+    "MB-ASROCK-X570-SL": {
+      "candidates": [
+        {
+          "name": "NguyenCongPC",
+          "url": "https://nguyencongpc.vn/mainboard-asrock-x570-steel-legend",
+          "format": "jsonld",
+          "match_terms": [
+            "asrock",
+            "x570"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "MB0000229",
+          "product_name": "Mainboard ASROCK X570 STEEL LEGEND (AMD X570, SOCKET AM4, ATX, 4 KHE RAM DDR4)",
+          "verified_at": "2026-11-20T08:08:29.511378+00:00"
+        }
+      ]
+    },
+    "MB-ASUS-TUF-X570-WIFI": {
+      "candidates": [
+        {
+          "name": "NguyenCongPC",
+          "url": "https://nguyencongpc.vn/main-asus-tuf-gaming-x570-plus-wi-fi",
+          "format": "jsonld",
+          "match_terms": [
+            "asus",
+            "x570"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "SP000993",
+          "product_name": "Mainboard ASUS TUF Gaming X570-Plus (WI-FI)",
+          "verified_at": "2026-11-20T08:08:29.511378+00:00"
+        }
+      ]
+    },
+    "MB-ASROCK-A620AM-HVS": {
+      "candidates": [
+        {
+          "name": "TinHocNgoiSao",
+          "url": "https://tinhocngoisao.com/products/mainboard-amd-asrock-a620am-hvs",
+          "format": "product_json",
+          "match_terms": [
+            "asrock",
+            "a620"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "M.AR.A620AM.HVS",
+          "product_name": "Mainboard ASRock A620AM-HVS DDR5 | AM5, mATX, 2 khe RAM",
+          "verified_at": "2026-11-20T08:08:29.511378+00:00",
+          "product_id": 1071264307
+        }
+      ]
+    },
+    "MB-ASUS-PRIME-A620M-E": {
+      "candidates": [
+        {
+          "name": "TinHocNgoiSao",
+          "url": "https://tinhocngoisao.com/products/mainboard-asus-prime-a620m-e",
+          "format": "product_json",
+          "match_terms": [
+            "asus",
+            "a620m"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "M.AS.A620M-E Prime",
+          "product_name": "Mainboard ASUS Prime A620M-E DDR5 | AM5, mATX, 2 khe RAM",
+          "verified_at": "2026-11-20T08:08:29.511378+00:00",
+          "product_id": 1063445345
+        }
+      ]
+    },
+    "MB-ASUS-PRIME-X870-P-WF": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/mainboard-pc-asus-prime-x870-p-wifi-csm",
+          "format": "product_json",
+          "match_terms": [
+            "asus",
+            "x870"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "PRIME-X870-P-WIFI-CSM",
+          "product_name": "Mainboard ASUS PRIME X870-P WIFI-CSM DDR5",
+          "verified_at": "2026-11-20T08:08:29.511378+00:00",
+          "product_id": 37448556
+        }
+      ]
+    },
+    "MB-ASUS-TUF-X870-PLUS-WF": {
+      "candidates": [
+        {
+          "name": "MemoryZone",
+          "url": "https://memoryzone.com.vn/mainboard-pc-asus-tuf-gaming-x870-plus-wifi",
+          "format": "product_json",
+          "match_terms": [
+            "asus",
+            "tuf",
+            "x870"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "TUF-GAMING-X870-PLUS WIFI",
+          "product_name": "Mainboard ASUS TUF GAMING X870-PLUS WIFI DDR5",
+          "verified_at": "2026-11-20T08:08:29.511378+00:00",
+          "product_id": 37432277
+        }
+      ]
+    },
+    "MB-MSI-PRO-X870E-P-WF": {
+      "candidates": [
+        {
+          "name": "TinHocNgoiSao",
+          "url": "https://tinhocngoisao.com/products/mainboard-amd-msi-pro-x870e-p-wf-amd-x870e-am5-atx-4-khe-ddr5-wi-fi-7",
+          "format": "product_json",
+          "match_terms": [
+            "msi",
+            "x870e"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "M.MSI.X870E.P.WIFI",
+          "product_name": "Mainboard (AMD) MSI PRO X870E-P WF | AMD X870E, AM5, ATX, 4 khe DDR5, Wi-Fi 7",
+          "verified_at": "2026-11-20T08:08:29.511378+00:00",
+          "product_id": 1074924054
+        }
+      ]
+    },
+    "RAM-OCPC-8G-D3-1600": {
+      "candidates": [
+        {
+          "name": "TinHocNgoiSao",
+          "url": "https://tinhocngoisao.com/products/ram-pc-ocpc-vs-ddr3-8gb-1600mhz-mmv8gd316c11u-1x8gb-cl11-1-5v-non-ecc",
+          "format": "product_json",
+          "match_terms": [
+            "ocpc",
+            "ddr3",
+            "8gb"
+          ],
+          "currency": "VND",
+          "verified": true,
+          "sku": "R3.8G.1600.OCPC",
+          "product_name": "RAM PC OCPC VS DDR3 8GB 1600MHz (MMV8GD316C11U) | (1x8GB), CL11, 1.5V, Non-ECC",
+          "verified_at": "2026-11-20T08:08:29.511378+00:00",
+          "product_id": 1075620739
+        }
+      ]
+    }
+  }
+}

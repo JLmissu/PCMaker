@@ -1,0 +1,28 @@
+# Environment variables
+.env
+*.local
+
+# Python caches & virtual environments
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+
+# Node & Frontend build output
+node_modules/
+dist/
+dist-ssr/
+*.log
+
+# Workspace & editor temporary files
+.ui-refresh-backup/
+tasks/
+*.docx
+*.pptx
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+

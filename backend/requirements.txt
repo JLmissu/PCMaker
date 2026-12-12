@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pyodbc==5.3.0
+pydantic[email]
+PyJWT
+python-dotenv
+bcrypt==5.0.0
+google-genai
+httpx
+openpyxl==3.1.5
+python-multipart==0.0.32
+Pillow==12.3.0

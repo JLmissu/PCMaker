@@ -1,0 +1,78 @@
+/* Storefront interactions inspired by the supplied video, using PCMaker tokens. */
+.storefront-header { z-index: 30; }
+.storefront-header .storefront-nav { gap: 20px; }
+.storefront-nav > .nav-home, .nav-group-trigger > a { display: flex; align-items: center; gap: 7px; height: 100%; color: var(--text); font-size: 12px; font-weight: 500; white-space: nowrap; position: relative; }
+.storefront-nav > .nav-home { align-self: stretch; }
+.nav-group, .nav-group-trigger { height: 100%; display: flex; align-items: center; }
+.storefront-nav > .nav-home.active, .nav-group.active > .nav-group-trigger > a { color: var(--accent-text); }
+.storefront-nav > .nav-home::after, .nav-group-trigger > a::after { content: ""; position: absolute; bottom: 17px; height: 2px; left: 0; width: 24px; background: var(--accent); scale: 0 1; transform-origin: left; transition: scale 220ms ease-out; }
+.storefront-nav > .nav-home, .nav-group-trigger > a { transition: color 180ms ease-out; }
+.nav-group.expanded > .nav-group-trigger > a { color: var(--accent-text); }
+.storefront-nav > .nav-home.active::after, .nav-group.active > .nav-group-trigger > a::after { scale: 1; }
+.storefront-nav a:focus-visible, .storefront-nav button:focus-visible { outline: 2px solid var(--accent-text); outline-offset: 4px; }
+.mega-panel { position: absolute; top: 100%; left: 0; right: 0; max-height: calc(100dvh - 125px); overflow-y: auto; overscroll-behavior: contain; background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); box-shadow: 0 22px 36px #0004; }
+@supports ((backdrop-filter: blur(18px)) or (-webkit-backdrop-filter: blur(18px))) {
+  .mega-panel { background: color-mix(in srgb, var(--surface) 76%, transparent); -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px); }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .mega-panel { background: var(--surface); -webkit-backdrop-filter: none; backdrop-filter: none; }
+}
+.mega-inner { max-width: 1320px; padding: 28px 40px 32px; margin: auto; }
+.mega-heading { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-bottom: 26px; }
+.mega-heading strong { font-size: 18px; font-weight: 650; }
+.mega-heading p { color: var(--muted); font-size: 12px; margin: 8px 0 0; }
+.mega-heading > a { color: var(--accent-text); display: flex; gap: 9px; align-items: center; font-size: 12px; white-space: nowrap; }
+.mega-categories { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 24px; }
+.mega-category-title { display: flex; flex-direction: column; align-items: flex-start; gap: 17px; }
+.mega-category-title > svg:first-child { flex: none; width: 40px; height: 40px; color: var(--text); stroke-width: 1.3; }
+.mega-category-title strong { display: block; font-size: 12px; text-transform: uppercase; }
+.mega-category-title small { display: block; font-size: 10px; color: var(--muted); margin-top: 6px; }
+.mega-brands { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; margin-top: 20px; }
+.mega-brands a { color: var(--muted); font-size: 12px; line-height: 1.5; }
+.mega-panel a:hover { color: var(--accent-text); }
+.mega-builds { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
+.mega-build > div { height: 135px; background: var(--bg); overflow: hidden; margin-bottom: 14px; }
+.mega-build img { height: 100%; width: 100%; object-fit: contain; }
+.mega-build > small { display: block; color: var(--muted); font-size: 9px; margin: 8px 0; letter-spacing: .04em; }
+.mega-build > strong { display: block; font-size: 14px; }
+.mega-build > span { display: flex; align-items: center; justify-content: space-between; font-size: 12px; margin-top: 8px; color: var(--accent-text); }
+.mega-builder { display: grid; grid-template-columns: 1.2fr 1fr; gap: 70px; align-items: center; }
+.mega-builder > div > svg { color: var(--accent-text); }
+.mega-builder h2 { font-size: 27px; margin: 12px 0; }
+.mega-builder p { color: var(--muted); font-size: 13px; max-width: 390px; line-height: 1.8; margin-bottom: 20px; }
+.mega-builder .primary { display: inline-flex; font-size: 12px; padding: 12px 18px; }
+.mega-builder-links { display: grid; gap: 16px; }
+.mega-builder-links > a { display: flex; align-items: center; gap: 18px; padding: 20px; background: var(--bg); }
+.mega-builder-links strong { display: block; font-size: 13px; }
+.mega-builder-links small { display: block; font-size: 11px; color: var(--muted); margin-top: 7px; }
+.mega-builder-links > a > svg:last-child { margin-left: auto; flex: none; }
+html[data-motion="full"] .mega-panel { animation: pcmaker-enter .2s ease-out both; }
+html[data-motion="full"] .mega-build img { transition: transform .3s ease; }
+@media (hover:hover) and (pointer:fine) { html[data-motion="full"] .mega-build:hover img { transform: scale(1.045); } }
+@media (max-width:1100px) {
+  .storefront-header .storefront-nav { gap: 12px; }
+  .storefront-header .header-inner { gap: 18px; }
+  .mega-inner { padding: 24px; }
+  .mega-categories { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; }
+}
+@media (max-width:700px) {
+  .storefront-header .storefront-nav { max-height: calc(100dvh - 110px); overflow-y: auto; overscroll-behavior: contain; gap: 0; }
+  .storefront-nav > .nav-home, .nav-group-trigger > a { min-height: 48px; font-size: 13px; flex: 1; }
+  .nav-group { display: block; height: auto; }
+  .nav-group-trigger { height: 48px; }
+  .storefront-nav > .nav-home::after, .nav-group-trigger > a::after { display: none; }
+  .mega-panel { position: static; max-height: none; box-shadow: none; border-bottom: 0; background: var(--bg); }
+  .mega-inner { padding: 20px 14px; }
+  .mega-heading { align-items: flex-start; gap: 14px; flex-direction: column; margin-bottom: 22px; }
+  .mega-heading strong { font-size: 15px; line-height: 1.6; }
+  .mega-heading p { font-size: 11px; }
+  .mega-categories { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 12px; }
+  .mega-category-title { flex-direction: row; align-items: center; gap: 10px; }
+  .mega-category-title > svg:first-child { width: 28px; height: 28px; }
+  .mega-brands { gap: 10px; margin-top: 13px; }
+  .mega-builds { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 14px; }
+  .mega-build > div { height: 110px; }
+  .mega-builder { grid-template-columns: 1fr; gap: 28px; }
+  .mega-builder h2 { font-size: 23px; }
+  .mega-builder-links > a { padding: 16px 12px; }
+}
